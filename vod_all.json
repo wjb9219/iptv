@@ -424,6 +424,17 @@
    "filterable": 1
   },
   {
+   "key": "sefe37043f",
+   "name": "🏂奥特┃直连",
+   "type": 3,
+   "api": "csp_Auete",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": "https://haozhansou.com/",
+   "filterable": 1
+  },
+  {
    "key": "sd0ee52b98",
    "name": "🗽┃六九┃美剧",
    "type": 3,
@@ -442,6 +453,16 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "https://www.libvio.pw/"
+  },
+  {
+   "key": "sa6a95486c",
+   "name": "👾Ikanbot",
+   "type": 3,
+   "api": "csp_Ikanbot",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://www2.ikanbot.com"
   },
   {
    "key": "s5d3b52e72",
@@ -486,17 +507,6 @@
    "jar": "https://jihulab.com/zhulr7765/tvbox/-/raw/main/jar/spider.jar"
   },
   {
-   "key": "sefe37043f",
-   "name": "🏂奥特┃直连",
-   "type": 3,
-   "api": "csp_Auete",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "ext": "https://haozhansou.com/",
-   "filterable": 1
-  },
-  {
    "key": "s455e496be",
    "name": "💕速看100[V2]",
    "type": 3,
@@ -514,6 +524,19 @@
    "searchable": 1,
    "ext": "https://api123.adys.app/xgapp.php/v3/",
    "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "sa99f7b0bc",
+   "name": "🎶明星┃MV",
+   "type": 1,
+   "api": "https://mv.wogg.link/mv/vod",
+   "style": {
+    "type": "oval"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
    "filterable": 1
   },
   {
@@ -606,48 +629,6 @@
     "日韩综艺",
     "欧美综艺"
    ]
-  },
-  {
-   "key": "s648daf401",
-   "name": "爱瓜TV",
-   "type": 4,
-   "api": "http://zhangqun1818.serv00.net/aigua1.php",
-   "searchable": 1,
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "changeable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s73590f9a8",
-   "name": "旺旺短剧",
-   "type": 1,
-   "api": "http://zhangqun1818.serv00.net/ww.php",
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "searchable": 1,
-   "changeable": 0,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s4ae848877",
-   "name": "CNTV低分辨",
-   "type": 1,
-   "api": "http://zhangqun1818.serv00.net/cctv.php",
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "changeable": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
   },
   {
    "key": "s7ff7b5cbd",
@@ -1041,6 +1022,17 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
+  },
+  {
+   "key": "s0932fafd6",
+   "name": "金牌影院[py]",
+   "type": 3,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://clun.top/py/goldmedal.py",
+   "order_num": 5,
+   "ext": ""
   }
  ],
  "lives": [
@@ -1051,203 +1043,203 @@
     {
      "name": "CCTV1",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226304/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226917/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV1.png"
     },
     {
      "name": "CCTV2",
      "urls": [
-      "http://222.223.41.27:8888/hls/2/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226970/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV2.png"
     },
     {
      "name": "CCTV3",
      "urls": [
-      "http://124.165.251.82:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226960/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV3.png"
     },
     {
      "name": "CCTV4",
      "urls": [
-      "http://183.129.255.66:8480/hls/4/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226923/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV4.png"
     },
     {
      "name": "CCTV4K",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227382/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227382/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV4K.png"
     },
     {
      "name": "CCTV5",
      "urls": [
-      "http://124.165.251.82:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226921/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV5.png"
     },
     {
      "name": "CCTV6",
      "urls": [
-      "http://112.123.243.37:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226937/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV6.png"
     },
     {
      "name": "CCTV7",
      "urls": [
-      "http://222.223.41.27:8888/hls/7/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226935/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV7.png"
     },
     {
      "name": "CCTV8",
      "urls": [
-      "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226972/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV8.png"
     },
     {
      "name": "CCTV9",
      "urls": [
-      "https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=0e796e1775bfa3d423be599c9c0aa181"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226941/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV9.png"
     },
     {
      "name": "CCTV10",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226483/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226952/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV10.png"
     },
     {
      "name": "CCTV11",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226481/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226950/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV11.png"
     },
     {
      "name": "CCTV12",
      "urls": [
-      "http://74.91.26.218:82/live/cctv12hd.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226956/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV12.png"
     },
     {
      "name": "CCTV13",
      "urls": [
-      "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226919/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV13.png"
     },
     {
      "name": "CCTV14",
      "urls": [
-      "http://183.129.255.66:8480/hls/15/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226958/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV14.png"
     },
     {
      "name": "CCTV15",
      "urls": [
-      "http://124.165.251.82:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226524/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV15.png"
     },
     {
      "name": "CCTV17",
      "urls": [
-      "http://218.104.239.114:9901/tsfile/live/0019_2.m3u8?key=txiptv&playlive=1&authid=0"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226954/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV17.png"
     },
     {
      "name": "CCTV世界地理",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227512/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227512/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV世界地理.png"
     },
     {
      "name": "CCTV兵器科技",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227485/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227485/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV兵器科技.png"
     },
     {
      "name": "CCTV央视台球",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227506/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227506/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV央视台球.png"
     },
     {
      "name": "CCTV央视文化精品",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227514/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227514/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV央视文化精品.png"
     },
     {
      "name": "CCTV女性时尚",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227510/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227510/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV女性时尚.png"
     },
     {
      "name": "CCTV风云足球",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227489/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227489/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV风云足球.png"
     },
     {
      "name": "CCTV风云音乐",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227504/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227504/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV风云音乐.png"
     },
     {
      "name": "CCTV高尔夫网球",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227508/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227508/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV高尔夫网球.png"
     },
     {
      "name": "CETV1",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226592/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226974/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CETV1.png"
     },
     {
      "name": "CETV2",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227329/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227194/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CETV2.png"
     },
     {
      "name": "CETV4",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227200/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227200/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CETV4.png"
     },
     {
      "name": "CGTN",
      "urls": [
-      "https://0472.org/hls/cgtn.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226976/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN.png"
     },
@@ -1266,14 +1258,14 @@
     {
      "name": "CGTN俄语",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227394/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227394/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN俄语.png"
     },
     {
      "name": "CGTN法语",
      "urls": [
-      "http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227365/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN法语.png"
     },
@@ -1286,7 +1278,7 @@
     {
      "name": "CGTN西班牙语",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227390/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227390/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN西班牙语.png"
     },
@@ -1300,84 +1292,84 @@
     {
      "name": "CGTN记录",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227367/1.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227367/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://live.fanmingming.cn/tv/CGTN记录.png"
     },
     {
      "name": "CGTN阿拉伯语",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227392/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227392/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN阿拉伯语.png"
     },
     {
      "name": "东方财经",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226583/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226583/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/东方财经.png"
     },
     {
      "name": "中国天气",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226329/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226329/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/中国天气.png"
     },
     {
      "name": "中学生",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226347/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226887/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/中学生.png"
     },
     {
      "name": "乐游",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226335/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226877/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/乐游.png"
     },
     {
      "name": "书画频道",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226343/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226343/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/书画频道.png"
     },
     {
      "name": "优优宝贝",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226341/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226916/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/优优宝贝.png"
     },
     {
      "name": "先锋乒羽",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226331/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226331/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/先锋乒羽.png"
     },
     {
      "name": "四海钓鱼",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226718/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226718/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/四海钓鱼.png"
     },
     {
      "name": "国学频道",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226493/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226493/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/国学频道.png"
     },
     {
      "name": "快乐垂钓",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226904/1.m3u8?fmt=ts2hls"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226670/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/快乐垂钓.png"
     },
@@ -1398,21 +1390,21 @@
     {
      "name": "环球旅游",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226336/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226920/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/环球旅游.png"
     },
     {
      "name": "老故事",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226338/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226338/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/老故事.png"
     },
     {
      "name": "财富天下",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226334/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226334/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/财富天下.png"
     },
@@ -1424,16 +1416,22 @@
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/金色学堂.png"
     },
     {
+     "name": "CETV3",
+     "urls": [
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227352/index.m3u8"
+     ]
+    },
+    {
      "name": "CCTV16",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227532/1.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227532/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://epg.112114.xyz/logo/CCTV16.png"
     },
     {
      "name": "茶频道",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226647/1.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226647/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://epg.112114.xyz/logo/茶频道.png"
     }
@@ -1607,7 +1605,7 @@
     {
      "name": "浙江卫视4K",
      "urls": [
-      "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227020/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/浙江卫视4K.png"
     },
@@ -1656,7 +1654,7 @@
     {
      "name": "贵州卫视",
      "urls": [
-      "http://112.123.243.37:50085/tsfile/live/0130_2.m3u8?key=txiptv&playlive=0&authid=0"
+      "http://124.90.45.52:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/贵州卫视.png"
     },
@@ -1677,7 +1675,7 @@
     {
      "name": "陕西卫视",
      "urls": [
-      "http://120.198.95.220:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&down=1"
+      "http://113.25.252.226:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/陕西卫视.png"
     },
@@ -1710,19 +1708,19 @@
     {
      "name": "凤凰香港",
      "urls": [
-      "https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8"
+      "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv"
      ]
     },
     {
      "name": "湖南卫视",
      "urls": [
-      "http://112.123.243.37:50085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=0&authid=0"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226659/index.m3u8"
      ]
     },
     {
      "name": "浙江卫视",
      "urls": [
-      "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8"
+      "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8"
      ]
     },
     {
@@ -2666,7 +2664,7 @@
     {
      "name": "前郭综合",
      "urls": [
-      "https://stream2.jlntv.cn/qg/sd/live.m3u8"
+      "http://stream2.jlntv.cn/qg/sd/live.m3u8"
      ]
     },
     {
@@ -2691,7 +2689,7 @@
     {
      "name": "南国都市",
      "urls": [
-      "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de"
+      "http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4"
      ]
     },
     {
@@ -2716,19 +2714,19 @@
     {
      "name": "句容党建",
      "urls": [
-      "http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
+      "http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8"
      ]
     },
     {
      "name": "句容生活",
      "urls": [
-      "http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
+      "http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8"
      ]
     },
     {
      "name": "吉林市新闻综合",
      "urls": [
-      "https://stream2.jlntv.cn/jilin1/sd/live.m3u8"
+      "http://stream2.jlntv.cn/jilin1/sd/live.m3u8"
      ]
     },
     {
@@ -2754,7 +2752,7 @@
     {
      "name": "哈尔滨生活",
      "urls": [
-      "http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild"
+      "http://stream.hrbtv.net/shpd/sd/live.m3u8"
      ]
     },
     {
@@ -2803,7 +2801,7 @@
     {
      "name": "太谷新闻综合",
      "urls": [
-      "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0"
+      "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0"
      ],
      "logo": "https://tb.zbds.top/logo/太谷新闻综合.png"
     },
@@ -2828,7 +2826,7 @@
     {
      "name": "定襄综合",
      "urls": [
-      "http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8?zshanxd"
+      "http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8"
      ]
     },
     {
@@ -2859,7 +2857,7 @@
     {
      "name": "平湖新闻综合",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed"
+      "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8"
      ]
     },
     {
@@ -2879,7 +2877,7 @@
     {
      "name": "广安公共",
      "urls": [
-      "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd"
+      "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8"
      ]
     },
     {
@@ -2891,7 +2889,7 @@
     {
      "name": "广州综合",
      "urls": [
-      "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488"
+      "http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8"
      ]
     },
     {
@@ -2949,20 +2947,20 @@
     {
      "name": "文山州新闻综合",
      "urls": [
-      "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8?zyund"
+      "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8"
      ],
      "logo": "https://tb.zbds.top/logo/文山州新闻综合.png"
     },
     {
      "name": "新沂新闻",
      "urls": [
-      "http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd\""
+      "http://live.xysrmt.cn/xwzh/sd/live.m3u8"
      ]
     },
     {
      "name": "新沂生活",
      "urls": [
-      "http://live.xysrmt.cn/shpd/sd/live.m3u8"
+      "http://live.xysrmt.cn/shpd/sd/live.m3u8?zjiangsd"
      ]
     },
     {
@@ -3013,13 +3011,13 @@
     {
      "name": "松潘新闻综合",
      "urls": [
-      "http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd"
+      "http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
      ]
     },
     {
      "name": "松阳综合",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?zzhed?"
+      "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8"
      ]
     },
     {
@@ -3113,20 +3111,20 @@
     {
      "name": "河北农民",
      "urls": [
-      "https://ls.qingting.fm/live/1650/64k.m3u8"
+      "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd"
      ],
      "logo": "https://tb.zbds.top/logo/河北农民.png"
     },
     {
      "name": "津南一套",
      "urls": [
-      "http://play.jinnantv.top/live/JNTV1.m3u8"
+      "http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd"
      ]
     },
     {
      "name": "浙江钱江都市",
      "urls": [
-      "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8"
+      "http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8"
      ],
      "logo": "https://tb.zbds.top/logo/浙江钱江都市.png"
     },
@@ -3314,7 +3312,7 @@
     {
      "name": "荆门新闻综合",
      "urls": [
-      "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8"
+      "https://stream.jmtv.com.cn/xwzh/playlist.m3u8?_upt=3e28e7271664278691"
      ]
     },
     {
@@ -3341,7 +3339,7 @@
     {
      "name": "萧山生活",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8"
+      "https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8"
      ],
      "logo": "https://tb.zbds.top/logo/萧山生活.png"
     },
@@ -3424,7 +3422,7 @@
     {
      "name": "邢台综合",
      "urls": [
-      "http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8"
+      "https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8"
      ],
      "logo": "https://tb.zbds.top/logo/邢台综合.png"
     },
@@ -3585,14 +3583,14 @@
     {
      "name": "龙游新闻综合",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed"
+      "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8"
      ],
      "logo": "https://tb.zbds.top/logo/龙游新闻综合.png"
     },
     {
      "name": "龙游生活娱乐",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed"
+      "https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8"
      ],
      "logo": "https://tb.zbds.top/logo/龙游生活娱乐.png"
     },
@@ -3606,25 +3604,19 @@
     {
      "name": "浙江公共新闻",
      "urls": [
-      "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8"
+      "http://ali-xwl.cztv.com/live/channel071080Plxw.m3u8"
      ]
     },
     {
      "name": "浙江国际",
      "urls": [
-      "http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8"
+      "http://ali-xwl.cztv.com/live/channel101080Plxw.m3u8"
      ]
     },
     {
      "name": "浙江少儿",
      "urls": [
-      "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?"
-     ]
-    },
-    {
-     "name": "之江纪录",
-     "urls": [
-      "http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8"
+      "http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8"
      ]
     },
     {
@@ -3636,151 +3628,25 @@
     {
      "name": "浙江经济生活",
      "urls": [
-      "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8"
-     ]
-    },
-    {
-     "name": "浙江教育",
-     "urls": [
-      "http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8"
+      "http://ali-xwl.cztv.com/live/channel031080Plxw.m3u8"
      ]
     },
     {
      "name": "浙江民生",
      "urls": [
-      "http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8"
+      "http://ali-xwl.cztv.com/live/channel061080Plxw.m3u8"
      ]
     },
     {
      "name": "浙江教科",
      "urls": [
-      "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8"
-     ]
-    },
-    {
-     "name": "浙江数码时代",
-     "urls": [
-      "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8"
-     ]
-    },
-    {
-     "name": "浙江休闲台",
-     "urls": [
-      "http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8"
-     ]
-    },
-    {
-     "name": "遂昌综合",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8"
-     ]
-    },
-    {
-     "name": "苍南新闻综合",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8"
+      "http://ali-xwl.cztv.com/live/channel041080Plxw.m3u8"
      ]
     },
     {
      "name": "绍兴新闻综合",
      "urls": [
       "http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8"
-     ]
-    },
-    {
-     "name": "永嘉新闻综合",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8"
-     ]
-    },
-    {
-     "name": "武义新闻综合",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed"
-     ]
-    },
-    {
-     "name": "普陀电视台",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8"
-     ]
-    },
-    {
-     "name": "新昌生活",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8"
-     ]
-    },
-    {
-     "name": "新昌新闻综合",
-     "urls": [
-      "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8"
-     ]
-    },
-    {
-     "name": "文成综合",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed"
-     ]
-    },
-    {
-     "name": "开化国家公园",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed"
-     ]
-    },
-    {
-     "name": "庆元综合",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8"
-     ]
-    },
-    {
-     "name": "庆元新闻综合",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl="
-     ]
-    },
-    {
-     "name": "平湖民生休闲",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed"
-     ]
-    },
-    {
-     "name": "兰溪新闻综合",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8"
-     ]
-    },
-    {
-     "name": "余杭综合",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed"
-     ]
-    },
-    {
-     "name": "余杭未来E",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8"
-     ]
-    },
-    {
-     "name": "余姚综合",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?"
-     ]
-    },
-    {
-     "name": "余姚姚江文化",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8"
-     ]
-    },
-    {
-     "name": "中国蓝新闻",
-     "urls": [
-      "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8"
      ]
     },
     {
@@ -3858,7 +3724,7 @@
     {
      "name": "文山州公共",
      "urls": [
-      "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel8/playlist.m3u8"
+      "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel8/playlist.m3u8?zyund"
      ]
     },
     {
@@ -3882,19 +3748,13 @@
     {
      "name": "桦甸综合",
      "urls": [
-      "http://stream9.jlntv.cn:80/aac_huadiangb/playlist.m3u8"
+      "http://stream10.jlntv.cn/huadian/sd/live.m3u8"
      ]
     },
     {
      "name": "梅河口综合",
      "urls": [
       "http://stream4.jlntv.cn/mhk/sd/live.m3u8"
-     ]
-    },
-    {
-     "name": "浙江留学",
-     "urls": [
-      "http://ali-vl.cztv.com/channels/lantian/channel009/360p.m3u8"
      ]
     },
     {
@@ -3913,12 +3773,6 @@
      "name": "烟台经济科技",
      "urls": [
       "http://live.yantaitv.cn/live/27f84144e95a4652ae9e5c211b2a6b55/405f3e33ba384aa0a16014d0becd1261-1.m3u8"
-     ]
-    },
-    {
-     "name": "番禺综合",
-     "urls": [
-      "http://video.epaper.pybtv.cn:8080/live/rtmp_live_demo.flv"
      ]
     },
     {
@@ -4174,18 +4028,6 @@
      ]
     },
     {
-     "name": "临平新闻频道",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXyuhang2/720p.m3u8"
-     ]
-    },
-    {
-     "name": "文成二套",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXwencheng2/720p.m3u8"
-     ]
-    },
-    {
      "name": "SBS 清州",
      "urls": [
       "http://1.222.207.80:1935/live/cjbtv/playlist.m3u8"
@@ -4210,21 +4052,9 @@
      ]
     },
     {
-     "name": "开化新闻综合",
+     "name": "平遥新闻综合",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed"
-     ]
-    },
-    {
-     "name": "洞头综合",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8"
-     ]
-    },
-    {
-     "name": "浙江钱江频道",
-     "urls": [
-      "http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8"
+      "https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8?zshanxd"
      ]
     },
     {
@@ -4264,21 +4094,9 @@
      ]
     },
     {
-     "name": "安徽导视",
-     "urls": [
-      "http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8"
-     ]
-    },
-    {
      "name": "BBS 佛教台",
      "urls": [
       "http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "衡阳新闻综合",
-     "urls": [
-      "https://liveplay-srs.voc.com.cn/hls/tv/183_554704.m3u8"
      ]
     },
     {
@@ -4297,12 +4115,6 @@
      "name": "嘉兴新闻综合",
      "urls": [
       "http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "安徽电视台",
-     "urls": [
-      "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8"
      ]
     },
     {
@@ -4448,7 +4260,7 @@
     {
      "name": "大象国学",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227154/1.m3u8?fmt=ts2hls"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227154/index.m3u8?fmt=ts2hls"
      ]
     },
     {
@@ -4723,7 +4535,7 @@
     {
      "name": "纬来体育",
      "urls": [
-      "https://epg.pw/stream/ab6df63b64d0cc44a1f4f029ed847a26fa54a7aebd455578fb05a63f02c22f4b.m3u8"
+      "https://epg.pw/stream/4f18dfe0593db5c686eb64ae8edaf2a9202d4d46bdc9bbde2cee27708e12ea01.m3u8"
      ],
      "logo": "https://tb.zbds.top/logo/纬来体育.png"
     },
@@ -4738,48 +4550,6 @@
      "urls": [
       "http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8"
      ]
-    },
-    {
-     "name": "翡翠台",
-     "urls": [
-      "http://iptv.4666888.xyz/iptv2A.php?id=34"
-     ],
-     "logo": "https://gitee.com/suxuang/logo/raw/master/mylogo/翡翠台.png"
-    },
-    {
-     "name": "明珠台",
-     "urls": [
-      "http://iptv.4666888.xyz/iptv2A.php?id=29"
-     ],
-     "logo": "https://gitee.com/suxuang/logo/raw/master/mylogo/明珠台.png"
-    },
-    {
-     "name": "珠江卫视",
-     "urls": [
-      "http://iptv.4666888.xyz/iptv2A.php?id=19"
-     ],
-     "logo": "https://gitee.com/suxuang/logo/raw/master/mylogo/珠江卫视.png"
-    },
-    {
-     "name": "美亚电影",
-     "urls": [
-      "http://iptv.4666888.xyz/iptv2A.php?id=30"
-     ],
-     "logo": "https://gitee.com/suxuang/logo/raw/master/mylogo/美亚电影.png"
-    },
-    {
-     "name": "有线新闻",
-     "urls": [
-      "http://iptv.4666888.xyz/iptv2A.php?id=31"
-     ],
-     "logo": "https://gitee.com/suxuang/logo/raw/master/mylogo/有线新闻.png"
-    },
-    {
-     "name": "龙华电影",
-     "urls": [
-      "http://iptv.4666888.xyz/iptv2A.php?id=45"
-     ],
-     "logo": "https://gitee.com/suxuang/logo/raw/master/mylogo/龙华电影.png"
     },
     {
      "name": "凤凰中文",
@@ -4847,7 +4617,7 @@
     {
      "name": "Discovery Turbo",
      "urls": [
-      "http://41.205.93.154/ESPNNEWS/index.m3u8"
+      "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8"
      ],
      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Discovery_Turbo_Italy.svg/1920px-Discovery_Turbo_Italy.svg.png"
     },
@@ -4866,7 +4636,7 @@
     {
      "name": "FTF Sports",
      "urls": [
-      "https://1657061170.rsc.cdn77.org/HLS/FTF-LINEAR.m3u8"
+      "https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8"
      ]
     },
     {
@@ -4893,12 +4663,6 @@
      "name": "MRTV Sports",
      "urls": [
       "https://mrtvott.com/cache/MRTV-SPORT/master.m3u8"
-     ]
-    },
-    {
-     "name": "Marquee Sports Network",
-     "urls": [
-      "https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8"
      ]
     },
     {
@@ -4931,7 +4695,7 @@
     {
      "name": "Sport 1",
      "urls": [
-      "http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8"
+      "http://88.212.7.14/live/sport1_hun/index.m3u8"
      ]
     },
     {
@@ -4951,12 +4715,6 @@
      "name": "beIN SPORTS XTRA en Espanol",
      "urls": [
       "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
-     ]
-    },
-    {
-     "name": "viju+ Sport",
-     "urls": [
-      "http://46.53.200.153:7777/play/a01l/index.m3u8"
      ]
     },
     {
@@ -5045,15 +4803,9 @@
     {
      "name": "游戏风云",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226328/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226910/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/游戏风云.png"
-    },
-    {
-     "name": "Gametoon",
-     "urls": [
-      "https://webtvstream.bhtelecom.ba/gametoon.m3u8"
-     ]
     },
     {
      "name": "eSports Max TV",
@@ -5110,18 +4862,6 @@
      ]
     },
     {
-     "name": "Sky Sports 1 (1080p)",
-     "urls": [
-      "http://45.228.234.9:8000/play/a06b/index.m3u8"
-     ]
-    },
-    {
-     "name": "ESPN Latin America Colombia (1080p)",
-     "urls": [
-      "http://190.61.47.54:8000/play/a004/index.m3u8"
-     ]
-    },
-    {
      "name": "ESPN Latin America Mexico (1080p)",
      "urls": [
       "http://168.228.44.241:9997/play/a06p/index.m3u8"
@@ -5131,12 +4871,6 @@
      "name": "ESPN (Brazil) (1080p)",
      "urls": [
       "http://181.78.197.59:8000/play/a07z/index.m3u8"
-     ]
-    },
-    {
-     "name": "ESPN 2 Latin America Colombia (1080p)",
-     "urls": [
-      "http://190.61.47.54:8000/play/a005/index.m3u8"
      ]
     },
     {
@@ -5227,12 +4961,6 @@
      ]
     },
     {
-     "name": "Afra Film",
-     "urls": [
-      "https://afrafhls.wns.live/hls/stream.m3u8"
-     ]
-    },
-    {
      "name": "All Time Movies",
      "urls": [
       "https://fta.ektv.in/live/54/54_0.m3u8"
@@ -5242,12 +4970,6 @@
      "name": "Asianet Movies",
      "urls": [
       "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8"
-     ]
-    },
-    {
-     "name": "Az Cinema",
-     "urls": [
-      "http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8"
      ]
     },
     {
@@ -5438,6 +5160,12 @@
      ]
     },
     {
+     "name": "Nile Drama",
+     "urls": [
+      "http://185.9.2.18/chid_352/index.m3u8"
+     ]
+    },
+    {
      "name": "Oscar Movies Bhojpuri",
      "urls": [
       "https://cdn.pishow.tv/ott/live/233/master.m3u8"
@@ -5470,7 +5198,7 @@
     {
      "name": "哈尔滨影视",
      "urls": [
-      "http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild"
+      "http://stream.hrbtv.net/yspd/sd/live.m3u8"
      ]
     },
     {
@@ -5545,12 +5273,6 @@
      "name": "倚天屠龙记",
      "urls": [
       "https://live.metshop.top/huya/23734246"
-     ]
-    },
-    {
-     "name": "倩女幽魂人间道",
-     "urls": [
-      "http://jsmov2.a.yximgs.com/bs3/video-hls/5250634317044855747_hlsb.m3u8"
      ]
     },
     {
@@ -5884,12 +5606,6 @@
      ]
     },
     {
-     "name": "东阳影视生活",
-     "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8"
-     ]
-    },
-    {
      "name": "句容影院",
      "urls": [
       "http://jrlive.jrntv.com/live/_definst_/yingshis/chunklist_w1994429382.m3u8?zjiangsd"
@@ -5996,12 +5712,6 @@
       "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226884/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/都市剧场.png"
-    },
-    {
-     "name": "AVA Series",
-     "urls": [
-      "https://avaserieshls.wns.live/hls/stream.m3u8"
-     ]
     },
     {
      "name": "BBC Drama",
@@ -6241,12 +5951,6 @@
      ]
     },
     {
-     "name": "Investigation Discovery (France)",
-     "urls": [
-      "http://192.99.186.30/stream/81/index.m3u8"
-     ]
-    },
-    {
      "name": "Animal Planet 美国",
      "urls": [
       "http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8"
@@ -6464,6 +6168,12 @@
      ]
     },
     {
+     "name": "JapanimTV",
+     "urls": [
+      "https://foxkidstv.be:3369/stream/play.m3u8"
+     ]
+    },
+    {
      "name": "Disney Channel Latin America Panregional HD",
      "urls": [
       "http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8"
@@ -6603,12 +6313,6 @@
      ]
     },
     {
-     "name": "7X Music",
-     "urls": [
-      "https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8"
-     ]
-    },
-    {
      "name": "MTV Live",
      "urls": [
       "http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8"
@@ -6641,7 +6345,7 @@
     {
      "name": "Arirang TV",
      "urls": [
-      "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
+      "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
      ]
     },
     {
@@ -6963,12 +6667,6 @@
      ]
     },
     {
-     "name": "Đà Nẵng TV2",
-     "urls": [
-      "https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8"
-     ]
-    },
-    {
      "name": "Đồng Tháp TV2",
      "urls": [
       "https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8"
@@ -7098,7 +6796,7 @@
     {
      "name": "CNA",
      "urls": [
-      "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8"
+      "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8"
      ],
      "logo": "https://gitee.com/suxuang/TVlogo/raw/main/img/ChannelAsia.png"
     },
@@ -7175,13 +6873,6 @@
      ]
     },
     {
-     "name": "FashionTV Secrets",
-     "urls": [
-      "https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b&AV_APPNAME=[ADS.APP_NAME]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_CCPA=[ADS.US_PRIVACY]&AV_CLIENT_SECTION=ftv_secrets&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_CAT=IAB7&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_EPISODE=&AV_CONTENT_GENRE=fashion+and+lifestyle&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_KEYWORDS=&AV_CONTENT_LANGUAGE=en&AV_CONTENT_LENGTH=&AV_CONTENT_NETWORK=&AV_CONTENT_PROVIDER=FTV&AV_CONTENT_RATING=R&AV_CONTENT_SEASON=&AV_CONTENT_SERIES=&AV_CONTENT_TITLE=&AV_CONTENT_URL=&AV_DNT=[ADS.DNT]&AV_GDPR=[ADS.GDPR]&AV_HEIGHT=[ADS.H]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_OSVERS=[ADS.DEVICE_OSV]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_VAUTH=[ADS.VAUTH]&AV_WIDTH=[ADS.W]&Content_Id=[ADS.ADS_CONTENTID]&ads.vidaa_ads_param=1191723366&cb=[CACHEBUSTER]&content_channel_name=ftv+-fashiontv+Secrets&content_livestream=1"
-     ],
-     "logo": "https://i.ibb.co/fVGJyCC8/w512.png"
-    },
-    {
      "name": "Fox Weather",
      "urls": [
       "https://247wlive.foxweather.com/stream/index_1280x720.m3u8"
@@ -7248,7 +6939,7 @@
     {
      "name": "RT News",
      "urls": [
-      "https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8"
+      "https://rt-glb.rttv.com/live/rtnews/playlist.m3u8"
      ],
      "logo": "https://cdn.jsdelivr.net/gh/Meroser/IPTV@main/TVlogo/RT_News.png"
     },
@@ -7490,13 +7181,6 @@
       "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8"
      ],
      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/ABP_Ganga.svg/500px-ABP_Ganga.svg.png"
-    },
-    {
-     "name": "ABP Majha",
-     "urls": [
-      "https://cdn.pishow.tv/ott/live/471/master.m3u8"
-     ],
-     "logo": "https://dtil.tmsimg.com/assets/s142521_ld_h15_aa.png?lock=720x540"
     },
     {
      "name": "ABP News",
@@ -7750,13 +7434,6 @@
      "logo": "https://i.imgur.com/jy3UfCe.png"
     },
     {
-     "name": "CBS News Miami",
-     "urls": [
-      "https://cbsn-mia.cbsnstream.cbsnews.com/out/v1/ac174b7938264d24ae27e56f6584bca0/master.m3u8"
-     ],
-     "logo": "https://i.imgur.com/DExbVa9.png"
-    },
-    {
      "name": "CBS News Sacramento",
      "urls": [
       "https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8"
@@ -7846,13 +7523,6 @@
       "https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8"
      ],
      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png"
-    },
-    {
-     "name": "CNN Originals",
-     "urls": [
-      "https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8"
-     ],
-     "logo": "https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png"
     },
     {
      "name": "CNN Prima News",
@@ -8435,13 +8105,6 @@
      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_INDIA/images/LOGO_HD/image.png"
     },
     {
-     "name": "News18 Kerala",
-     "urls": [
-      "https://n18syndication.akamaized.net/bpk-tv/News18_Kerala_NW18_MOB/output01/master.m3u8"
-     ],
-     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_KERALA/images/LOGO_HD/image.png"
-    },
-    {
      "name": "News18 Marathi",
      "urls": [
       "https://n18syndication.akamaized.net/bpk-tv/News18_Lokmat_NW18_MOB/output01/master.m3u8"
@@ -8500,7 +8163,7 @@
     {
      "name": "Newsmax 2",
      "urls": [
-      "https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist.m3u8"
+      "https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8"
      ],
      "logo": "https://i.imgur.com/iE1izWq.png"
     },
@@ -8563,7 +8226,7 @@
     {
      "name": "OAN Plus",
      "urls": [
-      "https://a-cdn.herringnetwork.com/affiliate/oane/playlist.m3u8"
+      "https://oan-plus-tcl.amagi.tv/playlist.m3u8"
      ],
      "logo": "https://i.imgur.com/T9VhMAD.png"
     },
@@ -8657,13 +8320,6 @@
       "https://pnt.janusmedia.tv/hls/pnt.m3u8"
      ],
      "logo": "https://i.imgur.com/NklUi6Y.png"
-    },
-    {
-     "name": "Puthiya Thalaimurai",
-     "urls": [
-      "https://cdn.pishow.tv/ott/live/1261/master.m3u8"
-     ],
-     "logo": "https://dtil.tmsimg.com/assets/s143692_ld_h15_aa.png?lock=720x540"
     },
     {
      "name": "Puthiya Thalaimurai Express",
@@ -9114,13 +8770,6 @@
      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png"
     },
     {
-     "name": "Telefe",
-     "urls": [
-      "http://45.173.231.22:8000/play/a053/index.m3u8"
-     ],
-     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png"
-    },
-    {
      "name": "TNT Sports (Argentina)",
      "urls": [
       "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8"
@@ -9172,7 +8821,7 @@
     {
      "name": "ACTV (Belgium)",
      "urls": [
-      "https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8"
+      "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8"
      ],
      "logo": "https://files.catbox.moe/8v2y8m.png"
     },
@@ -9219,13 +8868,6 @@
      "logo": "https://i.imgur.com/qiVfsfB.png"
     },
     {
-     "name": "Sony Channel (Brazil)",
-     "urls": [
-      "http://170.83.16.50/SONY_CHANNEL/index.m3u8"
-     ],
-     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png"
-    },
-    {
      "name": "TV BRICS Portuguese",
      "urls": [
       "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8"
@@ -9266,6 +8908,13 @@
       "https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8"
      ],
      "logo": "https://i.imgur.com/GKc7RFz.png"
+    },
+    {
+     "name": "RTLup",
+     "urls": [
+      "https://s6.hopslan.com/rtltupz/index.m3u8"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png"
     },
     {
      "name": "Canal 5 Puerto Montt",
@@ -9361,7 +9010,7 @@
     {
      "name": "HGTV (Czech Republic)",
      "urls": [
-      "http://88.212.7.14/live/hgtv_hun/index.m3u8"
+      "http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8"
      ],
      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8e/HGTV_2015_Purple.svg/revision/latest?cb=20170704124303"
     },
@@ -9403,7 +9052,7 @@
     {
      "name": "Spektrum (Czech Republic)",
      "urls": [
-      "http://88.212.7.14/live/spektrum_hun/index.m3u8"
+      "http://88.212.15.50/live/test_spektrum/playlist.m3u8"
      ],
      "logo": "https://i.imgur.com/F5Uosum.png"
     },
@@ -9424,7 +9073,7 @@
     {
      "name": "TLC (Czech Republic)",
      "urls": [
-      "http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8"
+      "http://88.212.7.14/live/tlc_hungary/index.m3u8"
      ],
      "logo": "https://static.wikia.nocookie.net/logopedia/images/b/b1/TLC_%282021%29.svg/revision/latest?cb=20220703193228"
     },
@@ -9585,7 +9234,7 @@
     {
      "name": "FashionTV Paris L'Original",
      "urls": [
-      "https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8"
+      "https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8"
      ],
      "logo": "https://i.imgur.com/GFTAN5Q.png"
     },
@@ -9965,13 +9614,6 @@
      "urls": [
       "https://moviethls.wns.live/hls/stream.m3u8"
      ]
-    },
-    {
-     "name": "Kanal Jadid",
-     "urls": [
-      "https://kjhls.wns.live/hls/stream.m3u8"
-     ],
-     "logo": "https://i.imgur.com/7oGGgfD.png"
     },
     {
      "name": "Persiana Nostalgia",
@@ -10391,13 +10033,6 @@
       "http://176.118.197.101/START_AIR/index.m3u8"
      ],
      "logo": "https://images.iptv.rt.ru/images/d60qp8omife4gis72tk0.png"
-    },
-    {
-     "name": "viju+ Megahit HD",
-     "urls": [
-      "http://46.53.200.153:7777/play/Viju_Megahit_HD/index.m3u8"
-     ],
-     "logo": "https://i.imgur.com/oIQNddV.png"
     },
     {
      "name": "Saudi Thaqafiya TV",
@@ -10862,20 +10497,6 @@
      "logo": "https://i.imgur.com/MiPdjSX.png"
     },
     {
-     "name": "Midpen Media Center Channel 30",
-     "urls": [
-      "https://5c2974786200d.streamlock.net/live-chan30/ngrp:ch30_all/playlist.m3u8"
-     ],
-     "logo": "https://i.imgur.com/RPJiolQ.png"
-    },
-    {
-     "name": "Midpen Media Center Channel 75",
-     "urls": [
-      "https://5c2974786200d.streamlock.net/live-chan75/ngrp:ch75_all/playlist.m3u8"
-     ],
-     "logo": "https://i.imgur.com/RPJiolQ.png"
-    },
-    {
      "name": "MRVTV Channel 44",
      "urls": [
       "https://livestream.telvue.com/madrivervalleytv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
@@ -10986,13 +10607,6 @@
       "https://livestream.telvue.com/nctv791/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
      ],
      "logo": "https://i.imgur.com/64sZVF9.jpg"
-    },
-    {
-     "name": "OnTV4U",
-     "urls": [
-      "https://ontv4u-orka.b-cdn.net/ONTV4U-ORKA/index.m3u8"
-     ],
-     "logo": "https://i.imgur.com/yaCK1Mh.png"
     },
     {
      "name": "PBS Antiques Roadshow",
@@ -11188,13 +10802,6 @@
       "https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8"
      ],
      "logo": "https://i.imgur.com/rhIwUcQ.png"
-    },
-    {
-     "name": "4TV News",
-     "urls": [
-      "https://fta.ektv.in/live/647/master.m3u8"
-     ],
-     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/4_TV.png"
     },
     {
      "name": "ABP Sanjha",
@@ -11416,7 +11023,7 @@
     {
      "name": "History (Bulgaria)",
      "urls": [
-      "http://88.212.15.50/live/test_history/playlist.m3u8"
+      "http://88.212.7.14/live/history_hun/index.m3u8"
      ]
     },
     {
@@ -11464,14 +11071,14 @@
     {
      "name": "Film+ (Czech Republic)",
      "urls": [
-      "http://88.212.7.14/live/film_plus_hun_atk/index.m3u8"
+      "http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8"
      ],
      "logo": "https://i.imgur.com/OBYuY3S.png"
     },
     {
      "name": "TV Paprika (Czech Republic)",
      "urls": [
-      "http://88.212.7.14/live/parpika_hun/index.m3u8"
+      "http://88.212.15.50/live/test_parpika_tv_sd_hevc/playlist.m3u8"
      ],
      "logo": "https://i.imgur.com/NSabYyT.png"
     },
@@ -11481,6 +11088,13 @@
       "http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8"
      ],
      "logo": "https://i.imgur.com/DyT5pKB.png"
+    },
+    {
+     "name": "Eurosport 2 Germany",
+     "urls": [
+      "http://46.244.99.71:8181/stream/74/index.m3u8"
+     ],
+     "logo": "https://i.imgur.com/f56dHgR.png"
     },
     {
      "name": "L'Equipe",
@@ -11922,13 +11536,6 @@
      "logo": "https://i.imgur.com/PrxwKDw.png"
     },
     {
-     "name": "The Unmute",
-     "urls": [
-      "https://stream.ottlive.co.in/unmute/index.m3u8"
-     ],
-     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/unmute.png"
-    },
-    {
      "name": "TV Sim Cachoeiro",
      "urls": [
       "https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8"
@@ -11936,11 +11543,11 @@
      "logo": "https://i.imgur.com/t5oUK3C.png"
     },
     {
-     "name": "Caracol Internacional",
+     "name": "La Metro TV",
      "urls": [
-      "http://45.5.117.57:8200/play/a0e9/index.m3u8"
+      "https://jireh-8-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/metropolitanatv/metropolitanatv.smil/playlist.m3u8"
      ],
-     "logo": "https://i.imgur.com/h7LWbt5.png"
+     "logo": "https://i.imgur.com/0aoI5Zd.jpeg"
     },
     {
      "name": "CafeTV24",
@@ -11983,6 +11590,13 @@
       "http://185.227.34.179:8080/tvp-rozrywka/index.m3u8"
      ],
      "logo": "https://i.imgur.com/05Vx5px.png"
+    },
+    {
+     "name": "Nostalgia (Russia)",
+     "urls": [
+      "http://176.118.197.101/Nostalgiya/index.m3u8"
+     ],
+     "logo": "https://i.imgur.com/YBdBc0J.png"
     },
     {
      "name": "AFTV",
@@ -12076,6 +11690,12 @@
      ]
     },
     {
+     "name": "ART (Russia)",
+     "urls": [
+      "http://89.104.114.24:8080/art/index.m3u8"
+     ]
+    },
+    {
      "name": "MBC FM (1080p)",
      "urls": [
       "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8"
@@ -12100,9 +11720,27 @@
      ]
     },
     {
+     "name": "MBC Jeju (제주 MBC)",
+     "urls": [
+      "https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8"
+     ]
+    },
+    {
      "name": "AXN Black (Poland) (576i)",
      "urls": [
       "http://92.114.85.87:8014/play/a00h/index.m3u8"
+     ]
+    },
+    {
+     "name": "AXN (Brazil) (720p)",
+     "urls": [
+      "http://170.83.16.50/AXN/index.m3u8"
+     ]
+    },
+    {
+     "name": "CNN",
+     "urls": [
+      "https://tvsen6.aynaott.com/cnn/index.m3u8"
      ]
     },
     {
@@ -12139,12 +11777,6 @@
      "name": "Discovery Home & Health Latin America South",
      "urls": [
       "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8"
-     ]
-    },
-    {
-     "name": "Fashion Finds",
-     "urls": [
-      "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8"
      ]
     },
     {
@@ -12281,24 +11913,6 @@
      ]
     },
     {
-     "name": "Zhejiang TV International",
-     "urls": [
-      "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8"
-     ]
-    },
-    {
-     "name": "新昌休闲影视",
-     "urls": [
-      "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8"
-     ]
-    },
-    {
-     "name": "餘姚姚江文化",
-     "urls": [
-      "https://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8"
-     ]
-    },
-    {
      "name": "大象功夫",
      "urls": [
       "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226962/1.m3u8?fmt=ts2hls"
@@ -12320,6 +11934,12 @@
      "name": "DAAI TV",
      "urls": [
       "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8"
+     ]
+    },
+    {
+     "name": "中华特产",
+     "urls": [
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226585/index.m3u8"
      ]
     },
     {
@@ -12345,5 +11965,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "主推版 · 点播 80 源 · 直播 1704 台 · 更新于 2026-11-27"
+ "notice": "主推版 · 点播 80 源 · 直播 1645 台 · 更新于 2026-11-29"
 }
