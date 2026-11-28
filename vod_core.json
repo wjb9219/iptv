@@ -424,6 +424,17 @@
    "filterable": 1
   },
   {
+   "key": "sefe37043f",
+   "name": "🏂奥特┃直连",
+   "type": 3,
+   "api": "csp_Auete",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": "https://haozhansou.com/",
+   "filterable": 1
+  },
+  {
    "key": "sd0ee52b98",
    "name": "🗽┃六九┃美剧",
    "type": 3,
@@ -442,6 +453,16 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "https://www.libvio.pw/"
+  },
+  {
+   "key": "sa6a95486c",
+   "name": "👾Ikanbot",
+   "type": 3,
+   "api": "csp_Ikanbot",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://www2.ikanbot.com"
   },
   {
    "key": "s5d3b52e72",
@@ -486,17 +507,6 @@
    "jar": "https://jihulab.com/zhulr7765/tvbox/-/raw/main/jar/spider.jar"
   },
   {
-   "key": "sefe37043f",
-   "name": "🏂奥特┃直连",
-   "type": 3,
-   "api": "csp_Auete",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "ext": "https://haozhansou.com/",
-   "filterable": 1
-  },
-  {
    "key": "s455e496be",
    "name": "💕速看100[V2]",
    "type": 3,
@@ -514,6 +524,19 @@
    "searchable": 1,
    "ext": "https://api123.adys.app/xgapp.php/v3/",
    "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "sa99f7b0bc",
+   "name": "🎶明星┃MV",
+   "type": 1,
+   "api": "https://mv.wogg.link/mv/vod",
+   "style": {
+    "type": "oval"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
    "filterable": 1
   },
   {
@@ -606,48 +629,6 @@
     "日韩综艺",
     "欧美综艺"
    ]
-  },
-  {
-   "key": "s648daf401",
-   "name": "爱瓜TV",
-   "type": 4,
-   "api": "http://zhangqun1818.serv00.net/aigua1.php",
-   "searchable": 1,
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "changeable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s73590f9a8",
-   "name": "旺旺短剧",
-   "type": 1,
-   "api": "http://zhangqun1818.serv00.net/ww.php",
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "searchable": 1,
-   "changeable": 0,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s4ae848877",
-   "name": "CNTV低分辨",
-   "type": 1,
-   "api": "http://zhangqun1818.serv00.net/cctv.php",
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "changeable": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
   },
   {
    "key": "s7ff7b5cbd",
@@ -1041,6 +1022,17 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
+  },
+  {
+   "key": "s0932fafd6",
+   "name": "金牌影院[py]",
+   "type": 3,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://clun.top/py/goldmedal.py",
+   "order_num": 5,
+   "ext": ""
   }
  ],
  "lives": [],
@@ -1058,5 +1050,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "共 80 个点播源 · 更新于 2026-11-27"
+ "notice": "共 80 个点播源 · 更新于 2026-11-29"
 }
