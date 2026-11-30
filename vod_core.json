@@ -280,16 +280,40 @@
    "hide": 1
   },
   {
-   "key": "s5d33df9ce",
-   "name": "🍊┃在线┃外剧",
-   "type": 3,
-   "api": "csp_Zxzj",
-   "timeout": 15,
+   "key": "sc5d9dbc17",
+   "name": "🍀┃天堂┃资源",
+   "type": 1,
+   "api": "https://api.dyttcj.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
-   "changeable": 1,
-   "ext": "https://www.zxzjhd.com/",
-   "filterable": 1
+   "filterable": 1,
+   "categories": [
+    "韩国剧",
+    "欧美剧",
+    "台湾剧",
+    "战争片",
+    "国产剧",
+    "大陆综艺"
+   ],
+   "hide": 1
+  },
+  {
+   "key": "s0e180cc42",
+   "name": "🍀┃巨量┃资源",
+   "type": 1,
+   "api": "https://api.juliang.live/api/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "韩国剧",
+    "欧美剧",
+    "台湾剧",
+    "战争片",
+    "国产剧",
+    "大陆综艺"
+   ],
+   "hide": 1
   },
   {
    "key": "s0739d682c",
@@ -424,6 +448,18 @@
    "filterable": 1
   },
   {
+   "key": "s5d33df9ce",
+   "name": "🍊┃在线┃外剧",
+   "type": 3,
+   "api": "csp_Zxzj",
+   "timeout": 15,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "ext": "https://www.zxzjhd.com/",
+   "filterable": 1
+  },
+  {
    "key": "sd0ee52b98",
    "name": "🗽┃六九┃美剧",
    "type": 3,
@@ -537,6 +573,16 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
+   "filterable": 1
+  },
+  {
+   "key": "sa90fe9f91",
+   "name": "优质 | 采集",
+   "type": 1,
+   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+   "quickSearch": 1,
+   "searchable": 1,
+   "changeable": 1,
    "filterable": 1
   },
   {
@@ -673,15 +719,6 @@
    "filterable": 1
   },
   {
-   "key": "s7ff7b5cbd",
-   "name": "高清电影[py]",
-   "type": 3,
-   "api": "https://clun.top/py/高清电影.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "sd26badd1b",
    "name": "🥭4K┃影院",
    "api": "https://bitbucket.org/guot55/ygbh/raw/main/pro/py/4K影院.py",
@@ -808,16 +845,6 @@
    "filterable": 1
   },
   {
-   "key": "sf2c5e734f",
-   "name": "瓜子[py]",
-   "type": 3,
-   "api": "https://clun.top/py/guazi.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
    "key": "s7eca48a86",
    "name": "片库[py]",
    "type": 3,
@@ -845,28 +872,10 @@
    "filterable": 1
   },
   {
-   "key": "scfbf01652",
-   "name": "酷客[py]",
-   "type": 3,
-   "api": "https://clun.top/py/8kvod.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "sca69953b1",
    "name": "河豚[py]",
    "type": 3,
    "api": "https://clun.top/py/pufferfish.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s95c3c7f52",
-   "name": "PPnix[py]",
-   "type": 3,
-   "api": "https://clun.top/py/ppnix.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -890,15 +899,6 @@
    "filterable": 1
   },
   {
-   "key": "sf53052d6c",
-   "name": "可可追剧[py]",
-   "type": 3,
-   "api": "https://clun.top/py/kkys.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "s4345a9991",
    "name": "布布追剧[py]",
    "type": 3,
@@ -906,26 +906,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
-  },
-  {
-   "key": "s67dcb431a",
-   "name": "袋鼠影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/dsystv.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "see3c95905",
-   "name": "影视天堂[py]",
-   "type": 3,
-   "api": "https://clun.top/py/ysttv.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
   },
   {
    "key": "sb09b3894d",
@@ -957,38 +937,10 @@
    "filterable": 1
   },
   {
-   "key": "s455a32512",
-   "name": "蛋挞影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/dantatv.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s94fdbbf4b",
-   "name": "阳光影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/yangguang.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "sf0fa6462b",
    "name": "骚火影视[py]",
    "type": 3,
    "api": "https://clun.top/py/saohuo.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s0b8fe0aed",
-   "name": "多多影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/duoduo.py",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
@@ -1002,25 +954,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s8f652d511",
-   "name": "剧OK[py]",
-   "type": 3,
-   "api": "https://clun.top/py/juok3.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s76e1b0ad7",
-   "name": "荐片[js]",
-   "type": 3,
-   "api": "https://clun.top/js/荐片.js",
-   "searchable": 1,
-   "quickSearch": 1,
    "filterable": 1
   },
   {
@@ -1040,6 +973,103 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
+  },
+  {
+   "key": "sdd842c556",
+   "name": "聚合短剧[js]",
+   "type": 3,
+   "api": "https://clun.top/js/聚合短剧.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.33
+   },
+   "changeable": 1,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "sbcbf76db2",
+   "name": "番茄动漫[py]",
+   "type": 3,
+   "api": "https://clun.top/py/fqdm.py",
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "s0932fafd6",
+   "name": "金牌影院[py]",
+   "type": 3,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://clun.top/py/goldmedal.py",
+   "order_num": 5,
+   "ext": ""
+  },
+  {
+   "key": "sbd677088c",
+   "name": "奇优动漫[py]",
+   "type": 3,
+   "api": "https://clun.top/py/奇优动漫.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "order_num": 5,
+   "ext": ""
+  },
+  {
+   "key": "s8a609fbd0",
+   "name": "粤漫动漫[py]",
+   "type": 3,
+   "api": "https://clun.top/py/粤漫.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "order_num": 5,
+   "ext": ""
+  },
+  {
+   "key": "sa5b31f503",
+   "name": "界影视[py]",
+   "type": 3,
+   "api": "https://clun.top/py/jieyingshi.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "changeable": 0
+  },
+  {
+   "key": "s17a8366c2",
+   "name": "爱瓜TV[py]",
+   "type": 3,
+   "api": "https://clun.top/py/aigua.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "order_num": 5,
+   "ext": ""
+  },
+  {
+   "key": "s85d0c0168",
+   "name": "国外剧情[py]",
+   "type": 3,
+   "api": "https://clun.top/py/guowaiju.py",
+   "quickSearch": 1,
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "sed10e827b",
+   "name": "嗨皮影视[py]",
+   "type": 3,
+   "api": "https://clun.top/py/嗨皮影视.py",
+   "quickSearch": 1,
+   "filterable": 1,
+   "playerType": 2,
+   "searchable": 1
   }
  ],
  "lives": [],
@@ -1057,5 +1087,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "共 80 个点播源 · 更新于 2026-11-30"
+ "notice": "共 80 个点播源 · 更新于 2026-12-01"
 }
