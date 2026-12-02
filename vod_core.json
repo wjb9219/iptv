@@ -316,6 +316,18 @@
    "hide": 1
   },
   {
+   "key": "s5d33df9ce",
+   "name": "🍊┃在线┃外剧",
+   "type": 3,
+   "api": "csp_Zxzj",
+   "timeout": 15,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "ext": "https://www.zxzjhd.com/",
+   "filterable": 1
+  },
+  {
    "key": "s0739d682c",
    "name": "📔┃厂长┃不卡",
    "type": 3,
@@ -448,18 +460,6 @@
    "filterable": 1
   },
   {
-   "key": "s5d33df9ce",
-   "name": "🍊┃在线┃外剧",
-   "type": 3,
-   "api": "csp_Zxzj",
-   "timeout": 15,
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "ext": "https://www.zxzjhd.com/",
-   "filterable": 1
-  },
-  {
    "key": "sd0ee52b98",
    "name": "🗽┃六九┃美剧",
    "type": 3,
@@ -560,19 +560,6 @@
    "searchable": 1,
    "ext": "https://api123.adys.app/xgapp.php/v3/",
    "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "sa99f7b0bc",
-   "name": "🎶明星┃MV",
-   "type": 1,
-   "api": "https://mv.wogg.link/mv/vod",
-   "style": {
-    "type": "oval"
-   },
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
    "filterable": 1
   },
   {
@@ -1059,6 +1046,15 @@
    "quickSearch": 1,
    "changeable": 1,
    "filterable": 1
+  },
+  {
+   "key": "s76e1b0ad7",
+   "name": "荐片[js]",
+   "type": 3,
+   "api": "https://clun.top/js/荐片.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
   }
  ],
  "lives": [],
@@ -1076,5 +1072,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "共 80 个点播源 · 更新于 2026-12-02"
+ "notice": "共 80 个点播源 · 更新于 2026-12-03"
 }
