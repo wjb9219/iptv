@@ -316,6 +316,18 @@
    "hide": 1
   },
   {
+   "key": "s5d33df9ce",
+   "name": "🍊┃在线┃外剧",
+   "type": 3,
+   "api": "csp_Zxzj",
+   "timeout": 15,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "ext": "https://www.zxzjhd.com/",
+   "filterable": 1
+  },
+  {
    "key": "s0739d682c",
    "name": "📔┃厂长┃不卡",
    "type": 3,
@@ -448,18 +460,6 @@
    "filterable": 1
   },
   {
-   "key": "s5d33df9ce",
-   "name": "🍊┃在线┃外剧",
-   "type": 3,
-   "api": "csp_Zxzj",
-   "timeout": 15,
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "ext": "https://www.zxzjhd.com/",
-   "filterable": 1
-  },
-  {
    "key": "sd0ee52b98",
    "name": "🗽┃六九┃美剧",
    "type": 3,
@@ -560,19 +560,6 @@
    "searchable": 1,
    "ext": "https://api123.adys.app/xgapp.php/v3/",
    "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "sa99f7b0bc",
-   "name": "🎶明星┃MV",
-   "type": 1,
-   "api": "https://mv.wogg.link/mv/vod",
-   "style": {
-    "type": "oval"
-   },
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
    "filterable": 1
   },
   {
@@ -1066,7 +1053,7 @@
    "type": 3,
    "api": "https://clun.top/js/荐片.js",
    "searchable": 1,
-   "quickSearch": 0,
+   "quickSearch": 1,
    "filterable": 1
   },
   {
@@ -1334,17 +1321,6 @@
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/lf_live.txt"
   },
   {
-   "key": "s4cd91b6d8",
-   "name": "🅱️┃米爱┃影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1,
-   "jar": "./libs/jar/HCCX.jar",
-   "ext": "https://raw.liucn.cc/box/libs/hccx/米爱影视.json"
-  },
-  {
    "key": "s75c2acf06",
    "name": "AList",
    "type": 3,
@@ -1406,6 +1382,17 @@
    "quickSearch": 0,
    "filterable": 1,
    "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/鸭奈非4K.json"
+  },
+  {
+   "key": "s661982403",
+   "name": "🔥┃骚火┃电影",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 1,
+   "jar": "./libs/jar/c.jar",
+   "ext": "https://raw.liucn.cc/box/libs/c/骚火2.json"
   },
   {
    "key": "s73734a340",
@@ -1518,17 +1505,6 @@
    "ext": "https://raw.liucn.cc/box/libs/xyq/VS影院.json"
   },
   {
-   "key": "s99a374a04",
-   "name": "⛈┃素白白┃影视",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1,
-   "jar": "./libs/jar/XYQH.jar",
-   "ext": "https://raw.liucn.cc/box/libs/xyq/素白白.json"
-  },
-  {
    "key": "s551470784",
    "name": "🍖┃电影牛┃影院",
    "type": 3,
@@ -1549,17 +1525,6 @@
    "filterable": 1,
    "jar": "./libs/jar/c.jar",
    "ext": "https://raw.liucn.cc/box/libs/c/热播之家.json"
-  },
-  {
-   "key": "s661982403",
-   "name": "🔥┃骚火┃电影",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1,
-   "jar": "./libs/jar/c.jar",
-   "ext": "https://raw.liucn.cc/box/libs/c/骚火2.json"
   },
   {
    "key": "se0ef4ac06",
@@ -1606,6 +1571,17 @@
    "ext": "https://raw.liucn.cc/box/libs/hccx/胖虎.json"
   },
   {
+   "key": "sf6a5b4ea5",
+   "name": "🌊┃蛋蛋┃影院",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 1,
+   "jar": "./libs/jar/HCCX.jar",
+   "ext": "https://raw.liucn.cc/box/libs/hccx/蛋蛋影视.json"
+  },
+  {
    "key": "s61703c163",
    "name": "🐢┃达龟┃影院",
    "type": 3,
@@ -1615,17 +1591,6 @@
    "filterable": 1,
    "jar": "./libs/jar/HCCX.jar",
    "ext": "https://raw.liucn.cc/box/libs/hccx/达达龟影视.json"
-  },
-  {
-   "key": "s9f8970f81",
-   "name": "🦝┃黑狐┃影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1,
-   "jar": "./libs/jar/HCCX.jar",
-   "ext": "https://raw.liucn.cc/box/libs/hccx/黑狐影视.json"
   },
   {
    "key": "s7822365cc",
@@ -1683,15 +1648,15 @@
    "ext": "https://raw.liucn.cc/box/libs/hccx/奇优影视.json"
   },
   {
-   "key": "s6e801938f",
-   "name": "🅱️┃疯狗┃影视",
+   "key": "scf52c55d9",
+   "name": "🅱️┃超前┃点播",
    "type": 3,
    "api": "csp_XBPQ",
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 1,
    "jar": "./libs/jar/HCCX.jar",
-   "ext": "https://raw.liucn.cc/box/libs/hccx/疯狗影视.json"
+   "ext": "https://raw.liucn.cc/box/libs/hccx/超前B站.json"
   },
   {
    "key": "sb27147aaa",
@@ -1703,17 +1668,6 @@
    "filterable": 1,
    "jar": "./libs/jar/HCCX.jar",
    "ext": "https://raw.liucn.cc/box/libs/hccx/五五影视.json"
-  },
-  {
-   "key": "sf69301c42",
-   "name": "🅱️┃视觉┃影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1,
-   "jar": "./libs/jar/HCCX.jar",
-   "ext": "https://raw.liucn.cc/box/libs/hccx/新视觉影视.json"
   },
   {
    "key": "se0f64587f",
@@ -1747,6 +1701,17 @@
    "filterable": 1,
    "jar": "./libs/jar/HCCX.jar",
    "ext": "https://raw.liucn.cc/box/libs/hccx/348影视.json"
+  },
+  {
+   "key": "s46dd14d8f",
+   "name": "🅱️┃┃YYDS┃影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 1,
+   "jar": "./libs/jar/HCCX.jar",
+   "ext": "https://raw.liucn.cc/box/libs/hccx/YYDS影视.json"
   },
   {
    "key": "s294ff68a2",
@@ -1804,6 +1769,17 @@
    "ext": "https://raw.liucn.cc/box/libs/hccx/lkvod.json"
   },
   {
+   "key": "se681b07aa",
+   "name": "🐼维奇丨动漫",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 1,
+   "jar": "./libs/jar/HCCX.jar",
+   "ext": "https://raw.liucn.cc/box/libs/hccx/维奇动漫.json"
+  },
+  {
    "key": "s7f5c33ab9",
    "name": "🐧企鹅┃直播",
    "type": 3,
@@ -1841,16 +1817,6 @@
    "ext": "https://raw.liucn.cc/box/libs/hccx/短视频聚合.json"
   },
   {
-   "key": "s333ac328a",
-   "name": "动漫巴士1",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1,
-   "ext": "https://www.yingm.cc/dm/json/Dm84.json"
-  },
-  {
    "key": "s8dd7676a1",
    "name": "动漫┃直链",
    "type": 3,
@@ -1869,16 +1835,6 @@
    "quickSearch": 0,
    "filterable": 1,
    "ext": "https://www.yingm.cc/dm/json/去看吧.json"
-  },
-  {
-   "key": "s7ac5c9002",
-   "name": "维奇动漫",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1,
-   "ext": "https://www.yingm.cc/dm/json/维奇.json"
   },
   {
    "key": "s5a9f1e8d5",
@@ -1951,11 +1907,31 @@
    "filterable": 1
   },
   {
+   "key": "s768de7e62",
+   "name": "来看点播",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://clun.top/js/s/来看.json",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
    "key": "s45f138f51",
    "name": "布卡影视",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://clun.top/js/s/布卡.json",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "s94533a260",
+   "name": "一帆影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://clun.top/js/s/一帆.json",
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 1
@@ -2099,6 +2075,16 @@
    "quickSearch": 0,
    "filterable": 1,
    "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/无极影院.json"
+  },
+  {
+   "key": "sd7388b739",
+   "name": "☺大米星球",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 1,
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/大米星球.json"
   },
   {
    "key": "s5162d49bf",
@@ -2561,26 +2547,15 @@
    "filterable": 1
   },
   {
-   "key": "sf6a5b4ea5",
-   "name": "🌊┃蛋蛋┃影院",
+   "key": "s9f8970f81",
+   "name": "🦝┃黑狐┃影视",
    "type": 3,
    "api": "csp_XBPQ",
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 1,
    "jar": "./libs/jar/HCCX.jar",
-   "ext": "https://raw.liucn.cc/box/libs/hccx/蛋蛋影视.json"
-  },
-  {
-   "key": "scf52c55d9",
-   "name": "🅱️┃超前┃点播",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1,
-   "jar": "./libs/jar/HCCX.jar",
-   "ext": "https://raw.liucn.cc/box/libs/hccx/超前B站.json"
+   "ext": "https://raw.liucn.cc/box/libs/hccx/黑狐影视.json"
   },
   {
    "key": "sb371661c3",
@@ -2871,17 +2846,6 @@
    "ext": "https://raw.liucn.cc/box/libs/hccx/歌曲.json"
   },
   {
-   "key": "s266296033",
-   "name": "🅱️┃音悦┃合集",
-   "type": 3,
-   "api": "csp_Bili",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1,
-   "jar": "./libs/jar/HCCX.jar",
-   "ext": "https://raw.liucn.cc/box/libs/hccx/音悦.json"
-  },
-  {
    "key": "s2fc2921bd",
    "name": "🥝农民",
    "type": 3,
@@ -2980,6 +2944,16 @@
    "quickSearch": 0,
    "filterable": 1,
    "ext": "http://xhztv.top/xhz/sub/高中课堂.json"
+  },
+  {
+   "key": "s7ac5c9002",
+   "name": "维奇动漫",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 1,
+   "ext": "https://www.yingm.cc/dm/json/维奇.json"
   },
   {
    "key": "s532a33d34",
@@ -3217,6 +3191,22 @@
    "filterable": 1
   },
   {
+   "key": "s5ebe7c5ce",
+   "name": "🐟┃斗鱼┃直播",
+   "playerType": 1,
+   "type": 3,
+   "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
+   "ext": "https://raw.liucn.cc/box/libs/js/斗鱼直播.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.755
+   },
+   "searchable": 1,
+   "quickSearch": 0,
+   "changeable": 0,
+   "filterable": 1
+  },
+  {
    "key": "sff6279cd6",
    "name": "🔥┃低端┃Js",
    "type": 3,
@@ -3318,6 +3308,16 @@
    "filterable": 1
   },
   {
+   "key": "s7fb806e38",
+   "name": "异世界",
+   "type": 3,
+   "api": "https://www.yingm.cc/dm/js/drpy.min.js",
+   "ext": "https://www.yingm.cc/dm/js/异世界.js",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
    "key": "sc3189596c",
    "name": "💥JRKAN直播(体育)",
    "type": 3,
@@ -3328,6 +3328,21 @@
     "ratio": 1
    },
    "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js/JRKAN直播.js",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "sc265b0d62",
+   "name": "💥抓饭体育(体育)",
+   "type": 3,
+   "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js/抓饭体育.js",
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 1
@@ -3362,22 +3377,6 @@
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/蓝光影院.js",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 1
-  },
-  {
-   "key": "s5ebe7c5ce",
-   "name": "🐟┃斗鱼┃直播",
-   "playerType": 1,
-   "type": 3,
-   "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
-   "ext": "https://raw.liucn.cc/box/libs/js/斗鱼直播.js",
-   "style": {
-    "type": "rect",
-    "ratio": 1.755
-   },
-   "searchable": 1,
-   "quickSearch": 0,
-   "changeable": 0,
    "filterable": 1
   },
   {
@@ -3457,6 +3456,16 @@
    "ext": "http://xhztv.top/xhz/js/虎牙直播.js"
   },
   {
+   "key": "s5fb2b3f7e",
+   "name": "🐠斗鱼直播",
+   "type": 3,
+   "api": "http://xhztv.top/xhz/js/lib/drpy2.min.js",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "http://xhztv.top/xhz/js/斗鱼直播.js"
+  },
+  {
    "key": "s5dbdbeb55",
    "name": "路漫漫",
    "type": 3,
@@ -3482,16 +3491,6 @@
    "type": 3,
    "api": "https://www.yingm.cc/dm/js/drpy2.min.js",
    "ext": "https://www.yingm.cc/dm/js/曲奇动漫.js",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1
-  },
-  {
-   "key": "s7fb806e38",
-   "name": "异世界",
-   "type": 3,
-   "api": "https://www.yingm.cc/dm/js/drpy.min.js",
-   "ext": "https://www.yingm.cc/dm/js/异世界.js",
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 1
@@ -3532,16 +3531,6 @@
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/酷云77.js",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1
-  },
-  {
-   "key": "sb417fd935",
-   "name": "影视 | Auete[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/Auete.js",
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 1
@@ -3612,30 +3601,6 @@
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/tzfile.js",
-   "quickSearch": 0,
-   "changeable": 1,
-   "timeout": 30,
-   "searchable": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s52f91c503",
-   "name": "影视 | 97tvs[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/97tvs.js",
-   "quickSearch": 0,
-   "changeable": 1,
-   "timeout": 30,
-   "searchable": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s13468e1b9",
-   "name": "影视 | rrdyw[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/rrdyw.js",
    "quickSearch": 0,
    "changeable": 1,
    "timeout": 30,
@@ -3830,11 +3795,11 @@
    "ext": "https://raw.liucn.cc/box/libs/js/a8音乐.js"
   },
   {
-   "key": "s9e8122e58",
+   "key": "s3e1328614",
    "name": "📚儿童┃启蒙",
    "type": 3,
-   "api": "https://git.yylx.win/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-   "ext": "https://szyyds.cn/tv/jx/兔小贝.js",
+   "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
+   "ext": "https://raw.liucn.cc/box/libs/js/兔小贝.js",
    "style": {
     "type": "rect",
     "ratio": 1.597
@@ -3843,16 +3808,6 @@
    "quickSearch": 0,
    "changeable": 0,
    "filterable": 1
-  },
-  {
-   "key": "s5fb2b3f7e",
-   "name": "🐠斗鱼直播",
-   "type": 3,
-   "api": "http://xhztv.top/xhz/js/lib/drpy2.min.js",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0,
-   "ext": "http://xhztv.top/xhz/js/斗鱼直播.js"
   },
   {
    "key": "sbd17f7d43",
@@ -4113,21 +4068,6 @@
     "ratio": 1
    },
    "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js/88看球.js",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1
-  },
-  {
-   "key": "sc265b0d62",
-   "name": "💥抓饭体育(体育)",
-   "type": 3,
-   "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "changeable": 0,
-   "style": {
-    "type": "rect",
-    "ratio": 1
-   },
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js/抓饭体育.js",
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 1
@@ -4423,6 +4363,18 @@
    "filterable": 1
   },
   {
+   "key": "s52f91c503",
+   "name": "影视 | 97tvs[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/97tvs.js",
+   "quickSearch": 0,
+   "changeable": 1,
+   "timeout": 30,
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
    "key": "s7efb01373",
    "name": "影视 | meow搜[js]",
    "type": 3,
@@ -4445,6 +4397,21 @@
     "ratio": 1
    },
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/JRKAN直播.js",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "s8b906698a",
+   "name": "体育 | 抓饭体育[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/抓饭体育.js",
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 1
@@ -4789,11 +4756,11 @@
    "filterable": 1
   },
   {
-   "key": "s3e1328614",
+   "key": "s9e8122e58",
    "name": "📚儿童┃启蒙·2",
    "type": 3,
-   "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
-   "ext": "https://raw.liucn.cc/box/libs/js/兔小贝.js",
+   "api": "https://git.yylx.win/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
+   "ext": "https://szyyds.cn/tv/jx/兔小贝.js",
    "style": {
     "type": "rect",
     "ratio": 1.597
@@ -5386,6 +5353,18 @@
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/ddys.js",
+   "quickSearch": 0,
+   "changeable": 1,
+   "timeout": 30,
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "s13468e1b9",
+   "name": "影视 | rrdyw[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/rrdyw.js",
    "quickSearch": 0,
    "changeable": 1,
    "timeout": 30,
@@ -6076,6 +6055,18 @@
    "searchable": 1
   },
   {
+   "key": "s95cfabb94",
+   "name": "网盘 | 云盘[jar]",
+   "type": 3,
+   "api": "csp_YunPanOne",
+   "quickSearch": 0,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 30,
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/token.json",
+   "searchable": 1
+  },
+  {
    "key": "s9dc6fd22b",
    "name": "阿里 | 纸条[jar]",
    "type": 3,
@@ -6167,6 +6158,27 @@
    "filterable": 1
   },
   {
+   "key": "se6f46a9a7",
+   "name": "😃磁力熊1",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 1,
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/磁力熊.json"
+  },
+  {
+   "key": "s8bc1cc0ef",
+   "name": "🧲狐狸┃磁力",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://bitbucket.org/guot55/ygbh/raw/main/pro/xb/狐狸磁力.json",
+   "jar": "https://bitbucket.org/guot55/ygbh/raw/main/pro/jar/xbpq.jar",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
    "key": "s74db01037",
    "name": "夸克  | 趣盘搜[jar]",
    "type": 3,
@@ -6189,27 +6201,6 @@
    "timeout": 30,
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/token.json",
    "searchable": 1
-  },
-  {
-   "key": "se6f46a9a7",
-   "name": "😃磁力熊1",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1,
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/磁力熊.json"
-  },
-  {
-   "key": "s8bc1cc0ef",
-   "name": "🧲狐狸┃磁力",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://bitbucket.org/guot55/ygbh/raw/main/pro/xb/狐狸磁力.json",
-   "jar": "https://bitbucket.org/guot55/ygbh/raw/main/pro/jar/xbpq.jar",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1
   },
   {
    "key": "s4aa40a0d2",
@@ -6243,18 +6234,6 @@
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/meijumi.js",
-   "quickSearch": 0,
-   "changeable": 1,
-   "timeout": 30,
-   "searchable": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s4097e6cb3",
-   "name": "夸克 | 校长影视[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/xzys.js",
    "quickSearch": 0,
    "changeable": 1,
    "timeout": 30,
@@ -6319,6 +6298,18 @@
    "quickSearch": 0,
    "changeable": 1,
    "timeout": 30,
+   "filterable": 1
+  },
+  {
+   "key": "s4097e6cb3",
+   "name": "夸克 | 校长影视[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/xzys.js",
+   "quickSearch": 0,
+   "changeable": 1,
+   "timeout": 30,
+   "searchable": 1,
    "filterable": 1
   },
   {
@@ -6647,7 +6638,7 @@
     {
      "name": "CGTN",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226976/1.m3u8?fmt=ts2hls"
+      "https://0472.org/hls/cgtn.m3u8"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN.png"
     },
@@ -7097,7 +7088,7 @@
     {
      "name": "人间卫视",
      "urls": [
-      "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u"
+      "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8"
      ]
     },
     {
@@ -7854,6 +7845,12 @@
      ]
     },
     {
+     "name": "Hunan Economy Channel",
+     "urls": [
+      "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8"
+     ]
+    },
+    {
      "name": "Jiangsu Public & News Channel",
      "urls": [
       "https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8"
@@ -7977,7 +7974,7 @@
     {
      "name": "上虞新闻综合",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed"
+      "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8"
      ]
     },
     {
@@ -8014,7 +8011,7 @@
     {
      "name": "云和新闻综合",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8"
+      "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed"
      ]
     },
     {
@@ -8034,7 +8031,7 @@
     {
      "name": "亳州农村",
      "urls": [
-      "http://zbbf2.ahbztv.com/live/418.m3u8?zanhd"
+      "http://zbbf2.ahbztv.com/live/418.m3u8"
      ]
     },
     {
@@ -8123,7 +8120,7 @@
     {
      "name": "句容党建",
      "urls": [
-      "http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8"
+      "http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
      ]
     },
     {
@@ -8155,13 +8152,13 @@
     {
      "name": "哈尔滨新闻综合",
      "urls": [
-      "http://stream.hrbtv.net/xwzh/sd/live.m3u8"
+      "http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild"
      ]
     },
     {
      "name": "哈尔滨生活",
      "urls": [
-      "http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild"
+      "http://stream.hrbtv.net/shpd/sd/live.m3u8"
      ]
     },
     {
@@ -8191,7 +8188,7 @@
     {
      "name": "四平新闻综合",
      "urls": [
-      "https://stream2.jlntv.cn/sptv/sd/live.m3u8"
+      "http://stream2.jlntv.cn/sptv/sd/live.m3u8"
      ]
     },
     {
@@ -8241,7 +8238,7 @@
     {
      "name": "嵊州新闻综合",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8"
+      "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed"
      ]
     },
     {
@@ -8266,7 +8263,7 @@
     {
      "name": "平湖新闻综合",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8"
+      "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed"
      ]
     },
     {
@@ -8298,7 +8295,7 @@
     {
      "name": "广州综合",
      "urls": [
-      "http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8"
+      "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488"
      ]
     },
     {
@@ -8350,13 +8347,13 @@
     {
      "name": "敦化一套",
      "urls": [
-      "http://stream8.jlntv.cn/dhtv/playlist.m3u8?zjild"
+      "http://stream8.jlntv.cn/dhtv/playlist.m3u8"
      ]
     },
     {
      "name": "文山州新闻综合",
      "urls": [
-      "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8"
+      "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8?zyund"
      ],
      "logo": "https://tb.zbds.top/logo/文山州新闻综合.png"
     },
@@ -8369,13 +8366,13 @@
     {
      "name": "新沂生活",
      "urls": [
-      "http://live.xysrmt.cn/shpd/sd/live.m3u8"
+      "http://live.xysrmt.cn/shpd/sd/live.m3u8?zjiangsd"
      ]
     },
     {
      "name": "新野综合",
      "urls": [
-      "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8?zhend"
+      "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8?zhend?"
      ]
     },
     {
@@ -8420,13 +8417,13 @@
     {
      "name": "松潘新闻综合",
      "urls": [
-      "http://live.spccmc.com:90/live/spxwzh.m3u8"
+      "http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
      ]
     },
     {
      "name": "松阳综合",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?zzhed?"
+      "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8"
      ]
     },
     {
@@ -8471,7 +8468,7 @@
     {
      "name": "江夏新闻综合",
      "urls": [
-      "http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd"
+      "http://59.175.226.142:280/gb28181/xwzh.m3u8"
      ]
     },
     {
@@ -8501,7 +8498,7 @@
     {
      "name": "汶川新闻综合",
      "urls": [
-      "http://live.iwcmt.cn:90/live/zhxw.m3u8?zsicd"
+      "http://live.iwcmt.cn:90/live/zhxw.m3u8"
      ]
     },
     {
@@ -8527,7 +8524,7 @@
     {
      "name": "津南一套",
      "urls": [
-      "http://play.jinnantv.top/live/JNTV1.m3u8"
+      "http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd"
      ]
     },
     {
@@ -8688,7 +8685,7 @@
     {
      "name": "舒兰新闻综合",
      "urls": [
-      "http://stream8.jlntv.cn/shulan/sd/live.m3u8"
+      "http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585"
      ]
     },
     {
@@ -8734,7 +8731,7 @@
     {
      "name": "营山电视台",
      "urls": [
-      "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd"
+      "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8"
      ],
      "logo": "https://tb.zbds.top/logo/营山电视台.png"
     },
@@ -8748,7 +8745,7 @@
     {
      "name": "萧山生活",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8"
+      "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed?"
      ],
      "logo": "https://tb.zbds.top/logo/萧山生活.png"
     },
@@ -8768,7 +8765,7 @@
     {
      "name": "象山综合",
      "urls": [
-      "http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39"
+      "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8"
      ]
     },
     {
@@ -8793,7 +8790,7 @@
     {
      "name": "辽源新闻综合",
      "urls": [
-      "https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8"
+      "http://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8"
      ]
     },
     {
@@ -8818,7 +8815,7 @@
     {
      "name": "邢台综合",
      "urls": [
-      "http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8"
+      "https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8"
      ],
      "logo": "https://tb.zbds.top/logo/邢台综合.png"
     },
@@ -8839,7 +8836,7 @@
     {
      "name": "金川乡村",
      "urls": [
-      "http://139.203.180.9:90/live/jcxc.m3u8"
+      "http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd"
      ],
      "logo": "https://tb.zbds.top/logo/金川乡村.png"
     },
@@ -8883,7 +8880,7 @@
     {
      "name": "长白山电视台",
      "urls": [
-      "http://stream8.jlntv.cn/cbstv/sd/live.m3u8"
+      "http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild"
      ]
     },
     {
@@ -8979,7 +8976,7 @@
     {
      "name": "龙游新闻综合",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8"
+      "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed"
      ],
      "logo": "https://tb.zbds.top/logo/龙游新闻综合.png"
     },
@@ -9000,7 +8997,7 @@
     {
      "name": "浙江公共新闻",
      "urls": [
-      "http://ali-xwl.cztv.com/live/channel071080Plxw.m3u8"
+      "http://ali-xwl.cztv.com/live/channel07720Plxw.m3u8"
      ]
     },
     {
@@ -9012,19 +9009,19 @@
     {
      "name": "浙江经济生活",
      "urls": [
-      "http://ali-xwl.cztv.com/live/channel03720Plxw.m3u8"
+      "http://ali-xwl.cztv.com/live/channel031080Plxw.m3u8"
      ]
     },
     {
      "name": "浙江民生",
      "urls": [
-      "http://ali-xwl.cztv.com/live/channel061080Plxw.m3u8"
+      "http://ali-xwl.cztv.com/live/channel06720Plxw.m3u8"
      ]
     },
     {
      "name": "浙江教科",
      "urls": [
-      "http://ali-xwl.cztv.com/live/channel041080Plxw.m3u8"
+      "http://ali-xwl.cztv.com/live/channel04720Plxw.m3u8"
      ]
     },
     {
@@ -9046,21 +9043,9 @@
      ]
     },
     {
-     "name": "海南新闻",
-     "urls": [
-      "http://ls.qingting.fm/live/1861.m3u8"
-     ]
-    },
-    {
      "name": "邯郸科教",
      "urls": [
       "https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8"
-     ]
-    },
-    {
-     "name": "衡水公共",
-     "urls": [
-      "http://ls.qingting.fm/live/2810.m3u8"
      ]
     },
     {
@@ -9070,27 +9055,15 @@
      ]
     },
     {
-     "name": "山东生活",
-     "urls": [
-      "http://ls.qingting.fm/live/60260.m3u8"
-     ]
-    },
-    {
      "name": "六安新闻综合",
      "urls": [
       "http://ls.qingting.fm/live/267.m3u8"
      ]
     },
     {
-     "name": "六安公共",
-     "urls": [
-      "http://ls.qingting.fm/live/1794199.m3u8"
-     ]
-    },
-    {
      "name": "亳州新闻",
      "urls": [
-      "http://zbbf2.ahbztv.com/live/416.m3u8?zanhd"
+      "http://zbbf2.ahbztv.com/live/416.m3u8"
      ]
     },
     {
@@ -9187,12 +9160,6 @@
      "name": "迁西综合频道",
      "urls": [
       "https://jwcdnqx.hebyun.com.cn/live/qxzhpd/1500k/tzwj_video.m3u8"
-     ]
-    },
-    {
-     "name": "青县新闻",
-     "urls": [
-      "https://jwcdnqx.hebyun.com.cn/live/qxtvlive1/1500k/tzwj_video.m3u8"
      ]
     },
     {
@@ -9402,13 +9369,7 @@
     {
      "name": "固镇新闻",
      "urls": [
-      "http://www.guzhenm.com:7001/hls/hd-live.m3u8"
-     ]
-    },
-    {
-     "name": "平遥新闻综合",
-     "urls": [
-      "https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8?zshanxd"
+      "http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
      ]
     },
     {
@@ -9436,9 +9397,9 @@
      ]
     },
     {
-     "name": "绍兴公共",
+     "name": "安徽导视",
      "urls": [
-      "http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8"
+      "http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8"
      ]
     },
     {
@@ -9454,9 +9415,21 @@
      ]
     },
     {
+     "name": "焦作教育",
+     "urls": [
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226648/index.m3u8"
+     ]
+    },
+    {
      "name": "旺苍新闻综合",
      "urls": [
       "http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "绍兴电视台公共",
+     "urls": [
+      "http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
      ]
     },
     {
@@ -9855,13 +9828,6 @@
      ]
     },
     {
-     "name": "纬来体育",
-     "urls": [
-      "https://epg.pw/stream/ab6df63b64d0cc44a1f4f029ed847a26fa54a7aebd455578fb05a63f02c22f4b.m3u8"
-     ],
-     "logo": "https://tb.zbds.top/logo/纬来体育.png"
-    },
-    {
      "name": "TVBS亚洲",
      "urls": [
       "http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8"
@@ -9946,7 +9912,7 @@
     {
      "name": "FTF Sports",
      "urls": [
-      "https://1657061170.rsc.cdn77.org/HLS/FTF-LINEAR.m3u8"
+      "https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8"
      ]
     },
     {
@@ -10032,20 +9998,6 @@
      "urls": [
       "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
      ]
-    },
-    {
-     "name": "精品体育",
-     "urls": [
-      "https://epg.pw/stream/f7556eccd4ae06b0c2991fdc7a4f8388496559f728cc82459a8e50346040e226.m3u8"
-     ],
-     "logo": "https://tb.zbds.top/logo/精品体育.png"
-    },
-    {
-     "name": "足球频道",
-     "urls": [
-      "https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8"
-     ],
-     "logo": "https://tb.zbds.top/logo/足球频道.png"
     },
     {
      "name": "健康河南",
@@ -10180,12 +10132,6 @@
      "name": "ESPN (Brazil) (1080p)",
      "urls": [
       "http://181.78.197.59:8000/play/a07z/index.m3u8"
-     ]
-    },
-    {
-     "name": "ESPN 4 (Brazil) (1080p)",
-     "urls": [
-      "http://181.78.197.59:8000/play/a07n/index.m3u8"
      ]
     }
    ]
@@ -10507,7 +10453,7 @@
     {
      "name": "哈尔滨影视",
      "urls": [
-      "http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild"
+      "http://stream.hrbtv.net/yspd/sd/live.m3u8"
      ]
     },
     {
@@ -10585,24 +10531,6 @@
      ]
     },
     {
-     "name": "刑事侦缉档案",
-     "urls": [
-      "https://live.metshop.top/huya/29465856"
-     ]
-    },
-    {
-     "name": "刘德华电影",
-     "urls": [
-      "https://live.metshop.top/huya/11342424"
-     ]
-    },
-    {
-     "name": "功夫电影",
-     "urls": [
-      "https://live.metshop.top/huya/11352941"
-     ]
-    },
-    {
      "name": "古天乐电影",
      "urls": [
       "https://live.metshop.top/huya/29982675"
@@ -10639,27 +10567,9 @@
      ]
     },
     {
-     "name": "怪兽电影",
-     "urls": [
-      "https://live.metshop.top/huya/21059577"
-     ]
-    },
-    {
-     "name": "成龙电影",
-     "urls": [
-      "https://live.metshop.top/huya/11342386"
-     ]
-    },
-    {
      "name": "战争电影",
      "urls": [
       "https://live.metshop.top/huya/21059574"
-     ]
-    },
-    {
-     "name": "扫黄先锋",
-     "urls": [
-      "https://live.metshop.top/huya/29465855"
      ]
     },
     {
@@ -10669,51 +10579,9 @@
      ]
     },
     {
-     "name": "李连杰电影",
-     "urls": [
-      "https://live.metshop.top/huya/11342390"
-     ]
-    },
-    {
-     "name": "武侠电影",
-     "urls": [
-      "https://live.metshop.top/huya/11342427"
-     ]
-    },
-    {
-     "name": "沈腾电影",
-     "urls": [
-      "https://live.metshop.top/huya/11601968"
-     ]
-    },
-    {
      "name": "玄幻电影",
      "urls": [
       "https://live.metshop.top/huya/11342414"
-     ]
-    },
-    {
-     "name": "电影八点档",
-     "urls": [
-      "http://live.metshop.top/huya/880261?cdn=alicdn"
-     ]
-    },
-    {
-     "name": "电影刘德华",
-     "urls": [
-      "http://live.metshop.top/huya/11342424?cdn=alicdn"
-     ]
-    },
-    {
-     "name": "电影功夫片",
-     "urls": [
-      "http://live.metshop.top/huya/11352941?cdn=alicdn"
-     ]
-    },
-    {
-     "name": "电影周星星",
-     "urls": [
-      "http://live.metshop.top/huya/11336587?cdn=alicdn"
      ]
     },
     {
@@ -10735,63 +10603,9 @@
      ]
     },
     {
-     "name": "谍战电影",
-     "urls": [
-      "https://live.metshop.top/huya/21059585"
-     ]
-    },
-    {
-     "name": "贺岁电影",
-     "urls": [
-      "https://live.metshop.top/huya/11601986"
-     ]
-    },
-    {
-     "name": "金枝欲孽",
-     "urls": [
-      "https://live.metshop.top/huya/29465847"
-     ]
-    },
-    {
      "name": "鉴证实录",
      "urls": [
       "https://live.metshop.top/huya/23903183"
-     ]
-    },
-    {
-     "name": "动作电影",
-     "urls": [
-      "http://live.metshop.top/huya/11602077?cdn=alicdn"
-     ]
-    },
-    {
-     "name": "嫣然影厅",
-     "urls": [
-      "http://live.metshop.top/huya/11601977?cdn=alicdn"
-     ]
-    },
-    {
-     "name": "梁家辉电影",
-     "urls": [
-      "http://live.metshop.top/huya/11342429?cdn=alicdn"
-     ]
-    },
-    {
-     "name": "科幻电影",
-     "urls": [
-      "https://live.metshop.top/huya/11342428"
-     ]
-    },
-    {
-     "name": "金庸武侠剧",
-     "urls": [
-      "https://live.metshop.top/huya/11342435"
-     ]
-    },
-    {
-     "name": "高分动作电影",
-     "urls": [
-      "http://live.metshop.top/huya/11352884?cdn=alicdn"
      ]
     },
     {
@@ -10804,12 +10618,6 @@
      "name": "句容影院",
      "urls": [
       "http://jrlive.jrntv.com/live/_definst_/yingshis/chunklist_w1994429382.m3u8?zjiangsd"
-     ]
-    },
-    {
-     "name": "绍兴影视",
-     "urls": [
-      "http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8"
      ]
     },
     {
@@ -10941,37 +10749,7 @@
     {
      "name": "笑傲江湖",
      "urls": [
-      "https://live.metshop.top/huya/26355790"
-     ]
-    },
-    {
-     "name": "天龙八部",
-     "urls": [
-      "https://live.metshop.top/huya/20985816"
-     ]
-    },
-    {
-     "name": "三国演义",
-     "urls": [
-      "https://live.metshop.top/huya/11602081"
-     ]
-    },
-    {
-     "name": "封神榜",
-     "urls": [
-      "https://live.metshop.top/huya/29465849"
-     ]
-    },
-    {
-     "name": "射雕英雄传",
-     "urls": [
-      "https://live.metshop.top/huya/23824164"
-     ]
-    },
-    {
-     "name": "法证先锋",
-     "urls": [
-      "https://live.metshop.top/huya/23863804"
+      "https://live.metshop.top/huya/23865142"
      ]
     }
    ]
@@ -11063,7 +10841,7 @@
     {
      "name": "Investigation Discovery",
      "urls": [
-      "http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8"
+      "http://88.212.7.14/live/id_hun/index.m3u8"
      ]
     },
     {
@@ -11148,7 +10926,7 @@
     {
      "name": "浙江少儿",
      "urls": [
-      "http://ali-xwl.cztv.com/live/channel08720Plxw.m3u8"
+      "http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8"
      ]
     },
     {
@@ -11320,18 +11098,6 @@
      ]
     },
     {
-     "name": "七龙珠",
-     "urls": [
-      "https://live.metshop.top/huya/11601966"
-     ]
-    },
-    {
-     "name": "海绵宝宝",
-     "urls": [
-      "https://live.metshop.top/douyu/3949681"
-     ]
-    },
-    {
      "name": "中华小当家",
      "urls": [
       "https://live.metshop.top/huya/11342413"
@@ -11362,6 +11128,13 @@
      ]
     },
     {
+     "name": "Cartoon Network Latin America North Atlantic",
+     "urls": [
+      "http://45.173.12.70:8000/play/a0fj"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png"
+    },
+    {
      "name": "Cartoonito CEE Czechia",
      "urls": [
       "http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8"
@@ -11371,7 +11144,7 @@
     {
      "name": "Nicktoons (Czech Republic)",
      "urls": [
-      "http://88.212.15.50/live/test_nicktoons/playlist.m3u8"
+      "http://88.212.7.14/live/nicktoons_hungary/index.m3u8"
      ],
      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png"
     },
@@ -11388,6 +11161,27 @@
       "https://hlspackager.akamaized.net/live/DB/KARTOON_CHANNEL/HLS/KARTOON_CHANNEL.m3u8"
      ],
      "logo": "https://i.imgur.com/1luzP3T.png"
+    },
+    {
+     "name": "PBS Kids Alaska",
+     "urls": [
+      "https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8"
+     ],
+     "logo": "https://i.imgur.com/ambc9le.png"
+    },
+    {
+     "name": "PBS Kids Hawaii",
+     "urls": [
+      "https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8"
+     ],
+     "logo": "https://i.imgur.com/ambc9le.png"
+    },
+    {
+     "name": "PBS Kids Pacific",
+     "urls": [
+      "https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8"
+     ],
+     "logo": "https://i.imgur.com/ambc9le.png"
     },
     {
      "name": "TV2 Kids",
@@ -11537,12 +11331,6 @@
      ]
     },
     {
-     "name": "7X Music",
-     "urls": [
-      "https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8"
-     ]
-    },
-    {
      "name": "MTV Live",
      "urls": [
       "http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8"
@@ -11554,12 +11342,6 @@
    "group": "国际频道",
    "name": "国际频道",
    "channels": [
-    {
-     "name": "EBC General Education",
-     "urls": [
-      "https://iptv.ebc.edu.kh/iptv/channel/1.m3u8"
-     ]
-    },
     {
      "name": "ABN TV",
      "urls": [
@@ -11875,7 +11657,7 @@
     {
      "name": "Zoo Moo",
      "urls": [
-      "https://zoomoo-samsungau.amagi.tv/playlist.m3u8"
+      "https://amg01553-blueantmediaasi-zoomoonz-samsungnz-rdufn.amagi.tv/playlist/amg01553-blueantmediaasi-zoomoonz-samsungnz/playlist.m3u8"
      ]
     },
     {
@@ -12147,13 +11929,6 @@
      "logo": "https://cdn.jsdelivr.net/gh/Meroser/IPTV@main/TVlogo/RT_Doc.png"
     },
     {
-     "name": "RT Español",
-     "urls": [
-      "https://rt-esp.rttv.com/dvr/rtesp/playlist_4500Kb.m3u8"
-     ],
-     "logo": "https://cdn.jsdelivr.net/gh/Meroser/IPTV@main/TVlogo/RT_News.png"
-    },
-    {
      "name": "RT Français",
      "urls": [
       "https://rt-fra.rttv.com/live/rtfrance/playlist.m3u8"
@@ -12236,7 +12011,7 @@
     {
      "name": "Channel 5",
      "urls": [
-      "http://31.148.5.241/kanal_5/index.m3u8"
+      "https://live-us1.thaimomo.com/live-as/ch5hd-2/playlist.m3u8"
      ]
     },
     {
@@ -12329,6 +12104,13 @@
       "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8"
      ],
      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/3CatInfo_logo.svg/960px-3CatInfo_logo.svg.png"
+    },
+    {
+     "name": "24/7 Canal de Noticias",
+     "urls": [
+      "https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8"
+     ],
+     "logo": "https://i.imgur.com/4hDCB1M.png"
     },
     {
      "name": "24 Kanal",
@@ -12604,25 +12386,11 @@
      "logo": "https://i.imgur.com/oX5oR4d.png"
     },
     {
-     "name": "BSTV (India)",
-     "urls": [
-      "https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8"
-     ],
-     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/BSTV.png"
-    },
-    {
      "name": "BT TV",
      "urls": [
       "https://feeds.intoday.in/bttv/itgd.m3u8"
      ],
      "logo": "https://akm-img-a-in.tosshub.com/businesstoday/resource/img/best-bank-new.png"
-    },
-    {
-     "name": "BTB Info",
-     "urls": [
-      "https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8"
-     ],
-     "logo": "https://btb.j00r.us/img.php?id=87fa06e1418604cb096a0bb3f24e4371&type=Primary&w=400&t=BTB+Info"
     },
     {
      "name": "Canal Sur Noticias",
@@ -12847,6 +12615,13 @@
       "https://dash4.antik.sk/live/test_euronews/playlist.m3u8"
      ],
      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png"
+    },
+    {
+     "name": "Euronews Georgia",
+     "urls": [
+      "http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts"
+     ],
+     "logo": "https://i.imgur.com/VNJ4soR.png"
     },
     {
      "name": "Euronews Romania",
@@ -13513,11 +13288,11 @@
      "logo": "https://i.imgur.com/NklUi6Y.png"
     },
     {
-     "name": "Puthiya Thalaimurai",
+     "name": "Puthiya Thalaimurai Express",
      "urls": [
-      "https://cdn.pishow.tv/ott/live/1261/master.m3u8"
+      "https://samitaorigin.tangotv.in/PUTHIYAEXPRESS/SAMITAORIGIN/index.m3u8"
      ],
-     "logo": "https://dtil.tmsimg.com/assets/s143692_ld_h15_aa.png?lock=720x540"
+     "logo": "https://www.lyngsat.com/logo/tv/pp/puthiya-thalaimurai-express-in.png"
     },
     {
      "name": "Realitatea TV",
@@ -13707,13 +13482,6 @@
       "https://tgn.bozztv.com/eshgtv-dvrfl05/gin-tolonews/index.m3u8"
      ],
      "logo": "https://i.imgur.com/oxaHaTq.png"
-    },
-    {
-     "name": "Top Stories by Newsy",
-     "urls": [
-      "https://content.uplynk.com/channel/33c48f602cfd4474b957eb4ad999caf8.m3u8"
-     ],
-     "logo": "https://i.imgur.com/UfN6aAi.png"
     },
     {
      "name": "Trailers UK",
@@ -14124,7 +13892,7 @@
     {
      "name": "Animal Planet (Czech Republic)",
      "urls": [
-      "http://88.212.7.14/live/animal_hun/index.m3u8"
+      "http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8"
      ],
      "logo": "https://static.wikia.nocookie.net/logopedia/images/5/5c/Animal_Planet_2018_%28Vertical%29.svg/revision/latest?cb=20190715124953"
     },
@@ -14152,7 +13920,7 @@
     {
      "name": "Food Network (Czech Republic)",
      "urls": [
-      "http://88.212.7.14/live/fn_hungary/index.m3u8"
+      "http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8"
      ],
      "logo": "https://static.wikia.nocookie.net/logopedia/images/7/75/FN-Logo.svg/revision/latest?cb=20171221110545"
     },
@@ -14215,28 +13983,28 @@
     {
      "name": "Spektrum Home (Czech Republic)",
      "urls": [
-      "http://88.212.7.14/live/spektrum_home_hun/index.m3u8"
+      "http://88.212.15.50/live/test_home_hevc/playlist.m3u8"
      ],
      "logo": "https://i.imgur.com/VaVi65F.png"
     },
     {
      "name": "Sport2 HD",
      "urls": [
-      "http://88.212.15.50/live/test_sport_2/playlist.m3u8"
+      "http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8"
      ],
      "logo": "https://i.imgur.com/UxflVoU.png"
     },
     {
      "name": "TLC (Czech Republic)",
      "urls": [
-      "http://88.212.7.14/live/tlc_hungary/index.m3u8"
+      "http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8"
      ],
      "logo": "https://static.wikia.nocookie.net/logopedia/images/b/b1/TLC_%282021%29.svg/revision/latest?cb=20220703193228"
     },
     {
      "name": "Travel Channel (Czech Republic)",
      "urls": [
-      "http://88.212.15.50/live/test_travel_channel_hd_hevc/playlist.m3u8"
+      "http://88.212.7.14/live/travel_hun/index.m3u8"
      ],
      "logo": "https://static.wikia.nocookie.net/dreamlogos/images/e/e4/Travel_Channel_International_%282017%29.svg/revision/latest?cb=20250820081027"
     },
@@ -14316,6 +14084,13 @@
       "https://cnn.hostlagarto.com/ondatv/index.m3u8"
      ],
      "logo": "https://i.imgur.com/RUIyD9a.png"
+    },
+    {
+     "name": "TeleRadioNorte",
+     "urls": [
+      "https://angelistic.live:3785/live/tvoficiallive.m3u8"
+     ],
+     "logo": "https://i.imgur.com/s43eFy0.png"
     },
     {
      "name": "MBC 1 Egypt",
@@ -14437,13 +14212,6 @@
      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ERT_Cosmos_Logo_2026.svg/960px-ERT_Cosmos_Logo_2026.svg.png"
     },
     {
-     "name": "Skai TV",
-     "urls": [
-      "http://skai-live-back.siliconweb.com/media/cambria4/index.m3u8"
-     ],
-     "logo": "https://i.imgur.com/mrKRFnf.png"
-    },
-    {
      "name": "Canal 13 (Guatemala)",
      "urls": [
       "http://168.196.127.137:6001/play/a064/index.m3u8"
@@ -14505,13 +14273,6 @@
       "http://202.150.153.254:65500/bandungtvWEBSITE.m3u8"
      ],
      "logo": "https://i.postimg.cc/JzqSzcj9/200px-Logo-bdg-tv-2016.png"
-    },
-    {
-     "name": "BRTV (Indonesia)",
-     "urls": [
-      "https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8"
-     ],
-     "logo": "https://upload.wikimedia.org/wikipedia/id/1/1f/Logo_BRTV.png"
     },
     {
      "name": "Jawa Pos TV Jakarta",
@@ -15072,13 +14833,6 @@
      "logo": "https://static.wikia.nocookie.net/logopedia/images/7/7e/A_Stars_2022.png/revision/latest/scale-to-width-down/300"
     },
     {
-     "name": "Eurosport 2 Romania",
-     "urls": [
-      "http://89.44.231.73:7000/eurosport2"
-     ],
-     "logo": "https://i.imgur.com/f56dHgR.png"
-    },
-    {
      "name": "Nostalgia TV",
      "urls": [
       "https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8"
@@ -15098,13 +14852,6 @@
       "https://651c69fa2ff4e.streamlock.net/3707/live1/chunklist.m3u8"
      ],
      "logo": "https://i.ibb.co/wwchqYk/889dc1-937ba3d8d4ed4331a668a1c544766318-mv2.png"
-    },
-    {
-     "name": "FashionTV (Russia)",
-     "urls": [
-      "http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8"
-     ],
-     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/960px-Fashion_TV_logo.svg.png"
     },
     {
      "name": "Star Family",
@@ -15133,6 +14880,13 @@
       "https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/master.m3u8"
      ],
      "logo": "https://i.imgur.com/HbdYU9k.png"
+    },
+    {
+     "name": "World Entertainment TV 42",
+     "urls": [
+      "http://3bb.engatetv.com:25461/hstn/line/147"
+     ],
+     "logo": "https://i.imgur.com/03bcq49.png"
     },
     {
      "name": "PowerTurk Taptaze",
@@ -15219,23 +14973,9 @@
      "logo": "https://i.imgur.com/pvXZ8DX.png"
     },
     {
-     "name": "ABC KITV",
-     "urls": [
-      "https://fuel-streaming-prod01.fuelmedia.io/v1/sem/c4067ddc-0e67-4928-b7ec-624481f721a6.m3u8"
-     ],
-     "logo": "https://i.imgur.com/pj0O5nu.png"
-    },
-    {
      "name": "ABC KSTP-TV",
      "urls": [
       "https://amg01942-amg01942c2-stirr-us-10173.playouts.now.amagi.tv/playlist.m3u8"
-     ],
-     "logo": "https://i.imgur.com/pvXZ8DX.png"
-    },
-    {
-     "name": "ABC KXXV",
-     "urls": [
-      "https://content.uplynk.com/channel/9d4e02c9c3544c269d32e6b316792c8f.m3u8"
      ],
      "logo": "https://i.imgur.com/pvXZ8DX.png"
     },
@@ -15310,20 +15050,6 @@
      "logo": "https://i.imgur.com/eUTDIQ2.png"
     },
     {
-     "name": "Business Rockstars",
-     "urls": [
-      "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2220"
-     ],
-     "logo": "https://i.imgur.com/vfAMWLJ.png"
-    },
-    {
-     "name": "CBS KZTV",
-     "urls": [
-      "https://content.uplynk.com/channel/d1f868588ae5476dadaeff450170a183.m3u8"
-     ],
-     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/KZTV_logo%2C_introduced_in_2021.svg/960px-KZTV_logo%2C_introduced_in_2021.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    },
-    {
      "name": "CBS WCBI-TV",
      "urls": [
       "https://townnews.g-mana.live/media/4efc62fa-ad0b-445c-a839-4d1e7636988e/main.m3u8"
@@ -15392,13 +15118,6 @@
       "https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8"
      ],
      "logo": "https://i.imgur.com/SFYhgrt.png"
-    },
-    {
-     "name": "EntrepreneurTV",
-     "urls": [
-      "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2506"
-     ],
-     "logo": "https://i.imgur.com/isRfHYZ.png"
     },
     {
      "name": "Fox (United States) KTTV",
@@ -15485,16 +15204,16 @@
      "logo": "https://i.imgur.com/nxY84W5.png"
     },
     {
-     "name": "NBC KRIS-TV",
+     "name": "NBC KXAS-TV",
      "urls": [
-      "https://content.uplynk.com/channel/e72660594b7a4182982af1690609683d.m3u8"
+      "https://d368vp0qqzvkid.cloudfront.net/11603/88889706/hls/master.m3u8?ads.xumo_channelId=88889706a&ads.xumo_ifaType=&ads.xumo_providerId=3831&ads.xumo_providerName=NBCNDAL"
      ],
      "logo": "https://i.imgur.com/nxY84W5.png"
     },
     {
-     "name": "NBC KXAS-TV",
+     "name": "NBC WBTS-CD",
      "urls": [
-      "https://d368vp0qqzvkid.cloudfront.net/11603/88889706/hls/master.m3u8?ads.xumo_channelId=88889706a&ads.xumo_ifaType=&ads.xumo_providerId=3831&ads.xumo_providerName=NBCNDAL"
+      "https://d368vp0qqzvkid.cloudfront.net/11603/88889713/hls/master.m3u8?ads.xumo_channelId=88889713a&ads.xumo_ifaType=&ads.xumo_providerId=3820&ads.xumo_providerName=NBCNBOS"
      ],
      "logo": "https://i.imgur.com/nxY84W5.png"
     },
@@ -15602,13 +15321,6 @@
       "https://dt9mwqwe98q7o.cloudfront.net/master.m3u8"
      ],
      "logo": "https://i.imgur.com/eHNU2OQ.png"
-    },
-    {
-     "name": "RCTV (United States)",
-     "urls": [
-      "https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
-     ],
-     "logo": "https://i.imgur.com/DWwequ0.png"
     },
     {
      "name": "RTVi US",
@@ -15771,6 +15483,13 @@
      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FIRST_INDIA_NEWS_RAJASTHAN/images/LOGO_HD/image.png"
     },
     {
+     "name": "Hornbill TV",
+     "urls": [
+      "https://fta.ektv.in/live/710/master.m3u8"
+     ],
+     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HORNBILL/images/LOGO_HD/image.png"
+    },
+    {
      "name": "India News",
      "urls": [
       "https://fta.ektv.in/live/297/master.m3u8"
@@ -15841,6 +15560,13 @@
      "logo": "https://i.imgur.com/r4tgKZK.png"
     },
     {
+     "name": "Madhimugam TV",
+     "urls": [
+      "https://fta.ektv.in/live/711/master.m3u8"
+     ],
+     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Madhimugam_TV.png"
+    },
+    {
      "name": "Malai Murasu TV",
      "urls": [
       "https://fta.ektv.in/live/690/master.m3u8"
@@ -15895,6 +15621,13 @@
       "https://fta.ektv.in/live/182/master.m3u8"
      ],
      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PTC_NEWS/images/LOGO_HD/image.png"
+    },
+    {
+     "name": "Samachar Plus 24x7",
+     "urls": [
+      "https://fta.ektv.in/live/589/master.m3u8"
+     ],
+     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Samachar_Plus.png"
     },
     {
      "name": "Mediaset Italia Australia",
@@ -15968,7 +15701,7 @@
     {
      "name": "TV Paprika (Czech Republic)",
      "urls": [
-      "http://88.212.7.14/live/parpika_hun/index.m3u8"
+      "http://88.212.15.50/live/test_parpika_tv_sd_hevc/playlist.m3u8"
      ],
      "logo": "https://i.imgur.com/NSabYyT.png"
     },
@@ -15978,13 +15711,6 @@
       "http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8"
      ],
      "logo": "https://i.imgur.com/DyT5pKB.png"
-    },
-    {
-     "name": "Eurosport 2 Germany",
-     "urls": [
-      "http://46.244.99.71:8181/stream/74/index.m3u8"
-     ],
-     "logo": "https://i.imgur.com/f56dHgR.png"
     },
     {
      "name": "L'Equipe",
@@ -16204,6 +15930,13 @@
      "logo": "https://dtil.tmsimg.com/assets/s143038_ld_h15_aa.png?lock=720x540"
     },
     {
+     "name": "Jaihind TV",
+     "urls": [
+      "https://fta.ektv.in/live/700/master.m3u8"
+     ],
+     "logo": "https://i.imgur.com/NaiA73p.png"
+    },
+    {
      "name": "Mazhavil Manorama HD",
      "urls": [
       "https://fta.ektv.in/live/245/master.m3u8"
@@ -16218,6 +15951,13 @@
      "logo": "https://dilse.mhone.in/wp-content/uploads/2022/02/MH-ONE-dil-se-LOGO-white-copy.png"
     },
     {
+     "name": "Pear TV",
+     "urls": [
+      "https://fta.ektv.in/live/695/master.m3u8"
+     ],
+     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PEARS_TV/images/LOGO_HD/image.png"
+    },
+    {
      "name": "Prarthana Bhawan TV",
      "urls": [
       "https://fta.ektv.in/live/623/master.m3u8"
@@ -16230,6 +15970,20 @@
       "https://fta.ektv.in/live/25/master.m3u8"
      ],
      "logo": "https://www.theq.tv/wp-content/uploads/2023/10/The-Q-new-Logo.png"
+    },
+    {
+     "name": "Safari TV",
+     "urls": [
+      "https://fta.ektv.in/live/410/master.m3u8"
+     ],
+     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAFARI_TV/images/LOGO_HD/image.png"
+    },
+    {
+     "name": "Unique TV",
+     "urls": [
+      "https://fta.ektv.in/live/688/master.m3u8"
+     ],
+     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png"
     },
     {
      "name": "Vasanth TV",
@@ -16541,9 +16295,9 @@
      ]
     },
     {
-     "name": "Bloomberg Asia",
+     "name": "MBC Jeju (제주 MBC)",
      "urls": [
-      "https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8"
+      "https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8"
      ]
     },
     {
@@ -16556,12 +16310,6 @@
      "name": "AXN (Brazil) (720p)",
      "urls": [
       "http://170.83.16.50/AXN/index.m3u8"
-     ]
-    },
-    {
-     "name": "CNN",
-     "urls": [
-      "https://tvsen6.aynaott.com/cnn/index.m3u8"
      ]
     },
     {
@@ -16602,6 +16350,12 @@
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV卫生健康.png"
     },
     {
+     "name": "Discovery Home & Health Latin America South",
+     "urls": [
+      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8"
+     ]
+    },
+    {
      "name": "FashionBox",
      "urls": [
       "https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8"
@@ -16636,6 +16390,12 @@
      "name": "LLBN TV Chinese",
      "urls": [
       "https://brightstar-chinese-pull-secure.akamaized.net/brightstarchinese/stream.m3u8"
+     ]
+    },
+    {
+     "name": "Love Nature",
+     "urls": [
+      "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8"
      ]
     },
     {
@@ -16705,12 +16465,6 @@
      ]
     },
     {
-     "name": "QTV-3",
-     "urls": [
-      "http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8"
-     ]
-    },
-    {
      "name": "QTV-4",
      "urls": [
       "http://video10.qtv.com.cn/drm/qtv4at/manifest.m3u8"
@@ -16759,12 +16513,6 @@
      ]
     },
     {
-     "name": "中华特产",
-     "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226585/index.m3u8"
-     ]
-    },
-    {
      "name": "梨园频道",
      "urls": [
       "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226438/index.m3u8"
@@ -16787,5 +16535,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "全量版 · 点播 579 源 · 直播 1557 台 · 更新于 2026-12-02"
+ "notice": "全量版 · 点播 578 源 · 直播 1517 台 · 更新于 2026-12-03"
 }
