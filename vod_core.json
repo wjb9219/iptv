@@ -244,15 +244,6 @@
    "filterable": 1
   },
   {
-   "key": "sf053b5d95",
-   "name": "创享 | 采集",
-   "type": 1,
-   "api": "https://ys.cxkjg.cn/api/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "sd165ceddd",
    "name": "无尽 | 采集",
    "type": 1,
@@ -445,6 +436,18 @@
    "filterable": 1
   },
   {
+   "key": "s1773d8a34",
+   "name": "🕵┃忍者┃影视",
+   "type": 3,
+   "playerType": "2",
+   "api": "csp_AppRZ",
+   "ext": "http://rzys.xyz/",
+   "jar": "./libs/jar/Panda.jar",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
    "key": "s1d71f1d7b",
    "name": "🎬┃荐片┃影视",
    "api": "csp_Jianpian",
@@ -552,17 +555,6 @@
    "filterable": 1
   },
   {
-   "key": "sefe37043f",
-   "name": "🏂奥特┃直连",
-   "type": 3,
-   "api": "csp_Auete",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "ext": "https://haozhansou.com/",
-   "filterable": 1
-  },
-  {
    "key": "sd0ee52b98",
    "name": "🗽┃六九┃美剧",
    "type": 3,
@@ -635,6 +627,17 @@
    "jar": "https://jihulab.com/zhulr7765/tvbox/-/raw/main/jar/spider.jar"
   },
   {
+   "key": "sefe37043f",
+   "name": "🏂奥特┃直连",
+   "type": 3,
+   "api": "csp_Auete",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": "https://haozhansou.com/",
+   "filterable": 1
+  },
+  {
    "key": "s455e496be",
    "name": "💕速看100[V2]",
    "type": 3,
@@ -693,19 +696,6 @@
     "短剧"
    ],
    "quickSearch": 1
-  },
-  {
-   "key": "sa99f7b0bc",
-   "name": "🎶明星┃MV",
-   "type": 1,
-   "api": "https://mv.wogg.link/mv/vod",
-   "style": {
-    "type": "oval"
-   },
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "filterable": 1
   },
   {
    "key": "sa90fe9f91",
@@ -910,6 +900,16 @@
    "filterable": 1
   },
   {
+   "key": "s7440d3b56",
+   "name": "芒果TV",
+   "type": 3,
+   "api": "https://szyyds.cn/js/6F02.js",
+   "ext": "https://szyyds.cn/js/930ec.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
    "key": "s7fb398ee0",
    "name": "豆瓣[py]",
    "type": 3,
@@ -1076,6 +1076,16 @@
    "filterable": 1
   },
   {
+   "key": "s67dcb431a",
+   "name": "袋鼠影视[py]",
+   "type": 3,
+   "api": "https://clun.top/py/dsystv.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
    "key": "see3c95905",
    "name": "影视天堂[py]",
    "type": 3,
@@ -1131,16 +1141,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
-  },
-  {
-   "key": "sf0fa6462b",
-   "name": "骚火影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/saohuo.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "filterable": 1
   }
  ],
  "lives": [],
@@ -1158,5 +1158,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "共 80 个点播源 · 更新于 2026-12-05"
+ "notice": "共 80 个点播源 · 更新于 2026-12-06"
 }
