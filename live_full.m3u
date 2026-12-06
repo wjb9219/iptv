@@ -4811,7 +4811,7 @@ http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
 http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8
 #EXTINF:-1 tvg-id="e0c5c50573" tvg-name="VoA TV China" group-title="其他",VoA TV China
 https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
-#EXTINF:-1 tvg-id="be75dc5dae" tvg-name="5Sport 4K (1080p)" group-title="4K频道",5Sport 4K (1080p)
+#EXTINF:-1 tvg-id="be75dc5dae" tvg-name="5Sport 4K (1080p)" group-title="其他",5Sport 4K (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="650e8990c9" tvg-name="Angel TV Chinese" group-title="其他",Angel TV Chinese
 https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
@@ -4829,23 +4829,23 @@ http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226962/1.m3u8?fmt=ts2hl
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226931/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="2e488fd434" tvg-name="Dongguan Comprehensive News Channel" group-title="其他",Dongguan Comprehensive News Channel
 https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
-#EXTINF:-1 tvg-id="622ff0d5d8" tvg-name="Fashion Finds (720p)" group-title="时尚频道",Fashion Finds (720p)
+#EXTINF:-1 tvg-id="622ff0d5d8" tvg-name="Fashion Finds (720p)" group-title="其他",Fashion Finds (720p)
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8
 #EXTINF:-1 tvg-id="14dc75d37c" tvg-name="FashionBox" tvg-logo="https://i.imgur.com/Taqj4yi.png" group-title="其他",FashionBox
 https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
-#EXTINF:-1 tvg-id="18b7108487" tvg-name="FashionTV (Russia) (1080p)" group-title="时尚频道",FashionTV (Russia) (1080p)
+#EXTINF:-1 tvg-id="18b7108487" tvg-name="FashionTV (Russia) (1080p)" group-title="其他",FashionTV (Russia) (1080p)
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 #EXTINF:-1 tvg-id="618860e2c8" tvg-name="Guangxi Variety & Travel Channel" group-title="其他",Guangxi Variety & Travel Channel
 http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
-#EXTINF:-1 tvg-id="8652169524" tvg-name="Home 4K" group-title="4K频道",Home 4K
+#EXTINF:-1 tvg-id="8652169524" tvg-name="Home 4K" group-title="其他",Home 4K
 http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="梨园频道" tvg-name="梨园频道" group-title="其他",梨园频道
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226438/index.m3u8
 #EXTINF:-1 tvg-id="117757576f" tvg-name="Love Nature" group-title="其他",Love Nature
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
-#EXTINF:-1 tvg-id="d1a1983187" tvg-name="Love Nature 4K (2160p) [Geo-blocked]" group-title="4K频道",Love Nature 4K (2160p) [Geo-blocked]
+#EXTINF:-1 tvg-id="d1a1983187" tvg-name="Love Nature 4K (2160p) [Geo-blocked]" group-title="其他",Love Nature 4K (2160p) [Geo-blocked]
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
-#EXTINF:-1 tvg-id="cb830084f0" tvg-name="Love Nature 4K Czechia" group-title="4K频道",Love Nature 4K Czechia
+#EXTINF:-1 tvg-id="cb830084f0" tvg-name="Love Nature 4K Czechia" group-title="其他",Love Nature 4K Czechia
 http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="47f6b51fa5" tvg-name="Nei Monggol TV 2 Mongolian Culture Channel" group-title="其他",Nei Monggol TV 2 Mongolian Culture Channel
 http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
@@ -4853,7 +4853,7 @@ http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 #EXTINF:-1 tvg-id="cf9c4f1c07" tvg-name="Tonghua TV" group-title="其他",Tonghua TV
 http://139.211.217.79:9004/hls/75/index.m3u8
-#EXTINF:-1 tvg-id="521810150c" tvg-name="Travelxp 4K Czechia" group-title="4K频道",Travelxp 4K Czechia
+#EXTINF:-1 tvg-id="521810150c" tvg-name="Travelxp 4K Czechia" group-title="其他",Travelxp 4K Czechia
 http://88.212.7.14/live/travel_xp_4k/index.m3u8
 #EXTINF:-1 tvg-id="869fde7a6c" tvg-name="WXTV" group-title="其他",WXTV
 https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
