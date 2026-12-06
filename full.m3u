@@ -1343,64 +1343,30 @@ http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
 http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="07e10798a7" tvg-name="三台电视一套" group-title="省市频道",三台电视一套
 http://125.65.94.91:12351/live
-#EXTINF:-1 tvg-id="9fc1e5cb5e" tvg-name="Beautiful Life TV" group-title="港·澳·台",Beautiful Life TV
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
-#EXTINF:-1 tvg-id="3519286f58" tvg-name="CGNTV Chinese" group-title="港·澳·台",CGNTV Chinese
-https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
-#EXTINF:-1 tvg-id="1267deb29d" tvg-name="大立電視" group-title="港·澳·台",大立電視
-http://www.dalitv.com.tw:4568/live/dali/index.m3u8
-#EXTINF:-1 tvg-id="df5223f25f" tvg-name="HISTORY頻道" group-title="港·澳·台",HISTORY頻道
-http://37.27.111.214:8080/live/27/hls.m3u8
-#EXTINF:-1 tvg-id="f83210999e" tvg-name="民視閩南頻道" group-title="港·澳·台",民視閩南頻道
-http://37.27.111.214:8080/live/6/hls.m3u8
-#EXTINF:-1 tvg-id="5c9dbba990" tvg-name="NewsWorld" group-title="港·澳·台",NewsWorld
-https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8
-#EXTINF:-1 tvg-id="765e1356fe" tvg-name="Pet Club TV" group-title="港·澳·台",Pet Club TV
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
-#EXTINF:-1 tvg-id="c0331d87d7" tvg-name="纬来体育" tvg-logo="https://tb.zbds.top/logo/纬来体育.png" group-title="港·澳·台",纬来体育
-https://epg.pw/stream/ab6df63b64d0cc44a1f4f029ed847a26fa54a7aebd455578fb05a63f02c22f4b.m3u8
-#EXTINF:-1 tvg-id="8ce4f7f396" tvg-name="中视" group-title="港·澳·台",中视
-http://37.27.111.214:8080/live/7/hls.m3u8
-#EXTINF:-1 tvg-id="55f118c159" tvg-name="ANTV" group-title="港·澳·台",ANTV
-http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8
-#EXTINF:-1 tvg-id="163e6c3e3b" tvg-name="东森超视" group-title="港·澳·台",东森超视
-http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
-#EXTINF:-1 tvg-id="02a1605262" tvg-name="东森超视34.5" group-title="港·澳·台",东森超视34.5
-http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
-#EXTINF:-1 tvg-id="add:pr8:07:y1754" tvg-name="东森美洲卫视" group-title="港·澳·台",东森美洲卫视
-http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
-#EXTINF:-1 tvg-id="0813a2e2ea" tvg-name="好消息" group-title="港·澳·台",好消息
-http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8
-#EXTINF:-1 tvg-id="649c7e89ca" tvg-name="环球电视" tvg-logo="https://live.fanmingming.cn/tv/环球电视台.png" group-title="港·澳·台",环球电视
-http://utv1.hqtvzb.com:9999/hls/world.m3u8
-#EXTINF:-1 tvg-id="ab2f36db6d" tvg-name="KIX" group-title="港·澳·台",KIX
-https://freem3u.xyz/api/live/play.m3u8?vid=9901
-#EXTINF:-1 tvg-id="add:pr8:06:y1753" tvg-name="民视新闻" group-title="港·澳·台",民视新闻
-http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
-#EXTINF:-1 tvg-id="4df8b0c41f" tvg-name="民视新闻台" group-title="港·澳·台",民视新闻台
-http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
-#EXTINF:-1 tvg-id="RTHK TV 31" tvg-name="RTHK TV 31" group-title="港·澳·台",RTHK TV 31
-https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
-#EXTINF:-1 tvg-id="df4fa5977d" tvg-name="生命電視" group-title="港·澳·台",生命電視
-http://61.216.67.119:1935/lifetv/lifetv.stream/manifest.m3u8
-#EXTINF:-1 tvg-id="dfa730d8cc" tvg-name="台视新闻" tvg-logo="https://live.fanmingming.cn/tv/台视新闻.png" group-title="港·澳·台",台视新闻
-http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
-#EXTINF:-1 tvg-id="f65dfa5ac2" tvg-name="Taiwan Indigenous TV" group-title="港·澳·台",Taiwan Indigenous TV
-https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
-#EXTINF:-1 tvg-id="d84a25a703" tvg-name="TVB Vietnam" group-title="港·澳·台",TVB Vietnam
-https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8
-#EXTINF:-1 tvg-id="81f00b8a9e" tvg-name="TVBS-Asia" group-title="港·澳·台",TVBS-Asia
-http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-id="fc08860f10" tvg-name="TVBS亚洲" group-title="港·澳·台",TVBS亚洲
-http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-id="dbba620d88" tvg-name="唯心电视台" group-title="港·澳·台",唯心电视台
-http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
-#EXTINF:-1 tvg-id="cb4f92d742" tvg-name="有线新闻" group-title="港·澳·台",有线新闻
-http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u
-#EXTINF:-1 tvg-id="20d2d96308" tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视中文台.png" group-title="港·澳·台",凤凰中文
-http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
-#EXTINF:-1 tvg-id="47a8e9ea5b" tvg-name="香港有线新闻" group-title="港·澳·台",香港有线新闻
-https://epg.pw/stream/4c65fc12a950810e9f068c55b2abf43cf7937762e9c5d4d44381205743c731bf.ctv
+#EXTINF:-1 tvg-id="f3b562c8e7" tvg-name="CNBC-e" group-title="电视剧频道",CNBC-e
+https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
+#EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/都市剧场.png" group-title="电视剧频道",都市剧场
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226884/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="7e6fcc69ac" tvg-name="MBC Masr Drama" group-title="电视剧频道",MBC Masr Drama
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
+#EXTINF:-1 tvg-id="348a7208d8" tvg-name="BBC Drama" group-title="电视剧频道",BBC Drama
+https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="31b9c3393d" tvg-name="CCTV第一剧场" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV第一剧场.png" group-title="电视剧频道",CCTV第一剧场
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227498/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="767e9fdde4" tvg-name="CCTV风云剧场" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV风云剧场.png" group-title="电视剧频道",CCTV风云剧场
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227500/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="b4232c89de" tvg-name="CCTV怀旧剧场" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV怀旧剧场.png" group-title="电视剧频道",CCTV怀旧剧场
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227502/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="4918c2f16e" tvg-name="河南电视剧频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南电视剧频道.png" group-title="电视剧频道",河南电视剧频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226942/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="欢笑剧场" tvg-name="欢笑剧场" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/欢笑剧场.png" group-title="电视剧频道",欢笑剧场
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226704/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="a883b15d78" tvg-name="Inside Crime" group-title="电视剧频道",Inside Crime
+https://aenetworks-insidecrime-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="90eb68fcfc" tvg-name="ON Vie Dramas" group-title="电视剧频道",ON Vie Dramas
+https://freem3u.xyz/api/live/play.m3u8?vid=177
+#EXTINF:-1 tvg-id="1babcb8cfe" tvg-name="Viasat Epic Drama Czechia" group-title="电视剧频道",Viasat Epic Drama Czechia
+http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="48f93909fd" tvg-name="CHC电影" group-title="电影频道",CHC电影
 http://183.237.95.108:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CHC动作电影.png" group-title="电影频道",CHC动作电影
@@ -1667,6 +1633,168 @@ https://vip.ffzy-play7.com/20230112/11082_fde1a94d/index.m3u8
 https://vip.ffzy-play.com/20221018/1951_47e1adc8/index.m3u8
 #EXTINF:-1 tvg-id="a21976fc9b" tvg-name="我不是药神" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电影.png" group-title="电影频道",我不是药神
 https://vip.ffzy-play1.com/20221018/478_c3afed66/index.m3u8
+#EXTINF:-1 tvg-id="5f6f3f5085" tvg-name="Bravo! Kids TV" group-title="少儿动画",Bravo! Kids TV
+https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8
+#EXTINF:-1 tvg-id="7aae1cfbe6" tvg-name="Camp Spoopy (576p)" group-title="少儿动画",Camp Spoopy (576p)
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=269
+#EXTINF:-1 tvg-id="b02f3a4166" tvg-name="Camp Spoopy「少儿」" group-title="少儿动画",Camp Spoopy「少儿」
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=269&livestream=1&live=1&app_bundle=com.plexapp.desktop&did=df8e1a36-847d-5096-86a7-3803ed330ede&app_domain=app.plex.tv&app_name=plex&h=691&w=1224&content_title=MorUy57ijWhGe4ixZb_T&content_series=5f77a99416621400402b3dc1&custom4=plex&gdpr=1&device_make=Windows&device_model=Firefox&coppa=1&us_privacy=1---&checkedby:iptvcat.com
+#EXTINF:-1 tvg-id="eb118eae36" tvg-name="Cartoon Network (Japan) HD" group-title="少儿动画",Cartoon Network (Japan) HD
+http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
+#EXTINF:-1 tvg-id="36c70bd7b5" tvg-name="Clan (1080p)" group-title="少儿动画",Clan (1080p)
+https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
+#EXTINF:-1 tvg-id="e1e51cfd1c" tvg-name="DeParinti.ro (576p)" group-title="少儿动画",DeParinti.ro (576p)
+https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8
+#EXTINF:-1 tvg-id="38b0faba6b" tvg-name="Disney Channel (Japan)" group-title="少儿动画",Disney Channel (Japan)
+http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
+#EXTINF:-1 tvg-id="5d59887e30" tvg-name="HappyKids" group-title="少儿动画",HappyKids
+https://dil9xdvretp0f.cloudfront.net/index.m3u8
+#EXTINF:-1 tvg-id="e90469c4e8" tvg-name="JapanimTV (1080p)" group-title="少儿动画",JapanimTV (1080p)
+https://foxkidstv.be:3369/stream/play.m3u8
+#EXTINF:-1 tvg-id="1a38ac9cb5" tvg-name="Kartoon Channel!" tvg-logo="https://i.imgur.com/1luzP3T.png" group-title="少儿动画",Kartoon Channel!
+https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="16a1f12974" tvg-name="KidsFlix (1080p) [Not 24/7]" group-title="少儿动画",KidsFlix (1080p) [Not 24/7]
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
+#EXTINF:-1 tvg-id="a3d41378e3" tvg-name="KiKA (1080p) [Not 24/7]" group-title="少儿动画",KiKA (1080p) [Not 24/7]
+https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
+#EXTINF:-1 tvg-id="99cfcde95b" tvg-name="Lale" group-title="少儿动画",Lale
+https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
+#EXTINF:-1 tvg-id="f7bf0683a7" tvg-name="Lego Channel (1080p)" group-title="少儿动画",Lego Channel (1080p)
+https://dltiqboxjw21d.cloudfront.net/index.m3u8
+#EXTINF:-1 tvg-id="MBC 3 USA" tvg-name="MBC 3 USA" group-title="少儿动画",MBC 3 USA
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
+#EXTINF:-1 tvg-id="e29b88132b" tvg-name="MeTV Toons" group-title="少儿动画",MeTV Toons
+https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
+#EXTINF:-1 tvg-id="1d8fb01af5" tvg-name="Minika Cocuk (720p)" group-title="少儿动画",Minika Cocuk (720p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
+#EXTINF:-1 tvg-id="b658344963" tvg-name="Minika Go (720p)" group-title="少儿动画",Minika Go (720p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
+#EXTINF:-1 tvg-id="80739dacec" tvg-name="Mr Bean Animated ES (1080p)" group-title="少儿动画",Mr Bean Animated ES (1080p)
+https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
+#EXTINF:-1 tvg-id="d189dc5a84" tvg-name="Mr Bean Animated FR (1080p)" group-title="少儿动画",Mr Bean Animated FR (1080p)
+https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8
+#EXTINF:-1 tvg-id="8f9af3d763" tvg-name="Mr Bean Animated IT (1080p)" group-title="少儿动画",Mr Bean Animated IT (1080p)
+https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
+#EXTINF:-1 tvg-id="280292b02b" tvg-name="Nickelodeon (Brazil) (480p)" group-title="少儿动画",Nickelodeon (Brazil) (480p)
+https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
+#EXTINF:-1 tvg-id="b5e6c177e8" tvg-name="PBS Kids (720p)" group-title="少儿动画",PBS Kids (720p)
+https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+#EXTINF:-1 tvg-id="482371dda7" tvg-name="PBS Kids Alaska" tvg-logo="https://i.imgur.com/ambc9le.png" group-title="少儿动画",PBS Kids Alaska
+https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8
+#EXTINF:-1 tvg-id="fc2194fb6f" tvg-name="PBS Kids Hawaii" tvg-logo="https://i.imgur.com/ambc9le.png" group-title="少儿动画",PBS Kids Hawaii
+https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
+#EXTINF:-1 tvg-id="10035dc6d6" tvg-name="PBS Kids Mountain (1080p)" group-title="少儿动画",PBS Kids Mountain (1080p)
+https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8
+#EXTINF:-1 tvg-id="eb4886c38d" tvg-name="PBS Kids Pacific" tvg-logo="https://i.imgur.com/ambc9le.png" group-title="少儿动画",PBS Kids Pacific
+https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
+#EXTINF:-1 tvg-id="e7ecf697ea" tvg-name="Persiana Junior" group-title="少儿动画",Persiana Junior
+https://junhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Sat 7 Kids" tvg-name="Sat 7 Kids" group-title="少儿动画",Sat 7 Kids
+https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="a55d9a7494" tvg-name="Skwad Play (1080p)" group-title="少儿动画",Skwad Play (1080p)
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
+#EXTINF:-1 tvg-id="57d6e7ab2d" tvg-name="Smotrim 100% Detskoe (1080p)" group-title="少儿动画",Smotrim 100% Detskoe (1080p)
+https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
+#EXTINF:-1 tvg-id="fecf478262" tvg-name="Smurf TV (480p)" group-title="少儿动画",Smurf TV (480p)
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065
+#EXTINF:-1 tvg-id="323771a43b" tvg-name="Spacetoon Arabic (576p)" group-title="少儿动画",Spacetoon Arabic (576p)
+https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
+#EXTINF:-1 tvg-id="fa8ec49f12" tvg-name="Spacetoon Turkey (720p) [Not 24/7]" group-title="少儿动画",Spacetoon Turkey (720p) [Not 24/7]
+https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
+#EXTINF:-1 tvg-id="3d078e851a" tvg-name="Super Toons (1080p)" group-title="少儿动画",Super Toons (1080p)
+https://d3bxvshzgfq6in.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8a0c583l9gryw/feed/samsung/streams/SUPERTOONS_EN/master.m3u8?token=737aa2c3f17862a448f403cd2ac2b5ef1a0c413e1cf080a13a19cea99119221f
+#EXTINF:-1 tvg-id="fb55dc459e" tvg-name="Super! (720p)" group-title="少儿动画",Super! (720p)
+https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
+#EXTINF:-1 tvg-id="8a32d189f7" tvg-name="Teletubbies (720p)" group-title="少儿动画",Teletubbies (720p)
+https://dv8lsrd8fecw9.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-id="4daed4950d" tvg-name="TG Junior (720p)" group-title="少儿动画",TG Junior (720p)
+https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
+#EXTINF:-1 tvg-id="4c3d5b793f" tvg-name="Tooncast (1080p)" group-title="少儿动画",Tooncast (1080p)
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
+#EXTINF:-1 tvg-id="be9f89ce06" tvg-name="ToonGoggles (720p)" group-title="少儿动画",ToonGoggles (720p)
+https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="d7a3d5c537" tvg-name="TraLaLa DSN" group-title="少儿动画",TraLaLa DSN
+https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
+#EXTINF:-1 tvg-id="5b5874aeda" tvg-name="TraLaLa TV" group-title="少儿动画",TraLaLa TV
+https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8
+#EXTINF:-1 tvg-id="ff922d6f67" tvg-name="TRT Diyanet Cocuk (720p)" group-title="少儿动画",TRT Diyanet Cocuk (720p)
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="701ccce95d" tvg-name="TVOKids" group-title="少儿动画",TVOKids
+https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="684cddd1a4" tvg-name="Xtrema Cartoons" group-title="少儿动画",Xtrema Cartoons
+https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
+#EXTINF:-1 tvg-id="8bc9203075" tvg-name="ZooMoo (1080p)" group-title="少儿动画",ZooMoo (1080p)
+https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="412de2f8bd" tvg-name="Akili Kids!" group-title="少儿动画",Akili Kids!
+https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="076516228e" tvg-name="BabyFirst" group-title="少儿动画",BabyFirst
+https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+#EXTINF:-1 tvg-id="1c4c6041fc" tvg-name="BeJoy.kids" group-title="少儿动画",BeJoy.kids
+https://stream.paroledivita.org/bejoy.m3u8
+#EXTINF:-1 tvg-id="ae27033ad2" tvg-name="Cartoon Network CEE Czech Republic" group-title="少儿动画",Cartoon Network CEE Czech Republic
+http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="4589a23267" tvg-name="Cartoonito Asia" group-title="少儿动画",Cartoonito Asia
+http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
+#EXTINF:-1 tvg-id="5109f90b4e" tvg-name="Cartoonito CEE Czechia" tvg-logo="https://i.imgur.com/9MrzLb1.png" group-title="少儿动画",Cartoonito CEE Czechia
+http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="05710896a8" tvg-name="Cartoonito HD" tvg-logo="https://i.imgur.com/6vYWCD0.png" group-title="少儿动画",Cartoonito HD
+https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="41981c53bb" tvg-name="Disney Channel" group-title="少儿动画",Disney Channel
+http://88.212.7.14/live/disney_channel_hun/index.m3u8
+#EXTINF:-1 tvg-id="6aeb43c377" tvg-name="Disney Channel Latin America North" group-title="少儿动画",Disney Channel Latin America North
+http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
+#EXTINF:-1 tvg-id="be7d420da5" tvg-name="Disney Junior" group-title="少儿动画",Disney Junior
+http://88.212.15.50/live/test_disney_junior/playlist.m3u8
+#EXTINF:-1 tvg-id="dafb737bfc" tvg-name="Disney XD" group-title="少儿动画",Disney XD
+http://185.227.34.179:8080/disney-xd/index.m3u8
+#EXTINF:-1 tvg-id="Extrema Kids TV" tvg-name="Extrema Kids TV" group-title="少儿动画",Extrema Kids TV
+https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
+#EXTINF:-1 tvg-id="de8dfa4d53" tvg-name="福州电视台少儿频道" group-title="少儿动画",福州电视台少儿频道
+http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+#EXTINF:-1 tvg-id="9705fc53fa" tvg-name="韩国EBS少儿" tvg-logo="https://tb.zbds.top/logo/韩国EBS少儿.png" group-title="少儿动画",韩国EBS少儿
+http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
+#EXTINF:-1 tvg-id="b309529acb" tvg-name="嘉佳卡通" tvg-logo="https://live.fanmingming.cn/tv/嘉佳卡通.png" group-title="少儿动画",嘉佳卡通
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226412/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://live.fanmingming.cn/tv/金鹰卡通.png" group-title="少儿动画",金鹰卡通
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226965/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="https://live.fanmingming.cn/tv/卡酷少儿.png" group-title="少儿动画",卡酷少儿
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226640/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="5581620eb8" tvg-name="Kuriakos Kids" group-title="少儿动画",Kuriakos Kids
+https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="94902d29bc" tvg-name="MAX Anime" group-title="少儿动画",MAX Anime
+https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
+#EXTINF:-1 tvg-id="41e62a2dee" tvg-name="Nick Jr." group-title="少儿动画",Nick Jr.
+http://88.212.15.50/live/test_nick_jr/playlist.m3u8
+#EXTINF:-1 tvg-id="af95cb3856" tvg-name="Nickelodeon" group-title="少儿动画",Nickelodeon
+http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8
+#EXTINF:-1 tvg-id="520dbfbe6c" tvg-name="Nicktoons (Czech Republic)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="少儿动画",Nicktoons (Czech Republic)
+http://88.212.7.14/live/nicktoons_hungary/index.m3u8
+#EXTINF:-1 tvg-id="502b6ab1e3" tvg-name="ON Kids" group-title="少儿动画",ON Kids
+https://freem3u.xyz/api/live/play.m3u8?vid=179
+#EXTINF:-1 tvg-id="db732fc62b" tvg-name="Ryan and Friends" group-title="少儿动画",Ryan and Friends
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00286-pocketwatch-ryanandfriends-samsungnz/playlist.m3u8?checkedby:iptvcat.com
+#EXTINF:-1 tvg-id="28b8cdc1f0" tvg-name="SiTV动漫秀场" group-title="少儿动画",SiTV动漫秀场
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226845/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="f698700aea" tvg-name="TV2 Kids" tvg-logo="https://i.imgur.com/Zltlezm.png" group-title="少儿动画",TV2 Kids
+http://88.212.7.14/live/tv2_kids/index.m3u8
+#EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="https://live.fanmingming.cn/tv/优漫卡通.png" group-title="少儿动画",优漫卡通
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226406/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="5d8092c580" tvg-name="浙江少儿" group-title="少儿动画",浙江少儿
+http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8
+#EXTINF:-1 tvg-id="be7c61a845" tvg-name="郑州妇女儿童" tvg-logo="https://live.fanmingming.cn/tv/郑州妇女儿童.png" group-title="少儿动画",郑州妇女儿童
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226403/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="725bf6e54a" tvg-name="ZooMoo 儿童" group-title="少儿动画",ZooMoo 儿童
+http://168.196.127.137:6001/play/a03k/index.m3u8
+#EXTINF:-1 tvg-id="2b36127255" tvg-name="Disney Jr. Latin America North HD" group-title="少儿动画",Disney Jr. Latin America North HD
+http://181.78.14.26:4000/play/a073/index.m3u8
+#EXTINF:-1 tvg-id="0f23dd4041" tvg-name="海绵宝宝" group-title="少儿动画",海绵宝宝
+https://live.metshop.top/douyu/3949681
+#EXTINF:-1 tvg-id="6031faa93f" tvg-name="猫和老鼠" group-title="少儿动画",猫和老鼠
+https://live.metshop.top/huya/11352879
+#EXTINF:-1 tvg-id="93d8b04075" tvg-name="TRT Cocuk (1440p)" group-title="少儿动画",TRT Cocuk (1440p)
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="c4afbaf5c3" tvg-name="中华小当家" group-title="少儿动画",中华小当家
+https://live.metshop.top/huya/11342413
 #EXTINF:-1 tvg-id="fb5f749337" tvg-name="30A Golf Kingdom (720p)" group-title="体育频道",30A Golf Kingdom (720p)
 https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1 tvg-id="8ef98eaa99" tvg-name="A Spor SD (1080p)" group-title="体育频道",A Spor SD (1080p)
@@ -1961,168 +2089,34 @@ https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
 https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
 #EXTINF:-1 tvg-id="ac3d233de5" tvg-name="笑看风云" group-title="体育频道",笑看风云
 https://live.metshop.top/huya/29465858
-#EXTINF:-1 tvg-id="5f6f3f5085" tvg-name="Bravo! Kids TV" group-title="少儿动画",Bravo! Kids TV
-https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8
-#EXTINF:-1 tvg-id="7aae1cfbe6" tvg-name="Camp Spoopy (576p)" group-title="少儿动画",Camp Spoopy (576p)
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=269
-#EXTINF:-1 tvg-id="b02f3a4166" tvg-name="Camp Spoopy「少儿」" group-title="少儿动画",Camp Spoopy「少儿」
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=269&livestream=1&live=1&app_bundle=com.plexapp.desktop&did=df8e1a36-847d-5096-86a7-3803ed330ede&app_domain=app.plex.tv&app_name=plex&h=691&w=1224&content_title=MorUy57ijWhGe4ixZb_T&content_series=5f77a99416621400402b3dc1&custom4=plex&gdpr=1&device_make=Windows&device_model=Firefox&coppa=1&us_privacy=1---&checkedby:iptvcat.com
-#EXTINF:-1 tvg-id="eb118eae36" tvg-name="Cartoon Network (Japan) HD" group-title="少儿动画",Cartoon Network (Japan) HD
-http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
-#EXTINF:-1 tvg-id="36c70bd7b5" tvg-name="Clan (1080p)" group-title="少儿动画",Clan (1080p)
-https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
-#EXTINF:-1 tvg-id="e1e51cfd1c" tvg-name="DeParinti.ro (576p)" group-title="少儿动画",DeParinti.ro (576p)
-https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8
-#EXTINF:-1 tvg-id="38b0faba6b" tvg-name="Disney Channel (Japan)" group-title="少儿动画",Disney Channel (Japan)
-http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
-#EXTINF:-1 tvg-id="5d59887e30" tvg-name="HappyKids" group-title="少儿动画",HappyKids
-https://dil9xdvretp0f.cloudfront.net/index.m3u8
-#EXTINF:-1 tvg-id="e90469c4e8" tvg-name="JapanimTV (1080p)" group-title="少儿动画",JapanimTV (1080p)
-https://foxkidstv.be:3369/stream/play.m3u8
-#EXTINF:-1 tvg-id="1a38ac9cb5" tvg-name="Kartoon Channel!" tvg-logo="https://i.imgur.com/1luzP3T.png" group-title="少儿动画",Kartoon Channel!
-https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="16a1f12974" tvg-name="KidsFlix (1080p) [Not 24/7]" group-title="少儿动画",KidsFlix (1080p) [Not 24/7]
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
-#EXTINF:-1 tvg-id="a3d41378e3" tvg-name="KiKA (1080p) [Not 24/7]" group-title="少儿动画",KiKA (1080p) [Not 24/7]
-https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
-#EXTINF:-1 tvg-id="99cfcde95b" tvg-name="Lale" group-title="少儿动画",Lale
-https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
-#EXTINF:-1 tvg-id="f7bf0683a7" tvg-name="Lego Channel (1080p)" group-title="少儿动画",Lego Channel (1080p)
-https://dltiqboxjw21d.cloudfront.net/index.m3u8
-#EXTINF:-1 tvg-id="MBC 3 USA" tvg-name="MBC 3 USA" group-title="少儿动画",MBC 3 USA
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
-#EXTINF:-1 tvg-id="e29b88132b" tvg-name="MeTV Toons" group-title="少儿动画",MeTV Toons
-https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
-#EXTINF:-1 tvg-id="1d8fb01af5" tvg-name="Minika Cocuk (720p)" group-title="少儿动画",Minika Cocuk (720p)
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-#EXTINF:-1 tvg-id="b658344963" tvg-name="Minika Go (720p)" group-title="少儿动画",Minika Go (720p)
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
-#EXTINF:-1 tvg-id="80739dacec" tvg-name="Mr Bean Animated ES (1080p)" group-title="少儿动画",Mr Bean Animated ES (1080p)
-https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
-#EXTINF:-1 tvg-id="d189dc5a84" tvg-name="Mr Bean Animated FR (1080p)" group-title="少儿动画",Mr Bean Animated FR (1080p)
-https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8
-#EXTINF:-1 tvg-id="8f9af3d763" tvg-name="Mr Bean Animated IT (1080p)" group-title="少儿动画",Mr Bean Animated IT (1080p)
-https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
-#EXTINF:-1 tvg-id="280292b02b" tvg-name="Nickelodeon (Brazil) (480p)" group-title="少儿动画",Nickelodeon (Brazil) (480p)
-https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
-#EXTINF:-1 tvg-id="b5e6c177e8" tvg-name="PBS Kids (720p)" group-title="少儿动画",PBS Kids (720p)
-https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
-#EXTINF:-1 tvg-id="482371dda7" tvg-name="PBS Kids Alaska" tvg-logo="https://i.imgur.com/ambc9le.png" group-title="少儿动画",PBS Kids Alaska
-https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8
-#EXTINF:-1 tvg-id="fc2194fb6f" tvg-name="PBS Kids Hawaii" tvg-logo="https://i.imgur.com/ambc9le.png" group-title="少儿动画",PBS Kids Hawaii
-https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
-#EXTINF:-1 tvg-id="10035dc6d6" tvg-name="PBS Kids Mountain (1080p)" group-title="少儿动画",PBS Kids Mountain (1080p)
-https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8
-#EXTINF:-1 tvg-id="eb4886c38d" tvg-name="PBS Kids Pacific" tvg-logo="https://i.imgur.com/ambc9le.png" group-title="少儿动画",PBS Kids Pacific
-https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
-#EXTINF:-1 tvg-id="e7ecf697ea" tvg-name="Persiana Junior" group-title="少儿动画",Persiana Junior
-https://junhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="Sat 7 Kids" tvg-name="Sat 7 Kids" group-title="少儿动画",Sat 7 Kids
-https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="a55d9a7494" tvg-name="Skwad Play (1080p)" group-title="少儿动画",Skwad Play (1080p)
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
-#EXTINF:-1 tvg-id="57d6e7ab2d" tvg-name="Smotrim 100% Detskoe (1080p)" group-title="少儿动画",Smotrim 100% Detskoe (1080p)
-https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
-#EXTINF:-1 tvg-id="fecf478262" tvg-name="Smurf TV (480p)" group-title="少儿动画",Smurf TV (480p)
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065
-#EXTINF:-1 tvg-id="323771a43b" tvg-name="Spacetoon Arabic (576p)" group-title="少儿动画",Spacetoon Arabic (576p)
-https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
-#EXTINF:-1 tvg-id="fa8ec49f12" tvg-name="Spacetoon Turkey (720p) [Not 24/7]" group-title="少儿动画",Spacetoon Turkey (720p) [Not 24/7]
-https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
-#EXTINF:-1 tvg-id="3d078e851a" tvg-name="Super Toons (1080p)" group-title="少儿动画",Super Toons (1080p)
-https://d3bxvshzgfq6in.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8a0c583l9gryw/feed/samsung/streams/SUPERTOONS_EN/master.m3u8?token=737aa2c3f17862a448f403cd2ac2b5ef1a0c413e1cf080a13a19cea99119221f
-#EXTINF:-1 tvg-id="fb55dc459e" tvg-name="Super! (720p)" group-title="少儿动画",Super! (720p)
-https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
-#EXTINF:-1 tvg-id="8a32d189f7" tvg-name="Teletubbies (720p)" group-title="少儿动画",Teletubbies (720p)
-https://dv8lsrd8fecw9.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="4daed4950d" tvg-name="TG Junior (720p)" group-title="少儿动画",TG Junior (720p)
-https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
-#EXTINF:-1 tvg-id="4c3d5b793f" tvg-name="Tooncast (1080p)" group-title="少儿动画",Tooncast (1080p)
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
-#EXTINF:-1 tvg-id="be9f89ce06" tvg-name="ToonGoggles (720p)" group-title="少儿动画",ToonGoggles (720p)
-https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-id="d7a3d5c537" tvg-name="TraLaLa DSN" group-title="少儿动画",TraLaLa DSN
-https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
-#EXTINF:-1 tvg-id="5b5874aeda" tvg-name="TraLaLa TV" group-title="少儿动画",TraLaLa TV
-https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8
-#EXTINF:-1 tvg-id="ff922d6f67" tvg-name="TRT Diyanet Cocuk (720p)" group-title="少儿动画",TRT Diyanet Cocuk (720p)
-https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="701ccce95d" tvg-name="TVOKids" group-title="少儿动画",TVOKids
-https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
-#EXTINF:-1 tvg-id="684cddd1a4" tvg-name="Xtrema Cartoons" group-title="少儿动画",Xtrema Cartoons
-https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
-#EXTINF:-1 tvg-id="8bc9203075" tvg-name="ZooMoo (1080p)" group-title="少儿动画",ZooMoo (1080p)
-https://zoomoo-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="412de2f8bd" tvg-name="Akili Kids!" group-title="少儿动画",Akili Kids!
-https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="076516228e" tvg-name="BabyFirst" group-title="少儿动画",BabyFirst
-https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
-#EXTINF:-1 tvg-id="1c4c6041fc" tvg-name="BeJoy.kids" group-title="少儿动画",BeJoy.kids
-https://stream.paroledivita.org/bejoy.m3u8
-#EXTINF:-1 tvg-id="ae27033ad2" tvg-name="Cartoon Network CEE Czech Republic" group-title="少儿动画",Cartoon Network CEE Czech Republic
-http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="4589a23267" tvg-name="Cartoonito Asia" group-title="少儿动画",Cartoonito Asia
-http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
-#EXTINF:-1 tvg-id="5109f90b4e" tvg-name="Cartoonito CEE Czechia" tvg-logo="https://i.imgur.com/9MrzLb1.png" group-title="少儿动画",Cartoonito CEE Czechia
-http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="05710896a8" tvg-name="Cartoonito HD" tvg-logo="https://i.imgur.com/6vYWCD0.png" group-title="少儿动画",Cartoonito HD
-https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
-#EXTINF:-1 tvg-id="41981c53bb" tvg-name="Disney Channel" group-title="少儿动画",Disney Channel
-http://88.212.7.14/live/disney_channel_hun/index.m3u8
-#EXTINF:-1 tvg-id="6aeb43c377" tvg-name="Disney Channel Latin America North" group-title="少儿动画",Disney Channel Latin America North
-http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
-#EXTINF:-1 tvg-id="be7d420da5" tvg-name="Disney Junior" group-title="少儿动画",Disney Junior
-http://88.212.15.50/live/test_disney_junior/playlist.m3u8
-#EXTINF:-1 tvg-id="dafb737bfc" tvg-name="Disney XD" group-title="少儿动画",Disney XD
-http://185.227.34.179:8080/disney-xd/index.m3u8
-#EXTINF:-1 tvg-id="Extrema Kids TV" tvg-name="Extrema Kids TV" group-title="少儿动画",Extrema Kids TV
-https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
-#EXTINF:-1 tvg-id="de8dfa4d53" tvg-name="福州电视台少儿频道" group-title="少儿动画",福州电视台少儿频道
-http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
-#EXTINF:-1 tvg-id="9705fc53fa" tvg-name="韩国EBS少儿" tvg-logo="https://tb.zbds.top/logo/韩国EBS少儿.png" group-title="少儿动画",韩国EBS少儿
-http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
-#EXTINF:-1 tvg-id="b309529acb" tvg-name="嘉佳卡通" tvg-logo="https://live.fanmingming.cn/tv/嘉佳卡通.png" group-title="少儿动画",嘉佳卡通
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226412/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://live.fanmingming.cn/tv/金鹰卡通.png" group-title="少儿动画",金鹰卡通
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226965/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="https://live.fanmingming.cn/tv/卡酷少儿.png" group-title="少儿动画",卡酷少儿
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226640/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="5581620eb8" tvg-name="Kuriakos Kids" group-title="少儿动画",Kuriakos Kids
-https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="94902d29bc" tvg-name="MAX Anime" group-title="少儿动画",MAX Anime
-https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
-#EXTINF:-1 tvg-id="41e62a2dee" tvg-name="Nick Jr." group-title="少儿动画",Nick Jr.
-http://88.212.15.50/live/test_nick_jr/playlist.m3u8
-#EXTINF:-1 tvg-id="af95cb3856" tvg-name="Nickelodeon" group-title="少儿动画",Nickelodeon
-http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="520dbfbe6c" tvg-name="Nicktoons (Czech Republic)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="少儿动画",Nicktoons (Czech Republic)
-http://88.212.7.14/live/nicktoons_hungary/index.m3u8
-#EXTINF:-1 tvg-id="502b6ab1e3" tvg-name="ON Kids" group-title="少儿动画",ON Kids
-https://freem3u.xyz/api/live/play.m3u8?vid=179
-#EXTINF:-1 tvg-id="db732fc62b" tvg-name="Ryan and Friends" group-title="少儿动画",Ryan and Friends
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00286-pocketwatch-ryanandfriends-samsungnz/playlist.m3u8?checkedby:iptvcat.com
-#EXTINF:-1 tvg-id="28b8cdc1f0" tvg-name="SiTV动漫秀场" group-title="少儿动画",SiTV动漫秀场
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226845/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="f698700aea" tvg-name="TV2 Kids" tvg-logo="https://i.imgur.com/Zltlezm.png" group-title="少儿动画",TV2 Kids
-http://88.212.7.14/live/tv2_kids/index.m3u8
-#EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="https://live.fanmingming.cn/tv/优漫卡通.png" group-title="少儿动画",优漫卡通
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226406/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="5d8092c580" tvg-name="浙江少儿" group-title="少儿动画",浙江少儿
-http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8
-#EXTINF:-1 tvg-id="be7c61a845" tvg-name="郑州妇女儿童" tvg-logo="https://live.fanmingming.cn/tv/郑州妇女儿童.png" group-title="少儿动画",郑州妇女儿童
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226403/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="725bf6e54a" tvg-name="ZooMoo 儿童" group-title="少儿动画",ZooMoo 儿童
-http://168.196.127.137:6001/play/a03k/index.m3u8
-#EXTINF:-1 tvg-id="2b36127255" tvg-name="Disney Jr. Latin America North HD" group-title="少儿动画",Disney Jr. Latin America North HD
-http://181.78.14.26:4000/play/a073/index.m3u8
-#EXTINF:-1 tvg-id="0f23dd4041" tvg-name="海绵宝宝" group-title="少儿动画",海绵宝宝
-https://live.metshop.top/douyu/3949681
-#EXTINF:-1 tvg-id="6031faa93f" tvg-name="猫和老鼠" group-title="少儿动画",猫和老鼠
-https://live.metshop.top/huya/11352879
-#EXTINF:-1 tvg-id="93d8b04075" tvg-name="TRT Cocuk (1440p)" group-title="少儿动画",TRT Cocuk (1440p)
-https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="c4afbaf5c3" tvg-name="中华小当家" group-title="少儿动画",中华小当家
-https://live.metshop.top/huya/11342413
+#EXTINF:-1 tvg-id="9e1d50c764" tvg-name="MBC Mood" group-title="音乐频道",MBC Mood
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
+#EXTINF:-1 tvg-id="edbbcb48d3" tvg-name="Persiana Music" group-title="音乐频道",Persiana Music
+https://musichls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="db14289e21" tvg-name="PTC Music" group-title="音乐频道",PTC Music
+https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index.m3u8
+#EXTINF:-1 tvg-id="89d039c91f" tvg-name="Stingray 电影音乐" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s" group-title="音乐频道",Stingray 电影音乐
+https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="77230a7b0c" tvg-name="Stingray Naturescape" group-title="音乐频道",Stingray Naturescape
+https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="78a5b93c45" tvg-name="Trace Urban" group-title="音乐频道",Trace Urban
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="e4699da093" tvg-name="7S Music" group-title="音乐频道",7S Music
+https://cdn.pishow.tv/ott/live/1257/master.m3u8
+#EXTINF:-1 tvg-id="7X Music" tvg-name="7X Music" group-title="音乐频道",7X Music
+https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8
+#EXTINF:-1 tvg-id="03641502ed" tvg-name="Activa TV" group-title="音乐频道",Activa TV
+https://streamtv.mediasector.es/hls/activatv/index.m3u8
+#EXTINF:-1 tvg-id="2f8582b520" tvg-name="Deluxe Music" group-title="音乐频道",Deluxe Music
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+#EXTINF:-1 tvg-id="5907a711ed" tvg-name="Dhoom Music" group-title="音乐频道",Dhoom Music
+https://cdn.pishow.tv/ott/live/1456/master.m3u8
+#EXTINF:-1 tvg-id="478a5c8ed5" tvg-name="Folx Music Television" group-title="音乐频道",Folx Music Television
+https://folxapp.b-cdn.net/1080p/index.m3u8
+#EXTINF:-1 tvg-id="add-44197889-1836" tvg-name="MTV Live" group-title="音乐频道",MTV Live
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+#EXTINF:-1 tvg-id="1da56b6168" tvg-name="One Music Television" group-title="音乐频道",One Music Television
+https://oneapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-id="54e2076a7c" tvg-name="BX Culture" group-title="纪录频道",BX Culture
 https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8
 #EXTINF:-1 tvg-id="6990134792" tvg-name="地理中国" tvg-logo="https://tb.zbds.top/logo/地理中国.png" group-title="纪录频道",地理中国
@@ -2171,58 +2165,64 @@ http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226559/1.m3u8?fmt=ts2hl
 http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="add:pr8:01:y1748" tvg-name="新纪实" group-title="纪录频道",新纪实
 http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
-#EXTINF:-1 tvg-id="9e1d50c764" tvg-name="MBC Mood" group-title="音乐频道",MBC Mood
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
-#EXTINF:-1 tvg-id="edbbcb48d3" tvg-name="Persiana Music" group-title="音乐频道",Persiana Music
-https://musichls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="db14289e21" tvg-name="PTC Music" group-title="音乐频道",PTC Music
-https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index.m3u8
-#EXTINF:-1 tvg-id="89d039c91f" tvg-name="Stingray 电影音乐" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s" group-title="音乐频道",Stingray 电影音乐
-https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="77230a7b0c" tvg-name="Stingray Naturescape" group-title="音乐频道",Stingray Naturescape
-https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="78a5b93c45" tvg-name="Trace Urban" group-title="音乐频道",Trace Urban
-https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="e4699da093" tvg-name="7S Music" group-title="音乐频道",7S Music
-https://cdn.pishow.tv/ott/live/1257/master.m3u8
-#EXTINF:-1 tvg-id="7X Music" tvg-name="7X Music" group-title="音乐频道",7X Music
-https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8
-#EXTINF:-1 tvg-id="03641502ed" tvg-name="Activa TV" group-title="音乐频道",Activa TV
-https://streamtv.mediasector.es/hls/activatv/index.m3u8
-#EXTINF:-1 tvg-id="2f8582b520" tvg-name="Deluxe Music" group-title="音乐频道",Deluxe Music
-https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
-#EXTINF:-1 tvg-id="5907a711ed" tvg-name="Dhoom Music" group-title="音乐频道",Dhoom Music
-https://cdn.pishow.tv/ott/live/1456/master.m3u8
-#EXTINF:-1 tvg-id="478a5c8ed5" tvg-name="Folx Music Television" group-title="音乐频道",Folx Music Television
-https://folxapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1 tvg-id="add-44197889-1836" tvg-name="MTV Live" group-title="音乐频道",MTV Live
-http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
-#EXTINF:-1 tvg-id="1da56b6168" tvg-name="One Music Television" group-title="音乐频道",One Music Television
-https://oneapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1 tvg-id="f3b562c8e7" tvg-name="CNBC-e" group-title="电视剧频道",CNBC-e
-https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
-#EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/都市剧场.png" group-title="电视剧频道",都市剧场
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226884/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="7e6fcc69ac" tvg-name="MBC Masr Drama" group-title="电视剧频道",MBC Masr Drama
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
-#EXTINF:-1 tvg-id="348a7208d8" tvg-name="BBC Drama" group-title="电视剧频道",BBC Drama
-https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="31b9c3393d" tvg-name="CCTV第一剧场" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV第一剧场.png" group-title="电视剧频道",CCTV第一剧场
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227498/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="767e9fdde4" tvg-name="CCTV风云剧场" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV风云剧场.png" group-title="电视剧频道",CCTV风云剧场
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227500/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="b4232c89de" tvg-name="CCTV怀旧剧场" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV怀旧剧场.png" group-title="电视剧频道",CCTV怀旧剧场
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227502/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="4918c2f16e" tvg-name="河南电视剧频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南电视剧频道.png" group-title="电视剧频道",河南电视剧频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226942/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="欢笑剧场" tvg-name="欢笑剧场" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/欢笑剧场.png" group-title="电视剧频道",欢笑剧场
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226704/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="a883b15d78" tvg-name="Inside Crime" group-title="电视剧频道",Inside Crime
-https://aenetworks-insidecrime-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="90eb68fcfc" tvg-name="ON Vie Dramas" group-title="电视剧频道",ON Vie Dramas
-https://freem3u.xyz/api/live/play.m3u8?vid=177
-#EXTINF:-1 tvg-id="1babcb8cfe" tvg-name="Viasat Epic Drama Czechia" group-title="电视剧频道",Viasat Epic Drama Czechia
-http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="9fc1e5cb5e" tvg-name="Beautiful Life TV" group-title="港·澳·台",Beautiful Life TV
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 tvg-id="3519286f58" tvg-name="CGNTV Chinese" group-title="港·澳·台",CGNTV Chinese
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 tvg-id="1267deb29d" tvg-name="大立電視" group-title="港·澳·台",大立電視
+http://www.dalitv.com.tw:4568/live/dali/index.m3u8
+#EXTINF:-1 tvg-id="df5223f25f" tvg-name="HISTORY頻道" group-title="港·澳·台",HISTORY頻道
+http://37.27.111.214:8080/live/27/hls.m3u8
+#EXTINF:-1 tvg-id="f83210999e" tvg-name="民視閩南頻道" group-title="港·澳·台",民視閩南頻道
+http://37.27.111.214:8080/live/6/hls.m3u8
+#EXTINF:-1 tvg-id="5c9dbba990" tvg-name="NewsWorld" group-title="港·澳·台",NewsWorld
+https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-id="765e1356fe" tvg-name="Pet Club TV" group-title="港·澳·台",Pet Club TV
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="c0331d87d7" tvg-name="纬来体育" tvg-logo="https://tb.zbds.top/logo/纬来体育.png" group-title="港·澳·台",纬来体育
+https://epg.pw/stream/ab6df63b64d0cc44a1f4f029ed847a26fa54a7aebd455578fb05a63f02c22f4b.m3u8
+#EXTINF:-1 tvg-id="8ce4f7f396" tvg-name="中视" group-title="港·澳·台",中视
+http://37.27.111.214:8080/live/7/hls.m3u8
+#EXTINF:-1 tvg-id="55f118c159" tvg-name="ANTV" group-title="港·澳·台",ANTV
+http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8
+#EXTINF:-1 tvg-id="163e6c3e3b" tvg-name="东森超视" group-title="港·澳·台",东森超视
+http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
+#EXTINF:-1 tvg-id="02a1605262" tvg-name="东森超视34.5" group-title="港·澳·台",东森超视34.5
+http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
+#EXTINF:-1 tvg-id="add:pr8:07:y1754" tvg-name="东森美洲卫视" group-title="港·澳·台",东森美洲卫视
+http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
+#EXTINF:-1 tvg-id="0813a2e2ea" tvg-name="好消息" group-title="港·澳·台",好消息
+http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8
+#EXTINF:-1 tvg-id="649c7e89ca" tvg-name="环球电视" tvg-logo="https://live.fanmingming.cn/tv/环球电视台.png" group-title="港·澳·台",环球电视
+http://utv1.hqtvzb.com:9999/hls/world.m3u8
+#EXTINF:-1 tvg-id="ab2f36db6d" tvg-name="KIX" group-title="港·澳·台",KIX
+https://freem3u.xyz/api/live/play.m3u8?vid=9901
+#EXTINF:-1 tvg-id="add:pr8:06:y1753" tvg-name="民视新闻" group-title="港·澳·台",民视新闻
+http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
+#EXTINF:-1 tvg-id="4df8b0c41f" tvg-name="民视新闻台" group-title="港·澳·台",民视新闻台
+http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
+#EXTINF:-1 tvg-id="RTHK TV 31" tvg-name="RTHK TV 31" group-title="港·澳·台",RTHK TV 31
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-id="df4fa5977d" tvg-name="生命電視" group-title="港·澳·台",生命電視
+http://61.216.67.119:1935/lifetv/lifetv.stream/manifest.m3u8
+#EXTINF:-1 tvg-id="dfa730d8cc" tvg-name="台视新闻" tvg-logo="https://live.fanmingming.cn/tv/台视新闻.png" group-title="港·澳·台",台视新闻
+http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 tvg-id="f65dfa5ac2" tvg-name="Taiwan Indigenous TV" group-title="港·澳·台",Taiwan Indigenous TV
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 tvg-id="d84a25a703" tvg-name="TVB Vietnam" group-title="港·澳·台",TVB Vietnam
+https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8
+#EXTINF:-1 tvg-id="81f00b8a9e" tvg-name="TVBS-Asia" group-title="港·澳·台",TVBS-Asia
+http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 tvg-id="fc08860f10" tvg-name="TVBS亚洲" group-title="港·澳·台",TVBS亚洲
+http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 tvg-id="dbba620d88" tvg-name="唯心电视台" group-title="港·澳·台",唯心电视台
+http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
+#EXTINF:-1 tvg-id="cb4f92d742" tvg-name="有线新闻" group-title="港·澳·台",有线新闻
+http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u
+#EXTINF:-1 tvg-id="20d2d96308" tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视中文台.png" group-title="港·澳·台",凤凰中文
+http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
+#EXTINF:-1 tvg-id="47a8e9ea5b" tvg-name="香港有线新闻" group-title="港·澳·台",香港有线新闻
+https://epg.pw/stream/4c65fc12a950810e9f068c55b2abf43cf7937762e9c5d4d44381205743c731bf.ctv
 #EXTINF:-1 tvg-id="50ba04732d" tvg-name="24/7 Canal de Noticias" tvg-logo="https://i.imgur.com/4hDCB1M.png" group-title="国际频道",24/7 Canal de Noticias
 https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 #EXTINF:-1 tvg-id="81da157dff" tvg-name="28 kanala" tvg-logo="https://i.imgur.com/DyvK28q.png" group-title="国际频道",28 kanala
