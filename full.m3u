@@ -1419,6 +1419,14 @@ http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u
 http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 #EXTINF:-1 tvg-id="47a8e9ea5b" tvg-name="香港有线新闻" group-title="港·澳·台",香港有线新闻
 https://epg.pw/stream/4c65fc12a950810e9f068c55b2abf43cf7937762e9c5d4d44381205743c731bf.ctv
+#EXTINF:-1 tvg-id="48f93909fd" tvg-name="CHC电影" group-title="电影频道",CHC电影
+http://183.237.95.108:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CHC动作电影.png" group-title="电影频道",CHC动作电影
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227479/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CHC家庭影院.png" group-title="电影频道",CHC家庭影院
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227477/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CHC影迷电影.png" group-title="电影频道",CHC影迷电影
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227522/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="ec8ce2e83c" tvg-name="+MaisUm (720p)" group-title="电影频道",+MaisUm (720p)
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="c449c584e3" tvg-name="30A TV Classic Movies (720p)" group-title="电影频道",30A TV Classic Movies (720p)
@@ -1595,14 +1603,6 @@ http://88.212.15.50/live/axn_hun/index.m3u8
 http://88.212.15.50/live/test_axn/playlist.m3u8
 #EXTINF:-1 tvg-id="5f7aa3988b" tvg-name="AXN Crime" group-title="电影频道",AXN Crime
 http://88.212.7.14/live/viasat_film/index.m3u8
-#EXTINF:-1 tvg-id="48f93909fd" tvg-name="CHC电影" group-title="电影频道",CHC电影
-http://183.237.95.108:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CHC动作电影.png" group-title="电影频道",CHC动作电影
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227479/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CHC家庭影院.png" group-title="电影频道",CHC家庭影院
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227477/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CHC影迷电影.png" group-title="电影频道",CHC影迷电影
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227522/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="f6e92a33f9" tvg-name="Cine Nanar (1080p)" group-title="电影频道",Cine Nanar (1080p)
 https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ea561c7456" tvg-name="Cinemax" group-title="电影频道",Cinemax
@@ -1613,6 +1613,10 @@ http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
 http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 #EXTINF:-1 tvg-id="add-82171260-1825" tvg-name="Cinemax Hits (1080p)" group-title="电影频道",Cinemax Hits (1080p)
 http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
+#EXTINF:-1 tvg-id="e9fcdff093" tvg-name="电影功夫片" group-title="电影频道",电影功夫片
+http://live.metshop.top/huya/11352941?cdn=alicdn
+#EXTINF:-1 tvg-id="941a64db33" tvg-name="电影贺岁" group-title="电影频道",电影贺岁
+http://live.metshop.top/huya/11601971?cdn=alicdn
 #EXTINF:-1 tvg-id="2a4fae0173" tvg-name="Film Cafe" group-title="电影频道",Film Cafe
 http://88.212.7.14/live/film_cafe/index.m3u8
 #EXTINF:-1 tvg-id="6ba33b03e7" tvg-name="Film4" group-title="电影频道",Film4
@@ -1629,6 +1633,8 @@ http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8
 http://88.212.15.50/live/test_filmbox/playlist.m3u8
 #EXTINF:-1 tvg-id="f6c69cdb4f" tvg-name="Goldmines Action" group-title="电影频道",Goldmines Action
 https://fta.ektv.in/live/584/master.m3u8
+#EXTINF:-1 tvg-id="faa3e051e5" tvg-name="古天乐电影" group-title="电影频道",古天乐电影
+https://live.metshop.top/huya/29982675
 #EXTINF:-1 tvg-id="959c1e61e2" tvg-name="哈尔滨影视" group-title="电影频道",哈尔滨影视
 http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
 #EXTINF:-1 tvg-id="509e5f4114" tvg-name="HBO" group-title="电影频道",HBO
@@ -1637,10 +1643,16 @@ http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
 http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="add-62944419-1821" tvg-name="HBO 2 Latin America HD (1080p)" group-title="电影频道",HBO 2 Latin America HD (1080p)
 http://45.171.64.30:6060/play/a00i/index.m3u8
+#EXTINF:-1 tvg-id="3573c196b2" tvg-name="活佛济公3" group-title="电影频道",活佛济公3
+https://live.metshop.top/huya/23903123
+#EXTINF:-1 tvg-id="ce8edd7b40" tvg-name="鉴证实录" group-title="电影频道",鉴证实录
+https://live.metshop.top/huya/23903183
 #EXTINF:-1 tvg-id="add-35831531-1819" tvg-name="句容影院" group-title="电影频道",句容影院
 http://jrlive.jrntv.com/live/_definst_/yingshis/chunklist_w1994429382.m3u8?zjiangsd
 #EXTINF:-1 tvg-id="a7a298739a" tvg-name="Maxcine Comedy (720p)" group-title="电影频道",Maxcine Comedy (720p)
 https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8
+#EXTINF:-1 tvg-id="401983d451" tvg-name="妙手仁心" group-title="电影频道",妙手仁心
+https://live.metshop.top/huya/29465853
 #EXTINF:-1 tvg-id="baf1856095" tvg-name="Movies Action" group-title="电影频道",Movies Action
 https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
 #EXTINF:-1 tvg-id="ce13705cef" tvg-name="Movies Thriller" group-title="电影频道",Movies Thriller
@@ -1671,18 +1683,6 @@ https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
 #EXTINF:-1 tvg-id="新视觉" tvg-name="新视觉" group-title="电影频道",新视觉
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226337/index.m3u8
-#EXTINF:-1 tvg-id="e9fcdff093" tvg-name="电影功夫片" group-title="电影频道",电影功夫片
-http://live.metshop.top/huya/11352941?cdn=alicdn
-#EXTINF:-1 tvg-id="941a64db33" tvg-name="电影贺岁" group-title="电影频道",电影贺岁
-http://live.metshop.top/huya/11601971?cdn=alicdn
-#EXTINF:-1 tvg-id="faa3e051e5" tvg-name="古天乐电影" group-title="电影频道",古天乐电影
-https://live.metshop.top/huya/29982675
-#EXTINF:-1 tvg-id="3573c196b2" tvg-name="活佛济公3" group-title="电影频道",活佛济公3
-https://live.metshop.top/huya/23903123
-#EXTINF:-1 tvg-id="ce8edd7b40" tvg-name="鉴证实录" group-title="电影频道",鉴证实录
-https://live.metshop.top/huya/23903183
-#EXTINF:-1 tvg-id="401983d451" tvg-name="妙手仁心" group-title="电影频道",妙手仁心
-https://live.metshop.top/huya/29465853
 #EXTINF:-1 tvg-id="4fbe3f46bf" tvg-name="周星驰电影" group-title="电影频道",周星驰电影
 https://live.metshop.top/huya/11342412
 #EXTINF:-1 tvg-id="fb5f749337" tvg-name="30A Golf Kingdom (720p)" group-title="体育频道",30A Golf Kingdom (720p)
