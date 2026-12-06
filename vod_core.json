@@ -244,6 +244,15 @@
    "filterable": 1
   },
   {
+   "key": "sf053b5d95",
+   "name": "创享 | 采集",
+   "type": 1,
+   "api": "https://ys.cxkjg.cn/api/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
    "key": "sd165ceddd",
    "name": "无尽 | 采集",
    "type": 1,
@@ -555,6 +564,17 @@
    "filterable": 1
   },
   {
+   "key": "sefe37043f",
+   "name": "🏂奥特┃直连",
+   "type": 3,
+   "api": "csp_Auete",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": "https://haozhansou.com/",
+   "filterable": 1
+  },
+  {
    "key": "sd0ee52b98",
    "name": "🗽┃六九┃美剧",
    "type": 3,
@@ -627,17 +647,6 @@
    "jar": "https://jihulab.com/zhulr7765/tvbox/-/raw/main/jar/spider.jar"
   },
   {
-   "key": "sefe37043f",
-   "name": "🏂奥特┃直连",
-   "type": 3,
-   "api": "csp_Auete",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "ext": "https://haozhansou.com/",
-   "filterable": 1
-  },
-  {
    "key": "s455e496be",
    "name": "💕速看100[V2]",
    "type": 3,
@@ -656,46 +665,6 @@
    "ext": "https://api123.adys.app/xgapp.php/v3/",
    "quickSearch": 1,
    "filterable": 1
-  },
-  {
-   "key": "s4392e2c15",
-   "name": "🛰️飞速┃采集",
-   "type": 1,
-   "api": "https://www.feisuzyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "filterable": 0,
-   "categories": [
-    "国产动漫",
-    "日本动漫",
-    "欧美动漫",
-    "海外动漫",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "欧美综艺",
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "科幻片",
-    "恐怖片",
-    "剧情片",
-    "战争片",
-    "国产剧",
-    "香港剧",
-    "欧美剧",
-    "韩国剧",
-    "台湾剧",
-    "日本剧",
-    "泰国剧",
-    "纪录片",
-    "动画片",
-    "电影解说",
-    "其他片",
-    "其他剧",
-    "体育赛事",
-    "短剧"
-   ],
-   "quickSearch": 1
   },
   {
    "key": "sa90fe9f91",
@@ -1158,5 +1127,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "共 80 个点播源 · 更新于 2026-12-06"
+ "notice": "共 80 个点播源 · 更新于 2026-12-07"
 }
