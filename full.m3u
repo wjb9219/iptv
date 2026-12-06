@@ -193,6 +193,142 @@ http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226885/1.m3u8?fmt=ts2hl
 http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
 #EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/延边卫视.png" group-title="卫视频道",延边卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227253/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="db7c7da6fb" tvg-name="河南 新野综合" group-title="省市频道",河南 新野综合
+http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8
+#EXTINF:-1 tvg-id="0d74ad804e" tvg-name="河南法治频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南法治频道.png" group-title="省市频道",河南法治频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226940/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="91b0452b67" tvg-name="河南公共频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南公共频道.png" group-title="省市频道",河南公共频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226946/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="9d5e12264e" tvg-name="河南上街电视台" group-title="省市频道",河南上街电视台
+http://tvpull.dxhmt.cn:9081/tv/10106-1.m3u8
+#EXTINF:-1 tvg-id="04331d5d9e" tvg-name="河南延津综合" group-title="省市频道",河南延津综合
+http://tvpull.dxhmt.cn:9081/tv/10726-1.m3u8
+#EXTINF:-1 tvg-id="72130db3b5" tvg-name="河南永城新闻" group-title="省市频道",河南永城新闻
+http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8
+#EXTINF:-1 tvg-id="5d41f1e9ec" tvg-name="焦作综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/焦作综合.png" group-title="省市频道",焦作综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226993/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="db06f5af64" tvg-name="开封新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/开封新闻综合.png" group-title="省市频道",开封新闻综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227046/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="7779f2bbae" tvg-name="平顶山城市频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/平顶山城市频道.png" group-title="省市频道",平顶山城市频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227007/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="255e8629b0" tvg-name="濮阳综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/濮阳综合.png" group-title="省市频道",濮阳综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227042/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="dd4e6934a6" tvg-name="三门峡公共频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/三门峡公共频道.png" group-title="省市频道",三门峡公共频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227030/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="41bb951280" tvg-name="新乡新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/新乡新闻综合.png" group-title="省市频道",新乡新闻综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226997/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="17c6faaaa9" tvg-name="信阳文旅频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/信阳文旅频道.png" group-title="省市频道",信阳文旅频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226825/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="f227e5b7eb" tvg-name="信阳新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/信阳新闻综合.png" group-title="省市频道",信阳新闻综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226827/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="45d10fea81" tvg-name="安阳文旅" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/安阳文旅.png" group-title="省市频道",安阳文旅
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226397/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="5a9893ab13" tvg-name="安阳新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/安阳新闻综合.png" group-title="省市频道",安阳新闻综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226386/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="c37be330a8" tvg-name="大美河南" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/大美河南.png" group-title="省市频道",大美河南
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226350/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="ced86b47bc" tvg-name="鹤壁新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/鹤壁新闻综合.png" group-title="省市频道",鹤壁新闻综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226384/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="dc4e0a368a" tvg-name="鹤壁综合" group-title="省市频道",鹤壁综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226563/index.m3u8
+#EXTINF:-1 tvg-id="30d680d544" tvg-name="河南4K试验" group-title="省市频道",河南4K试验
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226526/index.m3u8
+#EXTINF:-1 tvg-id="97fc3b35ab" tvg-name="河南都市频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南都市频道.png" group-title="省市频道",河南都市频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226911/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="a35612810a" tvg-name="河南鹤岗新闻综合" group-title="省市频道",河南鹤岗新闻综合
+http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="ce5b135f31" tvg-name="河南民生频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南民生频道.png" group-title="省市频道",河南民生频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226913/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="1bee82a072" tvg-name="河南收藏天下" tvg-logo="https://live.fanmingming.cn/tv/河南收藏天下.png" group-title="省市频道",河南收藏天下
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226638/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="0363c4f4a2" tvg-name="河南乡村频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南乡村频道.png" group-title="省市频道",河南乡村频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226948/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="433564c2bd" tvg-name="河南新闻频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南新闻频道.png" group-title="省市频道",河南新闻频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226915/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="21161e21e0" tvg-name="河南戏曲" tvg-logo="https://epg.112114.xyz/logo/河南戏曲.png" group-title="省市频道",河南戏曲
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226438/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="87f0d86c31" tvg-name="河南移动电视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南移动电视.png" group-title="省市频道",河南移动电视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226871/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="fe5e1e80c8" tvg-name="河南中华功夫" tvg-logo="https://live.fanmingming.cn/tv/河南中华功夫.png" group-title="省市频道",河南中华功夫
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226440/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="7ba4a1b8d5" tvg-name="河南中华功夫·2" tvg-logo="https://live.fanmingming.cn/tv/河南中华功夫.png" group-title="省市频道",河南中华功夫·2
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226692/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="0ae1eeabc9" tvg-name="焦作公共" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/焦作公共.png" group-title="省市频道",焦作公共
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226391/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="e3c6514d8d" tvg-name="济源" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/济源.png" group-title="省市频道",济源
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226862/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="21af04785f" tvg-name="开封文化旅游" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/开封文化旅游.png" group-title="省市频道",开封文化旅游
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226396/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="96e2087438" tvg-name="洛阳科教" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/洛阳科教频道.png" group-title="省市频道",洛阳科教
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227015/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="洛阳科教频道" tvg-name="洛阳科教频道" group-title="省市频道",洛阳科教频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226392/index.m3u8
+#EXTINF:-1 tvg-id="210a94d167" tvg-name="洛阳文旅频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/洛阳文旅频道.png" group-title="省市频道",洛阳文旅频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227013/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="f8258436da" tvg-name="洛阳文体频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/洛阳文体频道.png" group-title="省市频道",洛阳文体频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226390/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="9e74682be3" tvg-name="洛阳新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/洛阳新闻综合.png" group-title="省市频道",洛阳新闻综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226394/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="17ce9066d5" tvg-name="洛阳综合" group-title="省市频道",洛阳综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226542/index.m3u8
+#EXTINF:-1 tvg-id="21cb265d81" tvg-name="南阳科教" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/南阳科教.png" group-title="省市频道",南阳科教
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226371/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="46578828a9" tvg-name="南阳新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/南阳新闻综合.png" group-title="省市频道",南阳新闻综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226362/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="c8f957f1cf" tvg-name="平顶山公共频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/平顶山公共频道.png" group-title="省市频道",平顶山公共频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227036/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="8b85328777" tvg-name="平顶山教育台" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/平顶山教育台.png" group-title="省市频道",平顶山教育台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227244/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="100bc6839f" tvg-name="平顶山新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/平顶山新闻综合.png" group-title="省市频道",平顶山新闻综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227011/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="ad38ebd202" tvg-name="濮阳公共" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/濮阳公共.png" group-title="省市频道",濮阳公共
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227044/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="62efa33cd4" tvg-name="三门峡新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/三门峡新闻综合.png" group-title="省市频道",三门峡新闻综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227034/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="e2beca2dd8" tvg-name="商丘公共频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/商丘公共频道.png" group-title="省市频道",商丘公共频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226372/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="8f0c5ac9de" tvg-name="商丘文体科教" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/商丘文体科教.png" group-title="省市频道",商丘文体科教
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226370/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="47c3a4bafb" tvg-name="商丘新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/商丘新闻综合.png" group-title="省市频道",商丘新闻综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226374/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="b523705af0" tvg-name="漯河新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/漯河新闻综合.png" group-title="省市频道",漯河新闻综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227005/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="5c0d49e9ae" tvg-name="新乡公共" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/新乡公共.png" group-title="省市频道",新乡公共
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226995/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="3a4e929889" tvg-name="新乡县" tvg-logo="https://epg.112114.xyz/logo/新乡县.png" group-title="省市频道",新乡县
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226359/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="ed67e5f4ef" tvg-name="信阳教育台" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/信阳教育台.png" group-title="省市频道",信阳教育台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226518/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="3316228f3d" tvg-name="许昌公共" group-title="省市频道",许昌公共
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226695/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="47d178989a" tvg-name="许昌农业科教" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/许昌农业科教.png" group-title="省市频道",许昌农业科教
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227040/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="9f834d095a" tvg-name="许昌综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/许昌综合.png" group-title="省市频道",许昌综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227038/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="d1623b6d93" tvg-name="郑州都市生活" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/郑州都市生活.png" group-title="省市频道",郑州都市生活
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226400/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="e57a861f2b" tvg-name="郑州商都频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/郑州商都频道.png" group-title="省市频道",郑州商都频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226402/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="5477fa6cc4" tvg-name="郑州文体旅游" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/郑州文体旅游.png" group-title="省市频道",郑州文体旅游
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226407/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="88310e6d5f" tvg-name="郑州新闻" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/郑州新闻.png" group-title="省市频道",郑州新闻
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226618/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="26edae0eef" tvg-name="郑州新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/郑州新闻综合.png" group-title="省市频道",郑州新闻综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226404/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="d5c2151176" tvg-name="郑州豫剧频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/郑州豫剧频道.png" group-title="省市频道",郑州豫剧频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226405/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="3ae181c14f" tvg-name="周口公共频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/周口公共频道.png" group-title="省市频道",周口公共频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226366/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="f97d07c98d" tvg-name="周口教育频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/周口教育频道.png" group-title="省市频道",周口教育频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226636/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="9ef8418968" tvg-name="周口新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/周口新闻综合.png" group-title="省市频道",周口新闻综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227026/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="cdd85ff861" tvg-name="驻马店公共频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/驻马店公共频道.png" group-title="省市频道",驻马店公共频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226375/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="3a5491604f" tvg-name="驻马店科教频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/驻马店科教频道.png" group-title="省市频道",驻马店科教频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226364/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="f60bb60f26" tvg-name="驻马店新闻综合频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/驻马店新闻综合频道.png" group-title="省市频道",驻马店新闻综合频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226377/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="757ccac332" tvg-name="毕节-七星关电视台" group-title="省市频道",毕节-七星关电视台
 https://live.us.sinaimg.cn/001LSU8Gjx07KMe2Cb6L070d010007wB0k01.m3u8
 #EXTINF:-1 tvg-id="e2dfa89a2a" tvg-name="大立電視 (720p)" group-title="省市频道",大立電視 (720p)
@@ -211,38 +347,16 @@ https://idclive.hljtv.com:4430/live/dushi_hd.m3u8
 https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8
 #EXTINF:-1 tvg-id="323ea88f9a" tvg-name="黑龙江影" group-title="省市频道",黑龙江影
 https://idclive.hljtv.com:4430/live/hljys_hd.m3u8?zheild
-#EXTINF:-1 tvg-id="db7c7da6fb" tvg-name="河南 新野综合" group-title="省市频道",河南 新野综合
-http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8
-#EXTINF:-1 tvg-id="0d74ad804e" tvg-name="河南法治频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南法治频道.png" group-title="省市频道",河南法治频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226940/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="91b0452b67" tvg-name="河南公共频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南公共频道.png" group-title="省市频道",河南公共频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226946/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="9d5e12264e" tvg-name="河南上街电视台" group-title="省市频道",河南上街电视台
-http://tvpull.dxhmt.cn:9081/tv/10106-1.m3u8
-#EXTINF:-1 tvg-id="04331d5d9e" tvg-name="河南延津综合" group-title="省市频道",河南延津综合
-http://tvpull.dxhmt.cn:9081/tv/10726-1.m3u8
-#EXTINF:-1 tvg-id="72130db3b5" tvg-name="河南永城新闻" group-title="省市频道",河南永城新闻
-http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8
 #EXTINF:-1 tvg-id="c2816dee14" tvg-name="红牛REDBULL TV (720p)" group-title="省市频道",红牛REDBULL TV (720p)
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
 #EXTINF:-1 tvg-id="a8b5be4f5f" tvg-name="湖南茶" group-title="省市频道",湖南茶
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227129/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="5d41f1e9ec" tvg-name="焦作综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/焦作综合.png" group-title="省市频道",焦作综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226993/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="db06f5af64" tvg-name="开封新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/开封新闻综合.png" group-title="省市频道",开封新闻综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227046/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="b2f8bfcd69" tvg-name="龙门飞甲" tvg-logo="https://tb.zbds.top/logo/龙门飞甲.png" group-title="省市频道",龙门飞甲
 http://jsmov2.a.yximgs.com/bs3/video-hls/5203346449046555193_hlsb.m3u8
 #EXTINF:-1 tvg-id="9821d7dcc3" tvg-name="民視" group-title="省市频道",民視
 http://37.27.111.214:8080/live/6/hls.m3u8
-#EXTINF:-1 tvg-id="7779f2bbae" tvg-name="平顶山城市频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/平顶山城市频道.png" group-title="省市频道",平顶山城市频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227007/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="255e8629b0" tvg-name="濮阳综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/濮阳综合.png" group-title="省市频道",濮阳综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227042/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="780e37e1fb" tvg-name="倩女幽魂妖魔道" tvg-logo="https://tb.zbds.top/logo/倩女幽魂妖魔道.png" group-title="省市频道",倩女幽魂妖魔道
 http://jsmov2.a.yximgs.com/bs3/video-hls/5232901391302199073_hlsb.m3u8
-#EXTINF:-1 tvg-id="dd4e6934a6" tvg-name="三门峡公共频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/三门峡公共频道.png" group-title="省市频道",三门峡公共频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227030/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="a1762a841a" tvg-name="上街电视台" group-title="省市频道",上街电视台
 http://tvpull.dxhmt.cn:9081/tv/10106-1.m3u8
 #EXTINF:-1 tvg-id="add:绍兴电视台公共:y1764" tvg-name="绍兴电视台公共" group-title="省市频道",绍兴电视台公共
@@ -279,12 +393,6 @@ https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8
 http://live.wjyanghu.com/live/CH2.m3u8
 #EXTINF:-1 tvg-id="9fa8740b63" tvg-name="武进新闻" tvg-logo="https://tb.zbds.top/logo/武进新闻.png" group-title="省市频道",武进新闻
 https://live.wjyanghu.com/live/CH1.m3u8
-#EXTINF:-1 tvg-id="41bb951280" tvg-name="新乡新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/新乡新闻综合.png" group-title="省市频道",新乡新闻综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226997/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="17c6faaaa9" tvg-name="信阳文旅频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/信阳文旅频道.png" group-title="省市频道",信阳文旅频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226825/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="f227e5b7eb" tvg-name="信阳新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/信阳新闻综合.png" group-title="省市频道",信阳新闻综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226827/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="fda99f2259" tvg-name="新野综合" group-title="省市频道",新野综合
 http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8
 #EXTINF:-1 tvg-id="9c1eae4dae" tvg-name="新郑" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/新郑.png" group-title="省市频道",新郑
@@ -307,10 +415,6 @@ http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8
 https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
 #EXTINF:-1 tvg-id="ac602dc927" tvg-name="安徽灵璧综合" group-title="省市频道",安徽灵璧综合
 http://live.cms.anhuinews.com/video/s10003-lbtv/index.m3u8
-#EXTINF:-1 tvg-id="45d10fea81" tvg-name="安阳文旅" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/安阳文旅.png" group-title="省市频道",安阳文旅
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226397/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="5a9893ab13" tvg-name="安阳新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/安阳新闻综合.png" group-title="省市频道",安阳新闻综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226386/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="b18bdd3f0f" tvg-name="白城新闻综合" group-title="省市频道",白城新闻综合
 http://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 #EXTINF:-1 tvg-id="35c4f6ff04" tvg-name="白山公共" group-title="省市频道",白山公共
@@ -325,6 +429,8 @@ http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227081/1.m3u8?fmt=ts2hl
 http://ocj2.kksmg.com/ocj1/ocj1.m3u8
 #EXTINF:-1 tvg-id="df0b2ee7be" tvg-name="巴中综合频道" group-title="省市频道",巴中综合频道
 http://ocj2.kksmg.com/ocj1/ocj1.m3u8
+#EXTINF:-1 tvg-id="add-54136674-1832" tvg-name="BBS 佛教台" group-title="省市频道",BBS 佛教台
+http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="4f82f58d71" tvg-name="兵团八师石河子新闻综合" group-title="省市频道",兵团八师石河子新闻综合
 http://124.88.144.73:1935/live/xwzh/playlist.m3u8?zxinjd
 #EXTINF:-1 tvg-id="c369fd5ba4" tvg-name="兵团可克达拉综合" group-title="省市频道",兵团可克达拉综合
@@ -363,8 +469,8 @@ https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8
 http://113.64.146.48:1688/hls/4/index.m3u8
 #EXTINF:-1 tvg-id="10ef9ae91b" tvg-name="重庆新闻" group-title="省市频道",重庆新闻
 http://stream3.xiancity.cn/5/sd/live.m3u8
-#EXTINF:-1 tvg-id="c37be330a8" tvg-name="大美河南" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/大美河南.png" group-title="省市频道",大美河南
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226350/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="2ee9288aa5" tvg-name="CJB청주방송 (SBS 淸州) (540p) [Not 24/7]" group-title="省市频道",CJB청주방송 (SBS 淸州) (540p) [Not 24/7]
+http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="f200e4f904" tvg-name="郸城" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/郸城.png" group-title="省市频道",郸城
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227083/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="e9858fea24" tvg-name="大宁综合" group-title="省市频道",大宁综合
@@ -493,10 +599,6 @@ http://stream.jmtv.com.cn/ggsh/sd/live.m3u8
 http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
 #EXTINF:-1 tvg-id="9582d94fde" tvg-name="河北农民" tvg-logo="https://tb.zbds.top/logo/河北农民.png" group-title="省市频道",河北农民
 https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
-#EXTINF:-1 tvg-id="ced86b47bc" tvg-name="鹤壁新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/鹤壁新闻综合.png" group-title="省市频道",鹤壁新闻综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226384/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="dc4e0a368a" tvg-name="鹤壁综合" group-title="省市频道",鹤壁综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226563/index.m3u8
 #EXTINF:-1 tvg-id="190ca0558a" tvg-name="黑龙江哈尔滨生活" group-title="省市频道",黑龙江哈尔滨生活
 http://stream.hrbtv.net/shpd/sd/live.m3u8
 #EXTINF:-1 tvg-id="cc374f1d37" tvg-name="黑龙江哈尔滨影视" group-title="省市频道",黑龙江哈尔滨影视
@@ -505,28 +607,6 @@ http://stream.hrbtv.net/yspd/sd/live.m3u8
 http://stream.hrbtv.net/ylpd/sd/live.m3u8
 #EXTINF:-1 tvg-id="5087f4451f" tvg-name="黑水新闻综合" group-title="省市频道",黑水新闻综合
 http://live.schstv.com:90/live/xwzh.m3u8
-#EXTINF:-1 tvg-id="30d680d544" tvg-name="河南4K试验" group-title="省市频道",河南4K试验
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226526/index.m3u8
-#EXTINF:-1 tvg-id="97fc3b35ab" tvg-name="河南都市频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南都市频道.png" group-title="省市频道",河南都市频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226911/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="a35612810a" tvg-name="河南鹤岗新闻综合" group-title="省市频道",河南鹤岗新闻综合
-http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8
-#EXTINF:-1 tvg-id="ce5b135f31" tvg-name="河南民生频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南民生频道.png" group-title="省市频道",河南民生频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226913/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="1bee82a072" tvg-name="河南收藏天下" tvg-logo="https://live.fanmingming.cn/tv/河南收藏天下.png" group-title="省市频道",河南收藏天下
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226638/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="0363c4f4a2" tvg-name="河南乡村频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南乡村频道.png" group-title="省市频道",河南乡村频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226948/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="433564c2bd" tvg-name="河南新闻频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南新闻频道.png" group-title="省市频道",河南新闻频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226915/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="21161e21e0" tvg-name="河南戏曲" tvg-logo="https://epg.112114.xyz/logo/河南戏曲.png" group-title="省市频道",河南戏曲
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226438/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="87f0d86c31" tvg-name="河南移动电视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南移动电视.png" group-title="省市频道",河南移动电视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226871/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="fe5e1e80c8" tvg-name="河南中华功夫" tvg-logo="https://live.fanmingming.cn/tv/河南中华功夫.png" group-title="省市频道",河南中华功夫
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226440/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="7ba4a1b8d5" tvg-name="河南中华功夫·2" tvg-logo="https://live.fanmingming.cn/tv/河南中华功夫.png" group-title="省市频道",河南中华功夫·2
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226692/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="38b1da1c3a" tvg-name="菏泽经济生活" group-title="省市频道",菏泽经济生活
 http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8?shandd
 #EXTINF:-1 tvg-id="0da5ceca68" tvg-name="菏泽新闻综合" group-title="省市频道",菏泽新闻综合
@@ -605,8 +685,6 @@ http://stream10.jlntv.cn/jiangyuantv/sd/live.m3u8
 https://stream2.jlntv.cn/ja/sd/live.m3u8
 #EXTINF:-1 tvg-id="e32831cbe7" tvg-name="集安综合频道" group-title="省市频道",集安综合频道
 http://stream2.jlntv.cn/ja/sd/live.m3u8
-#EXTINF:-1 tvg-id="0ae1eeabc9" tvg-name="焦作公共" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/焦作公共.png" group-title="省市频道",焦作公共
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226391/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="3d558187b8" tvg-name="郏县" tvg-logo="https://epg.112114.xyz/logo/郏县.png" group-title="省市频道",郏县
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226514/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="add:嘉兴新闻综合:y1766" tvg-name="嘉兴新闻综合" group-title="省市频道",嘉兴新闻综合
@@ -687,8 +765,6 @@ https://liveout.btzx.com.cn/3pyc0h/dbfvwu.m3u8
 http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-id="9ce2455b48" tvg-name="九台综合" group-title="省市频道",九台综合
 http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8
-#EXTINF:-1 tvg-id="e3c6514d8d" tvg-name="济源" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/济源.png" group-title="省市频道",济源
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226862/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="0a06f91a6a" tvg-name="浚县" tvg-logo="https://epg.112114.xyz/logo/浚县.png" group-title="省市频道",浚县
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227344/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="9fd3c7f143" tvg-name="句容党建" group-title="省市频道",句容党建
@@ -705,8 +781,6 @@ http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8
 http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8
 #EXTINF:-1 tvg-id="5de34dda30" tvg-name="句容影院频道" group-title="省市频道",句容影院频道
 http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8?zjiangsd
-#EXTINF:-1 tvg-id="21af04785f" tvg-name="开封文化旅游" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/开封文化旅游.png" group-title="省市频道",开封文化旅游
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226396/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="c602648214" tvg-name="开化公园" group-title="省市频道",开化公园
 http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-id="4e4579612f" tvg-name="开化国家公园" group-title="省市频道",开化国家公园
@@ -775,18 +849,6 @@ https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
 https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
 #EXTINF:-1 tvg-id="b20839f03e" tvg-name="滦平新闻" group-title="省市频道",滦平新闻
 http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-id="96e2087438" tvg-name="洛阳科教" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/洛阳科教频道.png" group-title="省市频道",洛阳科教
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227015/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="洛阳科教频道" tvg-name="洛阳科教频道" group-title="省市频道",洛阳科教频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226392/index.m3u8
-#EXTINF:-1 tvg-id="210a94d167" tvg-name="洛阳文旅频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/洛阳文旅频道.png" group-title="省市频道",洛阳文旅频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227013/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="f8258436da" tvg-name="洛阳文体频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/洛阳文体频道.png" group-title="省市频道",洛阳文体频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226390/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="9e74682be3" tvg-name="洛阳新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/洛阳新闻综合.png" group-title="省市频道",洛阳新闻综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226394/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="17ce9066d5" tvg-name="洛阳综合" group-title="省市频道",洛阳综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226542/index.m3u8
 #EXTINF:-1 tvg-id="6df81979a3" tvg-name="鲁山" tvg-logo="https://epg.112114.xyz/logo/鲁山.png" group-title="省市频道",鲁山
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227370/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="23c14fd69e" tvg-name="卢氏" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/卢氏.png" group-title="省市频道",卢氏
@@ -833,10 +895,6 @@ http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
 http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
 #EXTINF:-1 tvg-id="94c85dddea" tvg-name="南宁都市生活" group-title="省市频道",南宁都市生活
 http://615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn/hls.nntv.cn/nnlive/WLSH_24.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=2598844eaee8a4265e706fc14b3fc11d
-#EXTINF:-1 tvg-id="21cb265d81" tvg-name="南阳科教" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/南阳科教.png" group-title="省市频道",南阳科教
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226371/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="46578828a9" tvg-name="南阳新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/南阳新闻综合.png" group-title="省市频道",南阳新闻综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226362/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="9b6a30abe0" tvg-name="南乐" tvg-logo="https://epg.112114.xyz/logo/南乐.png" group-title="省市频道",南乐
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227096/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="d3859da983" tvg-name="内黄" tvg-logo="https://epg.112114.xyz/logo/内黄.png" group-title="省市频道",内黄
@@ -853,12 +911,6 @@ http://stream2.jlntv.cn/naxw/sd/live.m3u8
 http://stream5.jlntv.cn/ps/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-id="2e5a80f878" tvg-name="磐石综合" group-title="省市频道",磐石综合
 http://stream5.jlntv.cn/ps/sd/live.m3u8
-#EXTINF:-1 tvg-id="c8f957f1cf" tvg-name="平顶山公共频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/平顶山公共频道.png" group-title="省市频道",平顶山公共频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227036/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="8b85328777" tvg-name="平顶山教育台" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/平顶山教育台.png" group-title="省市频道",平顶山教育台
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227244/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="100bc6839f" tvg-name="平顶山新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/平顶山新闻综合.png" group-title="省市频道",平顶山新闻综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227011/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="bf2c596e5e" tvg-name="平湖民生" group-title="省市频道",平湖民生
 http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-id="91c74ce581" tvg-name="平湖民生休闲" group-title="省市频道",平湖民生休闲
@@ -879,8 +931,6 @@ http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227215/1.m3u8?fmt=ts2hl
 http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-id="5725450088" tvg-name="普陀新闻综合" group-title="省市频道",普陀新闻综合
 http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
-#EXTINF:-1 tvg-id="ad38ebd202" tvg-name="濮阳公共" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/濮阳公共.png" group-title="省市频道",濮阳公共
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227044/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="f449836d8e" tvg-name="前郭综合" group-title="省市频道",前郭综合
 https://stream2.jlntv.cn/qg/sd/live.m3u8
 #EXTINF:-1 tvg-id="3f22982a4b" tvg-name="前郭综合频道" group-title="省市频道",前郭综合频道
@@ -929,8 +979,8 @@ http://183.64.181.25:40023/rongchang01.m3u8
 http://183.64.181.25:40023/rongchang01.m3u8
 #EXTINF:-1 tvg-id="b486620b3d" tvg-name="汝阳" tvg-logo="https://epg.112114.xyz/logo/汝阳.png" group-title="省市频道",汝阳
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227067/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="62efa33cd4" tvg-name="三门峡新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/三门峡新闻综合.png" group-title="省市频道",三门峡新闻综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227034/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="07e10798a7" tvg-name="三台电视一套" group-title="省市频道",三台电视一套
+http://125.65.94.91:12351/live
 #EXTINF:-1 tvg-id="SBS 清州" tvg-name="SBS 清州" group-title="省市频道",SBS 清州
 http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="76f7e3fe9d" tvg-name="SBS 全州" group-title="省市频道",SBS 全州
@@ -939,12 +989,6 @@ http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
 http://livewai.sdetv.com.cn/live/da4ebbb91ee8468db5a9d230a535391f_transios/playlist.m3u8
 #EXTINF:-1 tvg-id="f3a2d40ea8" tvg-name="上蔡" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/上蔡.png" group-title="省市频道",上蔡
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227065/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="e2beca2dd8" tvg-name="商丘公共频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/商丘公共频道.png" group-title="省市频道",商丘公共频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226372/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="8f0c5ac9de" tvg-name="商丘文体科教" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/商丘文体科教.png" group-title="省市频道",商丘文体科教
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226370/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="47c3a4bafb" tvg-name="商丘新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/商丘新闻综合.png" group-title="省市频道",商丘新闻综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226374/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="2e2e7853f8" tvg-name="上虞1新闻综合" group-title="省市频道",上虞1新闻综合
 https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
 #EXTINF:-1 tvg-id="8ef51161a7" tvg-name="上虞3新商都" group-title="省市频道",上虞3新商都
@@ -1033,8 +1077,6 @@ https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
 https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
 #EXTINF:-1 tvg-id="8ab2aac86a" tvg-name="苏州文化生活" tvg-logo="https://tb.zbds.top/logo/苏州文化生活.png" group-title="省市频道",苏州文化生活
 https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
-#EXTINF:-1 tvg-id="b523705af0" tvg-name="漯河新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/漯河新闻综合.png" group-title="省市频道",漯河新闻综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227005/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="3ef3dc1eeb" tvg-name="太谷新闻综合" tvg-logo="https://tb.zbds.top/logo/太谷新闻综合.png" group-title="省市频道",太谷新闻综合
 https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0
 #EXTINF:-1 tvg-id="a37585cc7d" tvg-name="太康" tvg-logo="https://epg.112114.xyz/logo/太康.png" group-title="省市频道",太康
@@ -1157,12 +1199,6 @@ http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226488/1.m3u8?fmt=ts2hl
 https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8
 #EXTINF:-1 tvg-id="33f570dc13" tvg-name="新县" tvg-logo="https://epg.112114.xyz/logo/新县.png" group-title="省市频道",新县
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227090/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="5c0d49e9ae" tvg-name="新乡公共" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/新乡公共.png" group-title="省市频道",新乡公共
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226995/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="3a4e929889" tvg-name="新乡县" tvg-logo="https://epg.112114.xyz/logo/新乡县.png" group-title="省市频道",新乡县
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226359/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="ed67e5f4ef" tvg-name="信阳教育台" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/信阳教育台.png" group-title="省市频道",信阳教育台
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226518/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="912c2d784a" tvg-name="新沂生活" group-title="省市频道",新沂生活
 http://live.xysrmt.cn/shpd/sd/live.m3u8?zjiangsd
 #EXTINF:-1 tvg-id="3d96dc0e99" tvg-name="新沂生活频道" group-title="省市频道",新沂生活频道
@@ -1173,12 +1209,6 @@ http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd"
 http://live.xysrmt.cn/xwzh/sd/live.m3u8
 #EXTINF:-1 tvg-id="9288454c6e" tvg-name="Xizang TV Tibetan" group-title="省市频道",Xizang TV Tibetan
 https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
-#EXTINF:-1 tvg-id="3316228f3d" tvg-name="许昌公共" group-title="省市频道",许昌公共
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226695/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="47d178989a" tvg-name="许昌农业科教" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/许昌农业科教.png" group-title="省市频道",许昌农业科教
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227040/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="9f834d095a" tvg-name="许昌综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/许昌综合.png" group-title="省市频道",许昌综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227038/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="ebea26c048" tvg-name="徐州公共频道" group-title="省市频道",徐州公共频道
 http://stream3.huaihai.tv/xz4t/sd/live.m3u8
 #EXTINF:-1 tvg-id="5aeb4e41c4" tvg-name="徐州经济生活" group-title="省市频道",徐州经济生活
@@ -1303,18 +1333,6 @@ http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8
 http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
 #EXTINF:-1 tvg-id="cfb083b100" tvg-name="正阳" tvg-logo="https://epg.112114.xyz/logo/正阳.png" group-title="省市频道",正阳
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227420/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="d1623b6d93" tvg-name="郑州都市生活" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/郑州都市生活.png" group-title="省市频道",郑州都市生活
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226400/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="e57a861f2b" tvg-name="郑州商都频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/郑州商都频道.png" group-title="省市频道",郑州商都频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226402/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="5477fa6cc4" tvg-name="郑州文体旅游" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/郑州文体旅游.png" group-title="省市频道",郑州文体旅游
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226407/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="88310e6d5f" tvg-name="郑州新闻" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/郑州新闻.png" group-title="省市频道",郑州新闻
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226618/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="26edae0eef" tvg-name="郑州新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/郑州新闻综合.png" group-title="省市频道",郑州新闻综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226404/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="d5c2151176" tvg-name="郑州豫剧频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/郑州豫剧频道.png" group-title="省市频道",郑州豫剧频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226405/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="f38f7fac0b" tvg-name="镇江新闻综合" group-title="省市频道",镇江新闻综合
 http://cm-wshls.homecdn.com/live/2aa50.m3u8
 #EXTINF:-1 tvg-id="8a18c781b5" tvg-name="镇平" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/镇平.png" group-title="省市频道",镇平
@@ -1323,26 +1341,8 @@ http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226510/1.m3u8?fmt=ts2hl
 https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 #EXTINF:-1 tvg-id="17523748ce" tvg-name="中国蓝新闻" group-title="省市频道",中国蓝新闻
 https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
-#EXTINF:-1 tvg-id="3ae181c14f" tvg-name="周口公共频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/周口公共频道.png" group-title="省市频道",周口公共频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226366/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="f97d07c98d" tvg-name="周口教育频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/周口教育频道.png" group-title="省市频道",周口教育频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226636/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="9ef8418968" tvg-name="周口新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/周口新闻综合.png" group-title="省市频道",周口新闻综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227026/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="e6202897fa" tvg-name="诸暨新闻综合" tvg-logo="https://tb.zbds.top/logo/诸暨新闻综合.png" group-title="省市频道",诸暨新闻综合
 https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
-#EXTINF:-1 tvg-id="cdd85ff861" tvg-name="驻马店公共频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/驻马店公共频道.png" group-title="省市频道",驻马店公共频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226375/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="3a5491604f" tvg-name="驻马店科教频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/驻马店科教频道.png" group-title="省市频道",驻马店科教频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226364/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="f60bb60f26" tvg-name="驻马店新闻综合频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/驻马店新闻综合频道.png" group-title="省市频道",驻马店新闻综合频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226377/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="add-54136674-1832" tvg-name="BBS 佛教台" group-title="省市频道",BBS 佛教台
-http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="2ee9288aa5" tvg-name="CJB청주방송 (SBS 淸州) (540p) [Not 24/7]" group-title="省市频道",CJB청주방송 (SBS 淸州) (540p) [Not 24/7]
-http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
-#EXTINF:-1 tvg-id="07e10798a7" tvg-name="三台电视一套" group-title="省市频道",三台电视一套
-http://125.65.94.91:12351/live
 #EXTINF:-1 tvg-id="f3b562c8e7" tvg-name="CNBC-e" group-title="电视剧频道",CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 #EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/都市剧场.png" group-title="电视剧频道",都市剧场
