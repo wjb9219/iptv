@@ -1023,6 +1023,8 @@ http://stream11.jlntv.cn/shuangyang/sd/live.m3u8
 http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-id="d46833f732" tvg-name="舒兰新闻综合" group-title="省市频道",舒兰新闻综合
 http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585
+#EXTINF:-1 tvg-id="c386a92d25" tvg-name="数码时代" group-title="省市频道",数码时代
+http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 #EXTINF:-1 tvg-id="8e5cc2cfab" tvg-name="四川黑水新闻综合" group-title="省市频道",四川黑水新闻综合
 http://live.schstv.com:90/live/xwzh.m3u8
 #EXTINF:-1 tvg-id="a673b86823" tvg-name="四川科教" group-title="省市频道",四川科教
@@ -1281,8 +1283,12 @@ https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 http://ali-xwl.cztv.com/live/channel031080Plxw.m3u8
 #EXTINF:-1 tvg-id="a24791cd51" tvg-name="浙江金华东阳综合" group-title="省市频道",浙江金华东阳综合
 http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
+#EXTINF:-1 tvg-id="3c85b98536" tvg-name="浙江科教影视" group-title="省市频道",浙江科教影视
+https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 #EXTINF:-1 tvg-id="aebaca7884" tvg-name="浙江民生" group-title="省市频道",浙江民生
 http://ali-xwl.cztv.com/live/channel061080Plxw.m3u8
+#EXTINF:-1 tvg-id="3ff0fcf396" tvg-name="浙江民生休闲" group-title="省市频道",浙江民生休闲
+http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
 #EXTINF:-1 tvg-id="6573214d92" tvg-name="浙江宁波余姚生活" group-title="省市频道",浙江宁波余姚生活
 http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 #EXTINF:-1 tvg-id="0955515116" tvg-name="浙江钱江" group-title="省市频道",浙江钱江
