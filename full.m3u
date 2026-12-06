@@ -61,26 +61,6 @@ http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226974/1.m3u8?fmt=ts2hl
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227194/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="c280107756" tvg-name="CETV4" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CETV4.png" group-title="央视频道",CETV4
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227200/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="0f309f23d0" tvg-name="CGTN" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN.png" group-title="央视频道",CGTN
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226976/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="9ae9877c63" tvg-name="CGTN Documentary" group-title="央视频道",CGTN Documentary
-https://english-livebkali.cgtn.com/live/doccgtn.m3u8
-#EXTINF:-1 tvg-id="51d0677d82" tvg-name="CGTN Global Biz" group-title="央视频道",CGTN Global Biz
-https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
-#EXTINF:-1 tvg-id="2ab9e820d0" tvg-name="CGTN阿拉伯语" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN阿拉伯语.png" group-title="央视频道",CGTN阿拉伯语
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227392/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="95471a96da" tvg-name="CGTN俄语" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN俄语.png" group-title="央视频道",CGTN俄语
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227394/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN法语.png" group-title="央视频道",CGTN法语
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227365/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="24d570f8c9" tvg-name="CGTN记录" tvg-logo="https://live.fanmingming.cn/tv/CGTN记录.png" group-title="央视频道",CGTN记录
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227367/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="CGTN西班牙语" tvg-name="CGTN西班牙语" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN西班牙语.png" group-title="央视频道",CGTN西班牙语
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227390/1.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="dcaa8b8b92" tvg-name="CGTN西语" tvg-logo="https://tb.zbds.top/logo/CGTN西语.png" group-title="央视频道",CGTN西语
-https://0472.org/hls/cgtnx.m3u8
-#EXTINF:-1 tvg-id="536252c691" tvg-name="CGTN英语·2" group-title="央视频道",CGTN英语·2
-https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 #EXTINF:-1 tvg-id="5229f81837" tvg-name="茶频道" tvg-logo="https://epg.112114.xyz/logo/茶频道.png" group-title="央视频道",茶频道
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226647/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/东方财经.png" group-title="央视频道",东方财经
@@ -113,6 +93,26 @@ http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226916/1.m3u8?fmt=ts2hl
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226329/1.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="1736be1b06" tvg-name="中学生" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/中学生.png" group-title="央视频道",中学生
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226887/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="0f309f23d0" tvg-name="CGTN" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN.png" group-title="央视频道",CGTN
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226976/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="9ae9877c63" tvg-name="CGTN Documentary" group-title="央视频道",CGTN Documentary
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+#EXTINF:-1 tvg-id="51d0677d82" tvg-name="CGTN Global Biz" group-title="央视频道",CGTN Global Biz
+https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
+#EXTINF:-1 tvg-id="2ab9e820d0" tvg-name="CGTN阿拉伯语" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN阿拉伯语.png" group-title="央视频道",CGTN阿拉伯语
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227392/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="95471a96da" tvg-name="CGTN俄语" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN俄语.png" group-title="央视频道",CGTN俄语
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227394/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN法语.png" group-title="央视频道",CGTN法语
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227365/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="24d570f8c9" tvg-name="CGTN记录" tvg-logo="https://live.fanmingming.cn/tv/CGTN记录.png" group-title="央视频道",CGTN记录
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227367/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CGTN西班牙语" tvg-name="CGTN西班牙语" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN西班牙语.png" group-title="央视频道",CGTN西班牙语
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227390/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="dcaa8b8b92" tvg-name="CGTN西语" tvg-logo="https://tb.zbds.top/logo/CGTN西语.png" group-title="央视频道",CGTN西语
+https://0472.org/hls/cgtnx.m3u8
+#EXTINF:-1 tvg-id="536252c691" tvg-name="CGTN英语·2" group-title="央视频道",CGTN英语·2
+https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 #EXTINF:-1 tvg-id="c39a7a374d" tvg-name="湖南卫视" group-title="卫视频道",湖南卫视
 http://112.123.243.37:50085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="590e187a87" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
