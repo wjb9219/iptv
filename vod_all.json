@@ -667,6 +667,19 @@
    "filterable": 1
   },
   {
+   "key": "sa99f7b0bc",
+   "name": "🎶明星┃MV",
+   "type": 1,
+   "api": "https://mv.wogg.link/mv/vod",
+   "style": {
+    "type": "oval"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "filterable": 1
+  },
+  {
    "key": "sa90fe9f91",
    "name": "优质 | 采集",
    "type": 1,
@@ -864,16 +877,6 @@
    "type": 3,
    "api": "https://szyyds.cn/js/6F02.js",
    "ext": "https://szyyds.cn/js/7294.js",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s7440d3b56",
-   "name": "芒果TV",
-   "type": 3,
-   "api": "https://szyyds.cn/js/6F02.js",
-   "ext": "https://szyyds.cn/js/930ec.js",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -1176,7 +1179,7 @@
     {
      "name": "CCTV8",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226484/index.m3u8"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226972/1.m3u8?fmt=ts2hls"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV8.png"
     },
@@ -1190,7 +1193,7 @@
     {
      "name": "CCTV10",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226952/1.m3u8?fmt=ts2hls"
+      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226483/index.m3u8"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV10.png"
     },
@@ -1323,7 +1326,7 @@
     {
      "name": "CGTN",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226976/1.m3u8?fmt=ts2hls"
+      "https://0472.org/hls/cgtn.m3u8"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/CGTN.png"
     },
@@ -1376,7 +1379,7 @@
     {
      "name": "CGTN记录",
      "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227367/1.m3u8"
+      "https://0472.org/hls/cgtnd.m3u8"
      ],
      "logo": "https://live.fanmingming.cn/tv/CGTN记录.png"
     },
@@ -1500,6 +1503,12 @@
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/金色学堂.png"
     },
     {
+     "name": "央视+1",
+     "urls": [
+      "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8"
+     ]
+    },
+    {
      "name": "茶频道",
      "urls": [
       "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226647/1.m3u8"
@@ -1536,7 +1545,7 @@
     {
      "name": "内蒙古卫视",
      "urls": [
-      "http://222.71.55.147:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0"
+      "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8"
      ],
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/内蒙古卫视.png"
     },
@@ -1711,12 +1720,6 @@
      "name": "凤凰资讯",
      "urls": [
       "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv"
-     ]
-    },
-    {
-     "name": "凤凰香港",
-     "urls": [
-      "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv"
      ]
     },
     {
@@ -2583,7 +2586,7 @@
     {
      "name": "上虞新闻综合",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed"
+      "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8"
      ]
     },
     {
@@ -2620,7 +2623,7 @@
     {
      "name": "云和新闻综合",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8"
+      "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed"
      ]
     },
     {
@@ -2672,7 +2675,7 @@
     {
      "name": "前郭综合",
      "urls": [
-      "https://stream2.jlntv.cn/qg/sd/live.m3u8"
+      "http://stream2.jlntv.cn/qg/sd/live.m3u8"
      ]
     },
     {
@@ -2747,7 +2750,7 @@
     {
      "name": "哈尔滨娱乐",
      "urls": [
-      "https://stream.hrbtv.net/ylpd/sd/live.m3u8"
+      "http://stream.hrbtv.net/ylpd/sd/live.m3u8"
      ],
      "logo": "https://tb.zbds.top/logo/哈尔滨娱乐.png"
     },
@@ -2760,7 +2763,7 @@
     {
      "name": "哈尔滨生活",
      "urls": [
-      "http://stream.hrbtv.net/shpd/sd/live.m3u8"
+      "http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild"
      ]
     },
     {
@@ -2809,20 +2812,14 @@
     {
      "name": "太谷新闻综合",
      "urls": [
-      "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0"
+      "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0"
      ],
      "logo": "https://tb.zbds.top/logo/太谷新闻综合.png"
     },
     {
      "name": "夹江新闻综合",
      "urls": [
-      "http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8?zsicd"
-     ]
-    },
-    {
-     "name": "奎屯哈萨克语",
-     "urls": [
-      "http://218.84.12.186:8002/hls/main/playlist.m3u8?zxinjd"
+      "http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8"
      ]
     },
     {
@@ -2834,7 +2831,7 @@
     {
      "name": "定襄综合",
      "urls": [
-      "http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8"
+      "http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8?zshanxd"
      ]
     },
     {
@@ -2865,7 +2862,7 @@
     {
      "name": "平湖新闻综合",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed"
+      "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8"
      ]
     },
     {
@@ -2885,7 +2882,7 @@
     {
      "name": "广安公共",
      "urls": [
-      "http://live1.gatv.com.cn:85/live/GGPD.m3u8"
+      "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd"
      ]
     },
     {
@@ -2897,7 +2894,7 @@
     {
      "name": "广州综合",
      "urls": [
-      "http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8"
+      "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488"
      ]
     },
     {
@@ -2949,26 +2946,26 @@
     {
      "name": "敦化一套",
      "urls": [
-      "http://stream8.jlntv.cn/dhtv/playlist.m3u8?zjild"
+      "http://stream8.jlntv.cn/dhtv/playlist.m3u8"
      ]
     },
     {
      "name": "文山州新闻综合",
      "urls": [
-      "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8?zyund"
+      "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8"
      ],
      "logo": "https://tb.zbds.top/logo/文山州新闻综合.png"
     },
     {
      "name": "新沂新闻",
      "urls": [
-      "http://live.xysrmt.cn/xwzh/sd/live.m3u8"
+      "http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd\""
      ]
     },
     {
      "name": "新沂生活",
      "urls": [
-      "http://live.xysrmt.cn/shpd/sd/live.m3u8?zjiangsd"
+      "http://live.xysrmt.cn/shpd/sd/live.m3u8"
      ]
     },
     {
@@ -3093,7 +3090,7 @@
     {
      "name": "汶川新闻综合",
      "urls": [
-      "http://live.iwcmt.cn:90/live/zhxw.m3u8"
+      "http://live.iwcmt.cn:90/live/zhxw.m3u8?zsicd"
      ]
     },
     {
@@ -3119,7 +3116,7 @@
     {
      "name": "津南一套",
      "urls": [
-      "http://play.jinnantv.top/live/JNTV1.m3u8"
+      "http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd"
      ]
     },
     {
@@ -3261,7 +3258,7 @@
     {
      "name": "缙云综合",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed?"
+      "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8"
      ]
     },
     {
@@ -3273,13 +3270,13 @@
     {
      "name": "舒兰新闻综合",
      "urls": [
-      "http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585"
+      "http://stream8.jlntv.cn/shulan/sd/live.m3u8"
      ]
     },
     {
      "name": "苏州4K",
      "urls": [
-      "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8"
+      "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8"
      ]
     },
     {
@@ -3333,7 +3330,7 @@
     {
      "name": "萧山生活",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8"
+      "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed?"
      ],
      "logo": "https://tb.zbds.top/logo/萧山生活.png"
     },
@@ -3346,14 +3343,14 @@
     {
      "name": "诸暨新闻综合",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8"
+      "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed"
      ],
      "logo": "https://tb.zbds.top/logo/诸暨新闻综合.png"
     },
     {
      "name": "象山综合",
      "urls": [
-      "http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39"
+      "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8"
      ]
     },
     {
@@ -3396,7 +3393,7 @@
     {
      "name": "邢台综合",
      "urls": [
-      "http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8"
+      "https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8"
      ],
      "logo": "https://tb.zbds.top/logo/邢台综合.png"
     },
@@ -3417,7 +3414,7 @@
     {
      "name": "金川乡村",
      "urls": [
-      "http://live.jinchuanrmt.com:90/live/jcxc.m3u8"
+      "http://139.203.180.9:90/live/jcxc.m3u8"
      ],
      "logo": "https://tb.zbds.top/logo/金川乡村.png"
     },
@@ -3454,7 +3451,7 @@
     {
      "name": "长白山电视台",
      "urls": [
-      "http://stream8.jlntv.cn/cbstv/sd/live.m3u8"
+      "http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild"
      ]
     },
     {
@@ -3543,7 +3540,7 @@
     {
      "name": "龙游新闻综合",
      "urls": [
-      "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8"
+      "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed"
      ],
      "logo": "https://tb.zbds.top/logo/龙游新闻综合.png"
     },
@@ -3564,25 +3561,19 @@
     {
      "name": "浙江公共新闻",
      "urls": [
-      "http://ali-xwl.cztv.com/live/channel071080Plxw.m3u8"
+      "http://ali-xwl.cztv.com/live/channel07720Plxw.m3u8"
      ]
     },
     {
      "name": "浙江国际",
      "urls": [
-      "http://ali-xwl.cztv.com/live/channel101080Plxw.m3u8"
-     ]
-    },
-    {
-     "name": "浙江生活",
-     "urls": [
-      "http://ls.qingting.fm/live/1099.m3u8"
+      "http://ali-xwl.cztv.com/live/channel10720Plxw.m3u8"
      ]
     },
     {
      "name": "浙江经济生活",
      "urls": [
-      "http://ali-xwl.cztv.com/live/channel031080Plxw.m3u8"
+      "http://ali-xwl.cztv.com/live/channel03720Plxw.m3u8"
      ]
     },
     {
@@ -3598,9 +3589,9 @@
      ]
     },
     {
-     "name": "长沙新闻",
+     "name": "绍兴新闻综合",
      "urls": [
-      "http://ls.qingting.fm/live/4877.m3u8"
+      "http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8"
      ]
     },
     {
@@ -3610,45 +3601,9 @@
      ]
     },
     {
-     "name": "陕西公共",
-     "urls": [
-      "http://ls.qingting.fm/live/1222.m3u8"
-     ]
-    },
-    {
-     "name": "海南新闻",
-     "urls": [
-      "http://ls.qingting.fm/live/1861.m3u8"
-     ]
-    },
-    {
      "name": "邯郸科教",
      "urls": [
       "https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8"
-     ]
-    },
-    {
-     "name": "衡水公共",
-     "urls": [
-      "http://ls.qingting.fm/live/2810.m3u8"
-     ]
-    },
-    {
-     "name": "山东新闻",
-     "urls": [
-      "http://ls.qingting.fm/live/60180.m3u8"
-     ]
-    },
-    {
-     "name": "山东生活",
-     "urls": [
-      "http://ls.qingting.fm/live/60260.m3u8"
-     ]
-    },
-    {
-     "name": "六安公共",
-     "urls": [
-      "http://ls.qingting.fm/live/1794199.m3u8"
      ]
     },
     {
@@ -3966,7 +3921,7 @@
     {
      "name": "固镇新闻",
      "urls": [
-      "http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
+      "http://www.guzhenm.com:7001/hls/hd-live.m3u8"
      ]
     },
     {
@@ -3988,15 +3943,9 @@
      ]
     },
     {
-     "name": "绍兴公共",
+     "name": "绍兴综合",
      "urls": [
-      "http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8"
-     ]
-    },
-    {
-     "name": "安徽导视",
-     "urls": [
-      "http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8"
+      "http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8"
      ]
     },
     {
@@ -4009,12 +3958,6 @@
      "name": "衡阳新闻综合",
      "urls": [
       "https://liveplay-srs.voc.com.cn/hls/tv/183_554704.m3u8"
-     ]
-    },
-    {
-     "name": "焦作教育",
-     "urls": [
-      "http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226648/index.m3u8"
      ]
     },
     {
@@ -4036,9 +3979,21 @@
      ]
     },
     {
+     "name": "安徽电视台",
+     "urls": [
+      "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8"
+     ]
+    },
+    {
      "name": "内蒙古电视台",
      "urls": [
       "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8"
+     ]
+    },
+    {
+     "name": "广州电视台",
+     "urls": [
+      "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8"
      ]
     },
     {
@@ -4156,6 +4111,12 @@
      ]
     },
     {
+     "name": "衢江新闻",
+     "urls": [
+      "http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed?"
+     ]
+    },
+    {
      "name": "上虞文化",
      "urls": [
       "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed?"
@@ -4165,6 +4126,18 @@
      "name": "上虞综合",
      "urls": [
       "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed?"
+     ]
+    },
+    {
+     "name": "绍兴文化",
+     "urls": [
+      "http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8?zzhed?"
+     ]
+    },
+    {
+     "name": "绍兴文化影院",
+     "urls": [
+      "http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8?zzhed"
      ]
     },
     {
@@ -4641,12 +4614,6 @@
      ]
     },
     {
-     "name": "TVB Vietnam",
-     "urls": [
-      "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8"
-     ]
-    },
-    {
      "name": "TVBS-Asia",
      "urls": [
       "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8"
@@ -4659,6 +4626,13 @@
      ]
     },
     {
+     "name": "纬来体育",
+     "urls": [
+      "https://epg.pw/stream/ab6df63b64d0cc44a1f4f029ed847a26fa54a7aebd455578fb05a63f02c22f4b.m3u8"
+     ],
+     "logo": "https://tb.zbds.top/logo/纬来体育.png"
+    },
+    {
      "name": "TVBS亚洲",
      "urls": [
       "http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8"
@@ -4669,6 +4643,13 @@
      "urls": [
       "http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8"
      ]
+    },
+    {
+     "name": "凤凰中文",
+     "urls": [
+      "http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv"
+     ],
+     "logo": "https://live.fanmingming.cn/tv/凤凰卫视中文台.png"
     },
     {
      "name": "环球电视",
@@ -4730,6 +4711,12 @@
      "name": "唯心电视台",
      "urls": [
       "http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "香港有线新闻",
+     "urls": [
+      "https://epg.pw/stream/4c65fc12a950810e9f068c55b2abf43cf7937762e9c5d4d44381205743c731bf.ctv"
      ]
     },
     {
@@ -4802,12 +4789,6 @@
      "logo": "https://i.imgur.com/a40chFI.png"
     },
     {
-     "name": "Marquee Sports Network",
-     "urls": [
-      "https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8"
-     ]
-    },
-    {
      "name": "Motorvision 汽车",
      "urls": [
       "https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8"
@@ -4858,6 +4839,20 @@
      "urls": [
       "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
      ]
+    },
+    {
+     "name": "精品体育",
+     "urls": [
+      "https://epg.pw/stream/94ed0232b61ce8d89883160a4cdfbfc8f3225cae70ef8e17d93eec249a3c8ad6.m3u8"
+     ],
+     "logo": "https://tb.zbds.top/logo/精品体育.png"
+    },
+    {
+     "name": "足球频道",
+     "urls": [
+      "https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8"
+     ],
+     "logo": "https://tb.zbds.top/logo/足球频道.png"
     },
     {
      "name": "健康河南",
@@ -4929,15 +4924,15 @@
      "logo": "https://elykia093.github.io/HA-CMCC-IPTV/logos/游戏风云.png"
     },
     {
-     "name": "Gametoon",
-     "urls": [
-      "https://webtvstream.bhtelecom.ba/gametoon.m3u8"
-     ]
-    },
-    {
      "name": "eSports Max TV",
      "urls": [
       "https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8"
+     ]
+    },
+    {
+     "name": "笑看风云",
+     "urls": [
+      "https://live.metshop.top/huya/29465858"
      ]
     },
     {
@@ -4986,6 +4981,12 @@
      "name": "ESPN (Brazil) (1080p)",
      "urls": [
       "http://181.78.197.59:8000/play/a07z/index.m3u8"
+     ]
+    },
+    {
+     "name": "ESPN 4 (Brazil) (1080p)",
+     "urls": [
+      "http://181.78.197.59:8000/play/a07n/index.m3u8"
      ]
     },
     {
@@ -5097,6 +5098,12 @@
      ]
     },
     {
+     "name": "NHL Network (1080p)",
+     "urls": [
+      "https://nhl-firetv.amagi.tv/playlist.m3u8"
+     ]
+    },
+    {
      "name": "AntenaSport",
      "urls": [
       "https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8"
@@ -5106,12 +5113,6 @@
      "name": "Red Bull TV ES (1080p)",
      "urls": [
       "https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Formula 2 AntenaPlay (576p) [Not 24/7]",
-     "urls": [
-      "https://stream1.antenaplay.ro/promo/formula-2-abu-dhabi-04-0612/chunklist.m3u8"
      ]
     },
     {
@@ -5157,12 +5158,6 @@
      ]
     },
     {
-     "name": "DT Play (720p)",
-     "urls": [
-      "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8"
-     ]
-    },
-    {
      "name": "Prime (Syria) (1080p)",
      "urls": [
       "https://cdn.bestream.io/prime/prime.m3u8"
@@ -5172,12 +5167,6 @@
      "name": "beIN Sports USA (576p)",
      "urls": [
       "https://tvsen6.aynaott.com/beinsports/index.m3u8"
-     ]
-    },
-    {
-     "name": "NHL AntenaPlay (576p) [Not 24/7]",
-     "urls": [
-      "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8"
      ]
     },
     {
@@ -5205,12 +5194,6 @@
      ]
     },
     {
-     "name": "Formula 1 AntenaPlay (576p) [Not 24/7]",
-     "urls": [
-      "https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8"
-     ]
-    },
-    {
      "name": "A Spor SD (1080p)",
      "urls": [
       "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8"
@@ -5220,12 +5203,6 @@
      "name": "Sport1 (Germany) (540p)",
      "urls": [
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Eurovision Sport (1080p)",
-     "urls": [
-      "https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8"
      ]
     },
     {
@@ -5256,6 +5233,12 @@
      "name": "FUEL TV AU (1080p)",
      "urls": [
       "https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "NFL Network (576p)",
+     "urls": [
+      "https://tvsen6.aynaott.com/nfl/index.m3u8"
      ]
     },
     {
@@ -5397,12 +5380,6 @@
      ]
     },
     {
-     "name": "CRTV (Chile) (720p)",
-     "urls": [
-      "https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8"
-     ]
-    },
-    {
      "name": "Tennis Channel (1080p)",
      "urls": [
       "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8"
@@ -5433,9 +5410,9 @@
      ]
     },
     {
-     "name": "Formula (1080p)",
+     "name": "Астрахань.Ru Sport (1080p)",
      "urls": [
-      "https://c4635.cdn.xsg.ge/c4635/TVFormula/tracks-v1a1/mono.m3u8"
+      "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8"
      ]
     }
    ]
@@ -5751,7 +5728,7 @@
     {
      "name": "哈尔滨影视",
      "urls": [
-      "http://stream.hrbtv.net/yspd/sd/live.m3u8"
+      "http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild"
      ]
     },
     {
@@ -5823,39 +5800,15 @@
      "logo": "https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电影.png"
     },
     {
-     "name": "倚天屠龙记",
-     "urls": [
-      "https://live.metshop.top/huya/23734246"
-     ]
-    },
-    {
      "name": "倩女幽魂道道道",
      "urls": [
       "http://jsmov2.a.yximgs.com/bs3/video-hls/5216294367991385255_hlsb.m3u8"
      ]
     },
     {
-     "name": "刑事侦缉档案",
+     "name": "古天乐电影",
      "urls": [
-      "https://live.metshop.top/huya/29465856"
-     ]
-    },
-    {
-     "name": "刘德华电影",
-     "urls": [
-      "https://live.metshop.top/huya/11342424"
-     ]
-    },
-    {
-     "name": "创世纪",
-     "urls": [
-      "https://live.metshop.top/huya/29465852"
-     ]
-    },
-    {
-     "name": "功夫电影",
-     "urls": [
-      "https://live.metshop.top/huya/11352941"
+      "https://live.metshop.top/huya/29982675"
      ]
     },
     {
@@ -5865,39 +5818,9 @@
      ]
     },
     {
-     "name": "大唐双龙传",
+     "name": "妙手仁心",
      "urls": [
-      "https://live.metshop.top/huya/29465850"
-     ]
-    },
-    {
-     "name": "大时代",
-     "urls": [
-      "https://live.metshop.top/huya/23865161"
-     ]
-    },
-    {
-     "name": "寻秦记",
-     "urls": [
-      "https://live.metshop.top/huya/29465848"
-     ]
-    },
-    {
-     "name": "强森电影",
-     "urls": [
-      "https://live.metshop.top/huya/21059581"
-     ]
-    },
-    {
-     "name": "怪兽电影",
-     "urls": [
-      "https://live.metshop.top/huya/21059577"
-     ]
-    },
-    {
-     "name": "成龙电影",
-     "urls": [
-      "https://live.metshop.top/huya/11342386"
+      "https://live.metshop.top/huya/29465853"
      ]
     },
     {
@@ -5907,111 +5830,21 @@
      ]
     },
     {
-     "name": "扫黄先锋",
-     "urls": [
-      "https://live.metshop.top/huya/29465855"
-     ]
-    },
-    {
      "name": "无心法师",
      "urls": [
       "https://live.metshop.top/huya/30080233"
      ]
     },
     {
-     "name": "李连杰电影",
+     "name": "活佛济公3",
      "urls": [
-      "https://live.metshop.top/huya/11342390"
+      "https://live.metshop.top/huya/23903123"
      ]
     },
     {
-     "name": "林正英电影",
+     "name": "电影功夫片",
      "urls": [
-      "https://live.metshop.top/huya/11342421"
-     ]
-    },
-    {
-     "name": "枪战电影",
-     "urls": [
-      "https://live.metshop.top/huya/21059579"
-     ]
-    },
-    {
-     "name": "楚汉骄雄",
-     "urls": [
-      "https://live.metshop.top/huya/29465854"
-     ]
-    },
-    {
-     "name": "武侠电影",
-     "urls": [
-      "https://live.metshop.top/huya/11342427"
-     ]
-    },
-    {
-     "name": "沈腾电影",
-     "urls": [
-      "https://live.metshop.top/huya/11601968"
-     ]
-    },
-    {
-     "name": "洗冤录",
-     "urls": [
-      "https://live.metshop.top/huya/29465851"
-     ]
-    },
-    {
-     "name": "狄仁杰电影",
-     "urls": [
-      "https://live.metshop.top/huya/30080229"
-     ]
-    },
-    {
-     "name": "玄幻电影",
-     "urls": [
-      "https://live.metshop.top/huya/11342414"
-     ]
-    },
-    {
-     "name": "王晶电影",
-     "urls": [
-      "https://live.metshop.top/huya/11602058"
-     ]
-    },
-    {
-     "name": "甄子丹电影",
-     "urls": [
-      "https://live.metshop.top/huya/11352935"
-     ]
-    },
-    {
-     "name": "电影八点档",
-     "urls": [
-      "http://live.metshop.top/huya/880261?cdn=alicdn"
-     ]
-    },
-    {
-     "name": "电影刘德华",
-     "urls": [
-      "http://live.metshop.top/huya/11342424?cdn=alicdn"
-     ]
-    },
-    {
-     "name": "电影周星星",
-     "urls": [
-      "http://live.metshop.top/huya/11336587?cdn=alicdn"
-     ]
-    },
-    {
-     "name": "电影谍战片",
-     "urls": [
-      "http://live.metshop.top/huya/21059587?cdn=alicdn"
-     ]
-    },
-    {
-     "name": "电影贺岁",
-     "urls": [
-      "http://live.metshop.top/huya/11601971?cdn=alicdn"
+      "http://live.metshop.top/huya/11352941?cdn=alicdn"
      ]
     },
     {
@@ -6027,99 +5860,9 @@
      ]
     },
     {
-     "name": "谍战电影",
+     "name": "鉴证实录",
      "urls": [
-      "https://live.metshop.top/huya/21059585"
-     ]
-    },
-    {
-     "name": "贺岁电影",
-     "urls": [
-      "https://live.metshop.top/huya/11601986"
-     ]
-    },
-    {
-     "name": "野蛮亲家",
-     "urls": [
-      "https://live.metshop.top/huya/23863796"
-     ]
-    },
-    {
-     "name": "金枝欲孽",
-     "urls": [
-      "https://live.metshop.top/huya/29465847"
-     ]
-    },
-    {
-     "name": "陀枪师姐",
-     "urls": [
-      "https://live.metshop.top/huya/29465857"
-     ]
-    },
-    {
-     "name": "黄渤电影",
-     "urls": [
-      "https://live.metshop.top/huya/11352876"
-     ]
-    },
-    {
-     "name": "丧尸电影",
-     "urls": [
-      "http://live.metshop.top/huya/21059578?cdn=alicdn"
-     ]
-    },
-    {
-     "name": "动作电影",
-     "urls": [
-      "http://live.metshop.top/huya/11602077?cdn=alicdn"
-     ]
-    },
-    {
-     "name": "喜剧电影",
-     "urls": [
-      "http://live.metshop.top/huya/11602044?cdn=alicdn"
-     ]
-    },
-    {
-     "name": "嫣然影厅",
-     "urls": [
-      "http://live.metshop.top/huya/11601977?cdn=alicdn"
-     ]
-    },
-    {
-     "name": "梁家辉电影",
-     "urls": [
-      "http://live.metshop.top/huya/11342429?cdn=alicdn"
-     ]
-    },
-    {
-     "name": "犯罪电影",
-     "urls": [
-      "http://live.metshop.top/huya/11352974?cdn=alicdn"
-     ]
-    },
-    {
-     "name": "科幻电影",
-     "urls": [
-      "https://live.metshop.top/huya/11342428"
-     ]
-    },
-    {
-     "name": "蜘蛛侠电影",
-     "urls": [
-      "http://live.metshop.top/huya/21059599?cdn=alicdn"
-     ]
-    },
-    {
-     "name": "金庸武侠剧",
-     "urls": [
-      "https://live.metshop.top/huya/11342435"
-     ]
-    },
-    {
-     "name": "高分动作电影",
-     "urls": [
-      "http://live.metshop.top/huya/11352884?cdn=alicdn"
+      "https://live.metshop.top/huya/23903183"
      ]
     },
     {
@@ -6132,6 +5875,18 @@
      "name": "句容影院",
      "urls": [
       "http://jrlive.jrntv.com/live/_definst_/yingshis/chunklist_w1994429382.m3u8?zjiangsd"
+     ]
+    },
+    {
+     "name": "绍兴影视",
+     "urls": [
+      "http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8"
+     ]
+    },
+    {
+     "name": "HBO 2 Latin America HD (1080p)",
+     "urls": [
+      "http://45.171.64.30:6060/play/a00i/index.m3u8"
      ]
     },
     {
@@ -6186,12 +5941,6 @@
      "name": "Allo Cine (1080p)",
      "urls": [
       "https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8"
-     ]
-    },
-    {
-     "name": "B4U Bhojpuri Plus (1080p)",
-     "urls": [
-      "https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8"
      ]
     },
     {
@@ -6285,6 +6034,12 @@
      ]
     },
     {
+     "name": "Novosilky TV (720p)",
+     "urls": [
+      "https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8"
+     ]
+    },
+    {
      "name": "Bhojpuri Cinema (1080p)",
      "urls": [
       "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8"
@@ -6300,6 +6055,12 @@
      "name": "CineWow (576i)",
      "urls": [
       "https://hls01ns.antenaplay.ro/hls/cinewow-sd/index.m3u8"
+     ]
+    },
+    {
+     "name": "Classique TV (360p)",
+     "urls": [
+      "https://stmv1.srvif.com/classique/classique/playlist.m3u8"
      ]
     },
     {
@@ -6321,15 +6082,15 @@
      ]
     },
     {
-     "name": "Thalaa TV (1080p)",
+     "name": "Xtrema Terror",
      "urls": [
-      "https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8"
+      "https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8"
      ]
     },
     {
-     "name": "Xtrema Accion",
+     "name": "Thalaa TV (1080p)",
      "urls": [
-      "https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8"
+      "https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8"
      ]
     },
     {
@@ -6378,6 +6139,12 @@
      "name": "Emotion L (1080p)",
      "urls": [
       "https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Cine Western (France) (1080p)",
+     "urls": [
+      "https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8"
      ]
     },
     {
@@ -6485,37 +6252,7 @@
     {
      "name": "笑傲江湖",
      "urls": [
-      "https://live.metshop.top/huya/23865142"
-     ]
-    },
-    {
-     "name": "天龙八部",
-     "urls": [
-      "https://live.metshop.top/huya/20985816"
-     ]
-    },
-    {
-     "name": "三国演义",
-     "urls": [
-      "https://live.metshop.top/huya/11602081"
-     ]
-    },
-    {
-     "name": "封神榜",
-     "urls": [
-      "https://live.metshop.top/huya/29465849"
-     ]
-    },
-    {
-     "name": "射雕英雄传",
-     "urls": [
-      "https://live.metshop.top/huya/23824164"
-     ]
-    },
-    {
-     "name": "法证先锋",
-     "urls": [
-      "https://live.metshop.top/huya/23863804"
+      "https://live.metshop.top/huya/26355790"
      ]
     },
     {
@@ -6643,7 +6380,7 @@
     {
      "name": "Investigation Discovery",
      "urls": [
-      "http://88.212.7.14/live/id_hun/index.m3u8"
+      "http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8"
      ]
     },
     {
@@ -6665,9 +6402,15 @@
      ]
     },
     {
+     "name": "Nat Geo People",
+     "urls": [
+      "http://92.114.85.87:8016/play/a003/index.m3u8"
+     ]
+    },
+    {
      "name": "National Geographic Wild",
      "urls": [
-      "http://88.212.15.50/live/test_ngw/playlist.m3u8"
+      "http://88.212.7.14/live/ngw_hun/index.m3u8"
      ]
     },
     {
@@ -6729,12 +6472,6 @@
      "name": "吉木萨尔综合",
      "urls": [
       "http://218.31.201.189:9000/api/material/local/mnt/shiping1/prog_index.m3u8?zxinjd"
-     ]
-    },
-    {
-     "name": "兵团五师双河影",
-     "urls": [
-      "https://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8?zxinjd"
      ]
     }
    ]
@@ -6816,7 +6553,7 @@
     {
      "name": "Disney Channel",
      "urls": [
-      "http://88.212.15.50/live/test_disney/playlist.m3u8"
+      "http://88.212.7.14/live/disney_channel_hun/index.m3u8"
      ]
     },
     {
@@ -6899,9 +6636,9 @@
      "logo": "https://tb.zbds.top/logo/韩国EBS少儿.png"
     },
     {
-     "name": "七龙珠",
+     "name": "BabyFirst",
      "urls": [
-      "https://live.metshop.top/huya/11601966"
+      "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8"
      ]
     },
     {
@@ -6931,15 +6668,8 @@
     {
      "name": "Nick Jr.",
      "urls": [
-      "http://88.212.15.50/live/test_nick_jr/playlist.m3u8"
+      "http://88.212.7.14/live/nick_junior_hun/index.m3u8"
      ]
-    },
-    {
-     "name": "Cartoon Network Latin America South Pacific",
-     "urls": [
-      "http://45.167.1.138:8000/play/a00w"
-     ],
-     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png"
     },
     {
      "name": "Cartoonito CEE Czechia",
@@ -6951,7 +6681,7 @@
     {
      "name": "Nicktoons (Czech Republic)",
      "urls": [
-      "http://88.212.15.50/live/test_nicktoons/playlist.m3u8"
+      "http://88.212.7.14/live/nicktoons_hungary/index.m3u8"
      ],
      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png"
     },
@@ -6961,13 +6691,6 @@
       "https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8"
      ],
      "logo": "https://i.imgur.com/6vYWCD0.png"
-    },
-    {
-     "name": "Cartoon Classics (Russia)",
-     "urls": [
-      "http://88.218.242.237:8001/Cartoon_Classics"
-     ],
-     "logo": "https://sales.planbkino.tv//b/c/471.png"
     },
     {
      "name": "Kartoon Channel!",
@@ -7017,12 +6740,6 @@
      ]
     },
     {
-     "name": "Sat 7 Kids",
-     "urls": [
-      "https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8"
-     ]
-    },
-    {
      "name": "Camp Spoopy (576p)",
      "urls": [
       "https://stream.ads.ottera.tv/playlist.m3u8?network_id=269"
@@ -7038,6 +6755,12 @@
      "name": "MeTV Toons",
      "urls": [
       "https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8"
+     ]
+    },
+    {
+     "name": "Skwad Play (1080p)",
+     "urls": [
+      "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71"
      ]
     },
     {
@@ -7158,6 +6881,12 @@
      "name": "DeParinti.ro (576p)",
      "urls": [
       "https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8"
+     ]
+    },
+    {
+     "name": "Xtrema Cartoons",
+     "urls": [
+      "https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8"
      ]
     },
     {
@@ -7318,6 +7047,12 @@
      ]
     },
     {
+     "name": "Punjabi Music HD",
+     "urls": [
+      "https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8"
+     ]
+    },
+    {
      "name": "Stingray Naturescape",
      "urls": [
       "https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8"
@@ -7366,6 +7101,12 @@
    "group": "国际频道",
    "name": "国际频道",
    "channels": [
+    {
+     "name": "EBC General Education",
+     "urls": [
+      "https://iptv.ebc.edu.kh/iptv/channel/1.m3u8"
+     ]
+    },
     {
      "name": "ABN TV",
      "urls": [
@@ -7475,12 +7216,6 @@
      ]
     },
     {
-     "name": "INC Radio",
-     "urls": [
-      "https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_b60a96e056fc11f084c05f5d0649296b/rewind-1800.m3u8"
-     ]
-    },
-    {
      "name": "INC TV",
      "urls": [
       "https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_f5ac22b0566511f0805217b960326aaa/rewind-1800.m3u8"
@@ -7550,6 +7285,12 @@
      "name": "NHK World-Japan",
      "urls": [
       "https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8"
+     ]
+    },
+    {
+     "name": "Nghe An TV",
+     "urls": [
+      "https://67tz1gnwrvxic.cmccdn.net/hls/NGHEANTV/03.m3u8"
      ]
     },
     {
@@ -7643,12 +7384,6 @@
      ]
     },
     {
-     "name": "Vietnam Today",
-     "urls": [
-      "https://amagi-live.ondemandkorea.com/amgplt0456.m3u8"
-     ]
-    },
-    {
      "name": "Vinh Long TV 5",
      "urls": [
       "https://freem3u.xyz/api/live/play.m3u8?vid=91"
@@ -7730,6 +7465,12 @@
      "name": "ABC News",
      "urls": [
       "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8"
+     ]
+    },
+    {
+     "name": "ABC Tallahassee",
+     "urls": [
+      "https://content.uplynk.com/channel/c66d1d2d9e2c46cea1cf22a33f6ca488.m3u8"
      ]
     },
     {
@@ -7875,7 +7616,7 @@
     {
      "name": "Discovery Channel HD",
      "urls": [
-      "http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8"
+      "http://88.212.7.14/live/discovery_hungary/index.m3u8"
      ]
     },
     {
@@ -8289,12 +8030,6 @@
      "logo": "https://i.imgur.com/1vqhmNz.png"
     },
     {
-     "name": "America's Voice",
-     "urls": [
-      "https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8"
-     ]
-    },
-    {
      "name": "Ananda Barta",
      "urls": [
       "https://account19.livebox.co.in/Anandabarta2hls/live.m3u8"
@@ -8405,13 +8140,6 @@
       "https://feeds.intoday.in/bttv/itgd.m3u8"
      ],
      "logo": "https://akm-img-a-in.tosshub.com/businesstoday/resource/img/best-bank-new.png"
-    },
-    {
-     "name": "BTB Info",
-     "urls": [
-      "https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8"
-     ],
-     "logo": "https://btb.j00r.us/img.php?id=87fa06e1418604cb096a0bb3f24e4371&type=Primary&w=400&t=BTB+Info"
     },
     {
      "name": "Canal Sur Noticias",
@@ -8617,6 +8345,13 @@
      "logo": "https://i.imgur.com/HRrkhLq.png"
     },
     {
+     "name": "Etna Espresso Channel",
+     "urls": [
+      "https://5db313b643fd8.streamlock.net/Etnachannelponte/Etnachannelponte/playlist.m3u8"
+     ],
+     "logo": "https://i.imgur.com/lSI5QgV.png"
+    },
+    {
      "name": "ETV News",
      "urls": [
       "https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8"
@@ -8629,6 +8364,13 @@
       "https://dash4.antik.sk/live/test_euronews/playlist.m3u8"
      ],
      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png"
+    },
+    {
+     "name": "Euronews Georgia",
+     "urls": [
+      "http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts"
+     ],
+     "logo": "https://i.imgur.com/VNJ4soR.png"
     },
     {
      "name": "Euronews Romania",
@@ -8728,6 +8470,13 @@
      "logo": "https://i.ibb.co/JcD2xck/logo-hamda.png"
     },
     {
+     "name": "Har Khabar",
+     "urls": [
+      "https://samitaorigin.tangotv.in/HARKHABAR/SAMITAORIGIN/index.m3u8"
+     ],
+     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HARKHABAR/images/LOGO_HD/LOGO_HD_image.png"
+    },
+    {
      "name": "HollyWire",
      "urls": [
       "https://bozztv.com/hwotta/playlist/playlist.m3u8"
@@ -8775,13 +8524,6 @@
       "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0bfbd0b9de7f4407949202296560c0fe/index.m3u8"
      ],
      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_IBC24/images/LOGO_HD/image.png"
-    },
-    {
-     "name": "India Ahead",
-     "urls": [
-      "https://cdn.pishow.tv/ott/live/269/master.m3u8"
-     ],
-     "logo": "https://i.imgur.com/hBkTmf9.png"
     },
     {
      "name": "India News Gujarati",
@@ -9036,13 +8778,6 @@
      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_ASSAM_NORTHSYMHYPEAST/images/LOGO_HD/image.png"
     },
     {
-     "name": "News18 Bangla",
-     "urls": [
-      "https://n18syndication.akamaized.net/bpk-tv/News18_Bangla_NW18_MOB/output01/master.m3u8"
-     ],
-     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_BANGLA/images/LOGO_HD/image.png"
-    },
-    {
      "name": "News18 Bihar Jharkhand",
      "urls": [
       "https://n18syndication.akamaized.net/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/master.m3u8"
@@ -9062,13 +8797,6 @@
       "https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8"
      ],
      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_INDIA/images/LOGO_HD/image.png"
-    },
-    {
-     "name": "News18 Kerala",
-     "urls": [
-      "https://n18syndication.akamaized.net/bpk-tv/News18_Kerala_NW18_MOB/output01/master.m3u8"
-     ],
-     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_KERALA/images/LOGO_HD/image.png"
     },
     {
      "name": "News18 Marathi",
@@ -9146,6 +8874,13 @@
       "https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8"
      ],
      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Newsmax_logo.svg/960px-Newsmax_logo.svg.png"
+    },
+    {
+     "name": "NewsX World",
+     "urls": [
+      "https://cdn.pishow.tv/ott/live/1049/master.m3u8"
+     ],
+     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/News_X_World.png"
     },
     {
      "name": "Newsy",
@@ -9265,13 +9000,6 @@
       "https://pnt.janusmedia.tv/hls/pnt.m3u8"
      ],
      "logo": "https://i.imgur.com/NklUi6Y.png"
-    },
-    {
-     "name": "Puthiya Thalaimurai",
-     "urls": [
-      "https://cdn.pishow.tv/ott/live/1261/master.m3u8"
-     ],
-     "logo": "https://dtil.tmsimg.com/assets/s143692_ld_h15_aa.png?lock=720x540"
     },
     {
      "name": "Puthiya Thalaimurai Express",
@@ -9407,6 +9135,13 @@
      "logo": "https://i.imgur.com/EEHyKdL.jpeg"
     },
     {
+     "name": "Telegela 647",
+     "urls": [
+      "https://64b16f23efbee.streamlock.net/telegela/telegela/playlist.m3u8"
+     ],
+     "logo": "https://i.imgur.com/ppkX45f.png"
+    },
+    {
      "name": "Telesur English",
      "urls": [
       "https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8"
@@ -9463,13 +9198,6 @@
      "logo": "https://i.imgur.com/oxaHaTq.png"
     },
     {
-     "name": "Top Stories by Newsy",
-     "urls": [
-      "https://content.uplynk.com/channel/33c48f602cfd4474b957eb4ad999caf8.m3u8"
-     ],
-     "logo": "https://i.imgur.com/UfN6aAi.png"
-    },
-    {
      "name": "Trailers UK",
      "urls": [
       "https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8"
@@ -9482,13 +9210,6 @@
       "https://tv-trthaber.medya.trt.com.tr/master.m3u8"
      ],
      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png"
-    },
-    {
-     "name": "Turno",
-     "urls": [
-      "https://redirector.dps.live/hls/turno/playlist.m3u8"
-     ],
-     "logo": "https://i.imgur.com/XuSeHBt.png"
     },
     {
      "name": "TV5 News",
@@ -9510,6 +9231,13 @@
       "https://amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv/amg01106c2/hls.m3u8"
      ],
      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BHARATVARSH/images/LOGO_HD/image.png"
+    },
+    {
+     "name": "TV9 Gujarati",
+     "urls": [
+      "https://amg01106-amg01106c6-amgplt0747.playout.now3.amagi.tv/amg01106c6/hls.m3u8"
+     ],
+     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_GUJARATI/images/LOGO_HD/image.png"
     },
     {
      "name": "TV9 Kannada",
@@ -9545,6 +9273,13 @@
       "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
      ],
      "logo": "https://i.imgur.com/J2EAZPS.png"
+    },
+    {
+     "name": "TV Peru Noticias",
+     "urls": [
+      "http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/960px-TV_Per%C3%BA_Noticias_-_2019_logo.png"
     },
     {
      "name": "TVP World",
@@ -9764,13 +9499,6 @@
      "logo": "https://i.imgur.com/bTf7A9J.png"
     },
     {
-     "name": "Eurosport 1 Bulgaria",
-     "urls": [
-      "http://213.91.179.28:8000/play/a05y"
-     ],
-     "logo": "https://i.imgur.com/olQJgm7.png"
-    },
-    {
      "name": "RTP (Bolivia)",
      "urls": [
       "https://flash2.xdevel.com/rtptv/rtptv/playlist.m3u8"
@@ -9848,6 +9576,13 @@
      "logo": "https://i.imgur.com/pLobTRW.png"
     },
     {
+     "name": "RTV Nuble",
+     "urls": [
+      "https://tv.arkeo.cl:1936/canalrtv/canalrtv/playlist.m3u8"
+     ],
+     "logo": "https://i.imgur.com/BDKgDZG.png"
+    },
+    {
      "name": "RCN HD2",
      "urls": [
       "http://181.78.14.26:4000/play/a07m/index.m3u8"
@@ -9864,7 +9599,7 @@
     {
      "name": "Animal Planet (Czech Republic)",
      "urls": [
-      "http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8"
+      "http://88.212.7.14/live/animal_hun/index.m3u8"
      ],
      "logo": "https://static.wikia.nocookie.net/logopedia/images/5/5c/Animal_Planet_2018_%28Vertical%29.svg/revision/latest?cb=20190715124953"
     },
@@ -9913,7 +9648,7 @@
     {
      "name": "HGTV (Czech Republic)",
      "urls": [
-      "http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8"
+      "http://88.212.7.14/live/hgtv_hun/index.m3u8"
      ],
      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8e/HGTV_2015_Purple.svg/revision/latest?cb=20170704124303"
     },
@@ -9948,21 +9683,21 @@
     {
      "name": "Spektrum (Czech Republic)",
      "urls": [
-      "http://88.212.15.50/live/test_spektrum/playlist.m3u8"
+      "http://88.212.7.14/live/spektrum_hun/index.m3u8"
      ],
      "logo": "https://i.imgur.com/F5Uosum.png"
     },
     {
      "name": "Spektrum Home (Czech Republic)",
      "urls": [
-      "http://88.212.15.50/live/test_home_hevc/playlist.m3u8"
+      "http://88.212.7.14/live/spektrum_home_hun/index.m3u8"
      ],
      "logo": "https://i.imgur.com/VaVi65F.png"
     },
     {
      "name": "Sport2 HD",
      "urls": [
-      "http://88.212.15.50/live/test_sport_2/playlist.m3u8"
+      "http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8"
      ],
      "logo": "https://i.imgur.com/UxflVoU.png"
     },
@@ -10154,6 +9889,13 @@
       "https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8"
      ],
      "logo": "https://i.imgur.com/pXsZEsR.png"
+    },
+    {
+     "name": "Sony One Hits Comedie",
+     "urls": [
+      "https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8"
+     ],
+     "logo": "https://i.imgur.com/8sHuxxS.png"
     },
     {
      "name": "TV3V",
@@ -10798,13 +10540,6 @@
      "logo": "https://static.wikia.nocookie.net/logopedia/images/7/7e/A_Stars_2022.png/revision/latest/scale-to-width-down/300"
     },
     {
-     "name": "Eurosport 2 Romania",
-     "urls": [
-      "http://89.44.231.73:7000/eurosport2"
-     ],
-     "logo": "https://i.imgur.com/f56dHgR.png"
-    },
-    {
      "name": "Nostalgia TV",
      "urls": [
       "https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8"
@@ -10845,13 +10580,6 @@
       "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8"
      ],
      "logo": "https://shahid.mbc.net/mediaObject/55f69983-5b4b-47c7-9c25-06ed5ad860a4?height=auto&width=512&croppingPoint=&version=1&type=jpeg"
-    },
-    {
-     "name": "Megavision Canal 19",
-     "urls": [
-      "http://45.167.1.138:8000/play/a02b"
-     ],
-     "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Canal_19%27s_logo_%28Second_Era%29_in_2002.png"
     },
     {
      "name": "Megavision Canal 21",
@@ -10959,23 +10687,9 @@
      "logo": "https://i.imgur.com/pj0O5nu.png"
     },
     {
-     "name": "ABC KMGH-TV",
-     "urls": [
-      "https://content.uplynk.com/channel/64ca339f04964a5e961c3207a7771bf1.m3u8"
-     ],
-     "logo": "https://i.imgur.com/pvXZ8DX.png"
-    },
-    {
      "name": "ABC KSTP-TV",
      "urls": [
       "https://amg01942-amg01942c2-stirr-us-10173.playouts.now.amagi.tv/playlist.m3u8"
-     ],
-     "logo": "https://i.imgur.com/pvXZ8DX.png"
-    },
-    {
-     "name": "ABC KXXV",
-     "urls": [
-      "https://content.uplynk.com/channel/9d4e02c9c3544c269d32e6b316792c8f.m3u8"
      ],
      "logo": "https://i.imgur.com/pvXZ8DX.png"
     },
@@ -10985,13 +10699,6 @@
       "https://amg01942-amg01942c3-stirr-us-10196.playouts.now.amagi.tv/playlist.m3u8"
      ],
      "logo": "https://i.imgur.com/ZQ5uRhr.png"
-    },
-    {
-     "name": "ABC WTNH",
-     "urls": [
-      "https://tkx.mp.lura.live/rest/v2/mcp/video/11135425.m3u8?anvack=pDKqMLyG9pVqMkSYRJHWu3XROjAlvR6z&eud=1iqQ+zazzEobWIhmmj6bA8STRJm4HceYQApO7QYBvy9BTps0KI7LuXGD4KK7RLtBTyO8KsbFw40vgX8hrw+xqw=="
-     ],
-     "logo": "https://i.imgur.com/pvXZ8DX.png"
     },
     {
      "name": "ABC WTVQ-DT",
@@ -11050,11 +10757,11 @@
      "logo": "https://i.imgur.com/eUTDIQ2.png"
     },
     {
-     "name": "CBS KZTV",
+     "name": "Business Rockstars",
      "urls": [
-      "https://content.uplynk.com/channel/d1f868588ae5476dadaeff450170a183.m3u8"
+      "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2220"
      ],
-     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/KZTV_logo%2C_introduced_in_2021.svg/960px-KZTV_logo%2C_introduced_in_2021.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+     "logo": "https://i.imgur.com/vfAMWLJ.png"
     },
     {
      "name": "CBS WCBI-TV",
@@ -11076,13 +10783,6 @@
       "https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/cerritos/G0010_002/playlist.m3u8"
      ],
      "logo": "https://i.imgur.com/huCBOIy.png"
-    },
-    {
-     "name": "Cine Sony",
-     "urls": [
-      "http://186.148.196.82:8001/play/a0a4"
-     ],
-     "logo": "https://i.imgur.com/bZWoDTg.png"
     },
     {
      "name": "COStv",
@@ -11120,6 +10820,13 @@
      "logo": "https://i.imgur.com/oNUpXA9.png"
     },
     {
+     "name": "Daystar TV WSLF-LD",
+     "urls": [
+      "https://content.uplynk.com/channel/1992858a34c3423dbdad491d07ae6f75.m3u8"
+     ],
+     "logo": "https://i.imgur.com/uVdKHMG.png"
+    },
+    {
      "name": "Documentary+",
      "urls": [
       "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8"
@@ -11132,13 +10839,6 @@
       "https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8"
      ],
      "logo": "https://i.imgur.com/SFYhgrt.png"
-    },
-    {
-     "name": "EntrepreneurTV",
-     "urls": [
-      "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2506"
-     ],
-     "logo": "https://i.imgur.com/isRfHYZ.png"
     },
     {
      "name": "Fox (United States) KTTV",
@@ -11225,20 +10925,6 @@
      "logo": "https://i.imgur.com/nxY84W5.png"
     },
     {
-     "name": "NBC KRIS-TV",
-     "urls": [
-      "https://content.uplynk.com/channel/e72660594b7a4182982af1690609683d.m3u8"
-     ],
-     "logo": "https://i.imgur.com/nxY84W5.png"
-    },
-    {
-     "name": "NBC KSHB-TV",
-     "urls": [
-      "https://content.uplynk.com/channel/50d0fa1b042945a3a4f550f9b8412c83.m3u8"
-     ],
-     "logo": "https://i.imgur.com/nxY84W5.png"
-    },
-    {
      "name": "NBC KXAS-TV",
      "urls": [
       "https://d368vp0qqzvkid.cloudfront.net/11603/88889706/hls/master.m3u8?ads.xumo_channelId=88889706a&ads.xumo_ifaType=&ads.xumo_providerId=3831&ads.xumo_providerName=NBCNDAL"
@@ -11277,13 +10963,6 @@
      "name": "NBC WNYT",
      "urls": [
       "https://amg01942-amg01942c5-stirr-us-10184.playouts.now.amagi.tv/playlist.m3u8"
-     ],
-     "logo": "https://i.imgur.com/nxY84W5.png"
-    },
-    {
-     "name": "NBC WPTV-TV",
-     "urls": [
-      "https://content.uplynk.com/channel/b02350ef854c4eef8358eead1f59a5cc.m3u8"
      ],
      "logo": "https://i.imgur.com/nxY84W5.png"
     },
@@ -11433,6 +11112,13 @@
       "https://cdn3.wowza.com/5/RXJNMFI3VlVkOEFP/stpete/G0187_003/playlist.m3u8"
      ],
      "logo": "https://i.imgur.com/fl8I3cg.png"
+    },
+    {
+     "name": "TBN Ukraine",
+     "urls": [
+      "https://5d23269b3ec0c.streamlock.net/WEB_Ukraine24/ngrp:Ukraine24.stream-adaptive/playlist.m3u8"
+     ],
+     "logo": "https://i.imgur.com/PhbrGyM.png"
     },
     {
      "name": "TVS Classic Sports",
@@ -11706,20 +11392,6 @@
      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png"
     },
     {
-     "name": "Star Crime (Bulgaria)",
-     "urls": [
-      "http://213.91.179.28:8000/play/a0cs"
-     ],
-     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Star_Crime_2023.svg/960px-Star_Crime_2023.svg.png"
-    },
-    {
-     "name": "Star Life (Bulgaria)",
-     "urls": [
-      "http://213.91.179.28:8000/play/a0cr"
-     ],
-     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Star_Life_2021.svg/960px-Star_Life_2021.svg.png"
-    },
-    {
      "name": "AMC Europe Czech Republic",
      "urls": [
       "http://88.212.7.14/live/test_amc_25p/playlist.m3u8"
@@ -11743,7 +11415,7 @@
     {
      "name": "Film+ (Czech Republic)",
      "urls": [
-      "http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8"
+      "http://88.212.7.14/live/film_plus_hun_atk/index.m3u8"
      ],
      "logo": "https://i.imgur.com/OBYuY3S.png"
     },
@@ -12277,12 +11949,6 @@
      "logo": "https://i.imgur.com/QsFBCWv.png"
     },
     {
-     "name": "Krik-TV",
-     "urls": [
-      "http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8"
-     ]
-    },
-    {
      "name": "9 Plus News",
      "urls": [
       "https://stream.ottlive.co.in/9plusnews/index.m3u8"
@@ -12319,12 +11985,6 @@
      ]
     },
     {
-     "name": "ART (Russia)",
-     "urls": [
-      "http://89.104.114.24:8080/art/index.m3u8"
-     ]
-    },
-    {
      "name": "MBC FM (1080p)",
      "urls": [
       "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8"
@@ -12343,15 +12003,27 @@
      ]
     },
     {
+     "name": "Bloomberg Asia",
+     "urls": [
+      "https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8"
+     ]
+    },
+    {
+     "name": "MBC Jeju (제주 MBC)",
+     "urls": [
+      "https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8"
+     ]
+    },
+    {
      "name": "AXN Black (Poland) (576i)",
      "urls": [
       "http://92.114.85.87:8014/play/a00h/index.m3u8"
      ]
     },
     {
-     "name": "AXN (Brazil) (720p)",
+     "name": "CNN",
      "urls": [
-      "http://170.83.16.50/AXN/index.m3u8"
+      "https://tvsen6.aynaott.com/cnn/index.m3u8"
      ]
     },
     {
@@ -12496,6 +12168,18 @@
      "name": "Xplore",
      "urls": [
       "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00111-hearstmediaprod-xploreintlnl-samsungnl/playlist.m3u8?checkedby:iptvcat.com"
+     ]
+    },
+    {
+     "name": "[巴西]RedeMãoAmiga(720p)",
+     "urls": [
+      "http://streaming03.zas.media:1935/redemaoamiga/redemaoamiga/live.m3u8"
+     ]
+    },
+    {
+     "name": "[俄罗斯联邦]UniverTV(576p)",
+     "urls": [
+      "http://cdn.universmotri.ru/live/mq.sdp/playlist.m3u8"
      ]
     },
     {
@@ -12703,6 +12387,12 @@
      ]
     },
     {
+     "name": "AzstarTV",
+     "urls": [
+      "http://live.livestreamtv.ca/azstar/smil:azstar.smil/playlist.m3u8"
+     ]
+    },
+    {
      "name": "Cali TV (Santiago de Cali | Valle del Cauca) (540p) [Not 24/7]",
      "urls": [
       "https://5ab772334c39c.streamlock.net/live-calitv/calitv1/playlist.m3u8"
@@ -12817,18 +12507,6 @@
      ]
     },
     {
-     "name": "Kecskemeti TV",
-     "urls": [
-      "http://rtmp1.40e.hu:8000/live/ktv.m3u8"
-     ]
-    },
-    {
-     "name": "malta",
-     "urls": [
-      "http://webtvstream.bhtelecom.ba/malta.m3u8"
-     ]
-    },
-    {
      "name": "Motorvisison TVHD",
      "urls": [
       "https://stream.ads.ottera.tv/playlist.m3u8?network_id=535"
@@ -12895,21 +12573,9 @@
      ]
     },
     {
-     "name": "Астрахань 24 +1 [FHD]",
+     "name": "Астрахань.Ru TV",
      "urls": [
-      "http://streaming.astrakhan.ru/astrakhan24/tracks-v1a1/index.m3u8"
-     ]
-    },
-    {
-     "name": "Астрахань 24 HD",
-     "urls": [
-      "https://streaming.astrakhan.ru/astrakhan24/tracks-v1a1/mono.m3u8"
-     ]
-    },
-    {
-     "name": "Астрахань.Ru Sport",
-     "urls": [
-      "http://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v5a1/index.m3u8"
+      "http://streaming.astrakhan.ru/astrakhanrulivehd/tracks-v5a1/index.m3u8"
      ]
     },
     {
@@ -12922,12 +12588,6 @@
      "name": "БСТ (Башкирское спутниковое телевидение)",
      "urls": [
       "https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Дагестан",
-     "urls": [
-      "https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8"
      ]
     },
     {
@@ -12958,6 +12618,12 @@
      "name": "КТК",
      "urls": [
       "http://89.218.30.37/ktklive/live.hq/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "КФУ ТВ",
+     "urls": [
+      "https://cdn.universmotri.ru/live/kfu.sdp/playlist.m3u8"
      ]
     },
     {
@@ -13075,6 +12741,12 @@
      ]
     },
     {
+     "name": "Телплюс ТВ (Астрахань)",
+     "urls": [
+      "http://streaming.astrakhan.ru/telplushd/tracks-v1a1/index.m3u8"
+     ]
+    },
+    {
      "name": "Хузур ТВ",
      "urls": [
       "https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8"
@@ -13189,21 +12861,15 @@
      ]
     },
     {
-     "name": "俄罗斯Astrakhan 24 (Opt-2)",
+     "name": "俄罗斯-UniverTV",
      "urls": [
-      "http://streaming.astrakhan.ru/astrakhan24/index.m3u8"
+      "http://cdn.universmotri.ru/live/hq.sdp/chunklist_w1792531.m3u8"
      ]
     },
     {
      "name": "俄罗斯红星电视台",
      "urls": [
       "https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8"
-     ]
-    },
-    {
-     "name": "俄罗斯联邦 НТС (Севастополь)",
-     "urls": [
-      "https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8"
      ]
     },
     {
@@ -13216,12 +12882,6 @@
      "name": "俄罗斯联邦 С1 (Сургут) [Not 24/7",
      "urls": [
       "https://sitv.ru/hls/stv.m3u8"
-     ]
-    },
-    {
-     "name": "俄罗斯联邦 Телплюс ТВ (Астрахань)",
-     "urls": [
-      "http://streaming.astrakhan.ru/telplushd/playlist.m3u8"
      ]
     },
     {
@@ -13503,7 +13163,7 @@
     {
      "name": "Dijlah TV",
      "urls": [
-      "https://ghaasiflu.online/Dijlah/index.m3u8"
+      "https://ghaasiflu.online/Dijlah/tracks-v1a1/mono.m3u8"
      ]
     },
     {
@@ -13561,6 +13221,12 @@
      ]
     },
     {
+     "name": "RTV MIR",
+     "urls": [
+      "https://rtvmir.info/MIR/index.m3u8"
+     ]
+    },
+    {
      "name": "Shenja TV",
      "urls": [
       "https://t2.tvmak.com/tv/TVSHENJA.m3u8"
@@ -13579,9 +13245,9 @@
      ]
     },
     {
-     "name": "TopEstrada TV",
+     "name": "Turbo Channel",
      "urls": [
-      "http://live.topestrada.com/live/topestrada/playlist.m3u8"
+      "https://t2.tvmak.com/tv/turbochannel.m3u8"
      ]
     },
     {
@@ -13594,6 +13260,12 @@
      "name": "TV Kopliku",
      "urls": [
       "https://t2.tvmak.com/tv/TVKOPLIKU.m3u8"
+     ]
+    },
+    {
+     "name": "TV Pollogu",
+     "urls": [
+      "https://t2.tvmak.com/tv/USKANATETOVE.m3u8"
      ]
     },
     {
@@ -13717,6 +13389,12 @@
      ]
     },
     {
+     "name": "РТРС (576p) [Geo-blocked]",
+     "urls": [
+      "https://parh.rtrs.tv/tv/live/playlist.m3u8"
+     ]
+    },
+    {
      "name": "Cultura PR Catve (720p)",
      "urls": [
       "http://wowza4.catve.com.br:1935/live/livestream/media.m3u8"
@@ -13759,12 +13437,6 @@
      ]
     },
     {
-     "name": "Yeeaah! (720p)",
-     "urls": [
-      "https://srv3.zcast.com.br/yeeaah/yeeaah/playlist.m3u8"
-     ]
-    },
-    {
      "name": "DSTV (614p)",
      "urls": [
       "http://46.249.95.140:8081/hls/data.m3u8"
@@ -13774,6 +13446,12 @@
      "name": "Light Channel (480p)",
      "urls": [
       "https://streamer1.streamhost.org/salive/GMIlcbgM/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Dukh Nivaran (720p) [Not 24/7]",
+     "urls": [
+      "http://cdn12.henico.net:8080/live/dncal/index.m3u8"
      ]
     },
     {
@@ -13915,6 +13593,12 @@
      ]
     },
     {
+     "name": "Afrobeats (720p)",
+     "urls": [
+      "https://stream.ecable.tv/afrobeats/index.m3u8"
+     ]
+    },
+    {
      "name": "88 Stereo (486p)",
      "urls": [
       "http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8"
@@ -13966,12 +13650,6 @@
      "name": "Reload (720p)",
      "urls": [
       "http://web.onair-radio.eu:1935/video/video/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Sigma (576p)",
-     "urls": [
-      "https://sl2.sigmatv.com/hls/live.m3u8"
      ]
     },
     {
@@ -14080,6 +13758,12 @@
      "name": "TV7 Colmar (576p)",
      "urls": [
       "http://tv7.hdr-tv.com:1935/live/tv7/livestream/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "1TV (240p)",
+     "urls": [
+      "https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8"
      ]
     },
     {
@@ -14449,12 +14133,6 @@
      ]
     },
     {
-     "name": "RCG TV (1080p)",
-     "urls": [
-      "https://video1.getstreamhosting.com:1936/8172/8172/playlist.m3u8"
-     ]
-    },
-    {
      "name": "TVMÁS (XHGV-TDT) (360p)",
      "urls": [
       "https://5ca9af4645e15.streamlock.net/rtv/videortv/playlist.m3u8"
@@ -14506,6 +14184,12 @@
      "name": "Dunya News (360p) [Not 24/7]",
      "urls": [
       "http://imob.dunyanews.tv/live/_definst_/dunyalive_1/chunklist_w1239250459.m3u8"
+     ]
+    },
+    {
+     "name": "Zindagi TV (576p) [Not 24/7]",
+     "urls": [
+      "https://5ad386ff92705.streamlock.net/live_transcoder/ngrp:zindagitv.stream_all/chunklist.m3u8"
      ]
     },
     {
@@ -14587,9 +14271,9 @@
      ]
     },
     {
-     "name": "Астрахань.Ru TV (1080p)",
+     "name": "Univer TV (1080p)",
      "urls": [
-      "https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8"
+      "https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8"
      ]
     },
     {
@@ -14644,12 +14328,6 @@
      "name": "НТМ (Народное телевидение Мордовии) (720p)",
      "urls": [
       "https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Тамыр (576p)",
-     "urls": [
-      "https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8"
      ]
     },
     {
@@ -14743,6 +14421,12 @@
      ]
     },
     {
+     "name": "Cadena Elite (720p) [Not 24/7]",
+     "urls": [
+      "https://cloudvideo.servers10.com:8081/8004/index.m3u8"
+     ]
+    },
+    {
      "name": "Canal 4 Mancha Centro (720p) [Not 24/7]",
      "urls": [
       "https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8"
@@ -14764,6 +14448,12 @@
      "name": "Diez TV (1080p)",
      "urls": [
       "https://streaming.cloud.innovasur.es/mmj/index.m3u8"
+     ]
+    },
+    {
+     "name": "Imás TV (1080p) [Not 24/7]",
+     "urls": [
+      "https://secure3.todostreaming.es/live/imastv-livestream.m3u8"
      ]
     },
     {
@@ -14851,6 +14541,12 @@
      ]
     },
     {
+     "name": "TV Den (576p) [Not 24/7]",
+     "urls": [
+      "http://canli.tvden.com.tr/hls/live.m3u8"
+     ]
+    },
+    {
      "name": "Altyn Asyr (406p) [Not 24/7]",
      "urls": [
       "http://217.174.225.146/legacyhls/ch001_720/index.m3u8"
@@ -14884,12 +14580,6 @@
      "name": "Simon (576p) [Not 24/7]",
      "urls": [
       "https://hls.simon.ua/live-HD/live/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Глас (576p)",
-     "urls": [
-      "http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8"
      ]
     },
     {
@@ -15157,12 +14847,6 @@
      ]
     },
     {
-     "name": "KhmerTV (1080p) [Not 24/7]",
-     "urls": [
-      "https://livefta.malimarcdn.com/ftaedge00/khmertv2020.stream/playlist.m3u8"
-     ]
-    },
-    {
      "name": "Lao Net TV (720p)",
      "urls": [
       "https://livefta.malimarcdn.com/ftaedge00/laonet.sdp/playlist.m3u8"
@@ -15375,21 +15059,15 @@
      ]
     },
     {
-     "name": "Love Nature",
-     "urls": [
-      "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8"
-     ]
-    },
-    {
      "name": "NTD TV West",
      "urls": [
       "https://ntd02.akamaized.net/HD-LA/index.m3u8"
      ]
     },
     {
-     "name": "QTV-5",
+     "name": "QTV-2",
      "urls": [
-      "http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8"
+      "http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8"
      ]
     },
     {
@@ -15438,18 +15116,6 @@
      "name": "QTV-3",
      "urls": [
       "http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8"
-     ]
-    },
-    {
-     "name": "QTV-4",
-     "urls": [
-      "http://video10.qtv.com.cn/drm/qtv4at/manifest.m3u8"
-     ]
-    },
-    {
-     "name": "QTV-6",
-     "urls": [
-      "http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8"
      ]
     },
     {
@@ -15553,5 +15219,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "主推版 · 点播 80 源 · 直播 2241 台 · 更新于 2026-12-07"
+ "notice": "主推版 · 点播 80 源 · 直播 2186 台 · 更新于 2026-12-08"
 }
