@@ -1,7 +1,7 @@
 {
  "urls": [
   {
-   "name": "★ 全都有 · 点播80源+直播2241台",
+   "name": "★ 全都有 · 点播80源+直播2186台",
    "url": "https://wjb9219.github.io/iptv/vod_all.json"
   },
   {
@@ -9,11 +9,11 @@
    "url": "https://wjb9219.github.io/iptv/vod_core.json"
   },
   {
-   "name": "点播完整 587 源",
+   "name": "点播完整 582 源",
    "url": "https://wjb9219.github.io/iptv/vod_full.json"
   },
   {
-   "name": "全量版 · 点播587源+直播2241台",
+   "name": "全量版 · 点播582源+直播2186台",
    "url": "https://wjb9219.github.io/iptv/vod_all_full.json"
   }
  ]
