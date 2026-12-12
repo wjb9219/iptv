@@ -583,6 +583,19 @@
    "filterable": 1
   },
   {
+   "key": "sa99f7b0bc",
+   "name": "🎶明星┃MV",
+   "type": 1,
+   "api": "https://mv.wogg.link/mv/vod",
+   "style": {
+    "type": "oval"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "filterable": 1
+  },
+  {
    "key": "sa90fe9f91",
    "name": "优质 | 采集",
    "type": 1,
@@ -760,6 +773,16 @@
    "type": 3,
    "api": "https://szyyds.cn/js/6F02.js",
    "ext": "https://szyyds.cn/js/3c16.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "s7dac8dd2d",
+   "name": "优酷视频",
+   "type": 3,
+   "api": "https://szyyds.cn/js/6F02.js",
+   "ext": "https://szyyds.cn/js/8aae.js",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -1062,29 +1085,6 @@
    "name": "金牌[js]",
    "type": 3,
    "api": "https://clun.top/js/金牌影视.js",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "sd92663cee",
-   "name": "apple[js]",
-   "type": 3,
-   "api": "https://clun.top/js/apple.js",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "sdd842c556",
-   "name": "聚合短剧[js]",
-   "type": 3,
-   "api": "https://clun.top/js/聚合短剧.js",
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "changeable": 1,
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -15194,5 +15194,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "主推版 · 点播 80 源 · 直播 2186 台 · 更新于 2026-12-12"
+ "notice": "主推版 · 点播 80 源 · 直播 2186 台 · 更新于 2026-12-13"
 }
