@@ -540,11 +540,11 @@
    "filterable": 1
   },
   {
-   "key": "sabc729aff",
-   "name": "🫛┃蔬菜┃APP",
+   "key": "s4f54a2df0",
+   "name": "🥇️┃金牌┃影视",
    "type": 3,
-   "api": "csp_AppGet",
-   "ext": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt|88689667dce61725",
+   "api": "csp_Jpys",
+   "ext": "https://m.vv3nwjk.com",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -559,6 +559,17 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
+  },
+  {
+   "key": "sf40fce74c",
+   "name": "🏭┃厂长┃影视",
+   "type": 3,
+   "playerType": "2",
+   "api": "csp_Czsapp",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://www.4kcz.com"
   },
   {
    "key": "s4b4210088",
@@ -735,6 +746,20 @@
    "filterable": 1
   },
   {
+   "key": "s4ae848877",
+   "name": "CNTV低分辨",
+   "type": 1,
+   "api": "http://zhangqun1818.serv00.net/cctv.php",
+   "style": {
+    "type": "rect",
+    "ratio": 1.33
+   },
+   "changeable": 1,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
    "key": "s7ff7b5cbd",
    "name": "高清电影[py]",
    "type": 3,
@@ -764,6 +789,16 @@
    "ext": "https://raw.liucn.cc/box/libs/tv/zb.json"
   },
   {
+   "key": "s0835be853",
+   "name": "爱奇艺",
+   "type": 3,
+   "api": "https://szyyds.cn/js/6F02.js",
+   "ext": "https://szyyds.cn/js/3c16.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
    "key": "s7dac8dd2d",
    "name": "优酷视频",
    "type": 3,
@@ -779,6 +814,16 @@
    "type": 3,
    "api": "https://szyyds.cn/js/6F02.js",
    "ext": "https://szyyds.cn/js/7294.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "s7440d3b56",
+   "name": "芒果TV",
+   "type": 3,
+   "api": "https://szyyds.cn/js/6F02.js",
+   "ext": "https://szyyds.cn/js/930ec.js",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -1045,47 +1090,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s76e1b0ad7",
-   "name": "荐片[js]",
-   "type": 3,
-   "api": "https://clun.top/js/荐片.js",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s6f318fec5",
-   "name": "金牌[js]",
-   "type": 3,
-   "api": "https://clun.top/js/金牌影视.js",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "sd92663cee",
-   "name": "apple[js]",
-   "type": 3,
-   "api": "https://clun.top/js/apple.js",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "sdd842c556",
-   "name": "聚合短剧[js]",
-   "type": 3,
-   "api": "https://clun.top/js/聚合短剧.js",
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "changeable": 1,
-   "searchable": 1,
-   "quickSearch": 1,
    "filterable": 1
   }
  ],
@@ -15193,5 +15197,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "主推版 · 点播 80 源 · 直播 2186 台 · 更新于 2026-12-15"
+ "notice": "主推版 · 点播 80 源 · 直播 2186 台 · 更新于 2026-12-16"
 }
