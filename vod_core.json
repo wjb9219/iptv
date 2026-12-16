@@ -213,18 +213,34 @@
    "type": 1,
    "api": "https://360zy.com/api.php/provide/vod/",
    "searchable": 1,
-   "changeable": 1,
    "quickSearch": 1,
    "filterable": 1
   },
   {
-   "key": "sd165ceddd",
+   "key": "s4e215e01e",
+   "name": "量子 | 采集",
+   "type": 1,
+   "api": "https://lzzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "s6f992f072",
+   "name": "非凡 | 采集",
+   "type": 1,
+   "api": "http://api.ffzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "s60b7b4341",
    "name": "无尽 | 采集",
    "type": 1,
-   "api": "https://api.wujinapi.net/api.php/provide/vod/",
-   "quickSearch": 1,
+   "api": "https://api.wujinapi.me/api.php/provide/vod/",
    "searchable": 1,
-   "changeable": 1,
+   "quickSearch": 1,
    "filterable": 1
   },
   {
@@ -232,52 +248,72 @@
    "name": "金鹰 | 采集",
    "type": 1,
    "api": "https://jyzyapi.com/api.php/provide/vod/",
-   "quickSearch": 1,
    "searchable": 1,
-   "changeable": 1,
+   "quickSearch": 1,
    "filterable": 1
   },
   {
-   "key": "s60b7b4341",
-   "name": "❤无尽资源",
+   "key": "s6446d398b",
+   "name": "速播 | 采集",
    "type": 1,
-   "api": "https://api.wujinapi.me/api.php/provide/vod/",
+   "api": "https://subocj.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
-   "playerType": 2,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "科幻片",
-    "恐怖片",
-    "爱情片",
-    "剧情片",
-    "战争片",
-    "纪录片",
-    "邵氏电影",
-    "国产剧",
-    "欧美剧",
-    "犯罪片",
-    "香港剧",
-    "韩国剧",
-    "台湾剧",
-    "日本剧",
-    "海外剧",
-    "其他片",
-    "悬疑片",
-    "奇幻片",
-    "动画片",
-    "国产动漫",
-    "日本动漫",
-    "欧美动漫",
-    "港台动漫",
-    "海外动漫",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "欧美综艺"
-   ]
+   "filterable": 1
+  },
+  {
+   "key": "sdc1822c94",
+   "name": "暴风 | 采集",
+   "type": 1,
+   "api": "https://apibfzy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "s6cd5fc833",
+   "name": "巨量 | 采集",
+   "type": 1,
+   "api": "https://api.juliang.live/api/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "s33be6a22a",
+   "name": "最大 | 采集",
+   "type": 1,
+   "api": "https://api.zuidapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "s97e15ef44",
+   "name": "极速 | 采集",
+   "type": 1,
+   "api": "https://jszyapicj.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "s9d6506182",
+   "name": "牛牛 | 采集",
+   "type": 1,
+   "api": "https://api.niuniuzy.me/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "sb9ac729bf",
+   "name": "鸭鸭 | 采集",
+   "type": 1,
+   "api": "https://cj.yayazy.net/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
   },
   {
    "key": "s2e0eb94f5",
@@ -500,6 +536,17 @@
    "filterable": 1
   },
   {
+   "key": "sefe37043f",
+   "name": "🏂奥特┃直连",
+   "type": 3,
+   "api": "csp_Auete",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": "https://haozhansou.com/",
+   "filterable": 1
+  },
+  {
    "key": "sd0ee52b98",
    "name": "🗽┃六九┃美剧",
    "type": 3,
@@ -583,17 +630,6 @@
    "jar": "https://jihulab.com/zhulr7765/tvbox/-/raw/main/jar/spider.jar"
   },
   {
-   "key": "sefe37043f",
-   "name": "🏂奥特┃直连",
-   "type": 3,
-   "api": "csp_Auete",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "ext": "https://haozhansou.com/",
-   "filterable": 1
-  },
-  {
    "key": "s455e496be",
    "name": "💕速看100[V2]",
    "type": 3,
@@ -621,9 +657,8 @@
    "name": "优质 | 采集",
    "type": 1,
    "api": "https://api.yyzy-tv.vip/inc/apijson.php",
-   "quickSearch": 1,
    "searchable": 1,
-   "changeable": 1,
+   "quickSearch": 1,
    "filterable": 1
   },
   {
@@ -764,6 +799,7 @@
    "name": "高清电影[py]",
    "type": 3,
    "api": "https://clun.top/py/高清电影.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -852,26 +888,27 @@
    "name": "短剧[py]",
    "type": 3,
    "api": "https://clun.top/py/shortfilm.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1
+   "filterable": 1
   },
   {
    "key": "s2b88a5420",
    "name": "枫叶[py]",
    "type": 3,
    "api": "https://clun.top/py/maple.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
+   "filterable": 1
   },
   {
    "key": "s97b2e341d",
    "name": "剧踪[py]",
    "type": 3,
    "api": "https://clun.top/py/juzong.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -881,6 +918,7 @@
    "name": "红果[py]",
    "type": 3,
    "api": "https://clun.top/py/hongguo.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -890,16 +928,17 @@
    "name": "瓜子[py]",
    "type": 3,
    "api": "https://clun.top/py/guazi.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
+   "filterable": 1
   },
   {
    "key": "s7eca48a86",
    "name": "片库[py]",
    "type": 3,
    "api": "https://clun.top/py/pianku4k.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -909,6 +948,7 @@
    "name": "华视[py]",
    "type": 3,
    "api": "https://clun.top/py/huavod.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -918,6 +958,7 @@
    "name": "如意[py]",
    "type": 3,
    "api": "https://clun.top/py/ruyishipin.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -927,6 +968,7 @@
    "name": "酷客[py]",
    "type": 3,
    "api": "https://clun.top/py/8kvod.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -936,6 +978,17 @@
    "name": "河豚[py]",
    "type": 3,
    "api": "https://clun.top/py/pufferfish.py",
+   "ext": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "s068d3a0bf",
+   "name": "蛋蛋[py]",
+   "type": 3,
+   "api": "https://clun.top/py/ddmf.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -945,6 +998,7 @@
    "name": "PPnix[py]",
    "type": 3,
    "api": "https://clun.top/py/ppnix.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -954,6 +1008,7 @@
    "name": "LIBVIO[py]",
    "type": 3,
    "api": "https://clun.top/py/libvio.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -963,6 +1018,7 @@
    "name": "歪比巴卜[py]",
    "type": 3,
    "api": "https://clun.top/py/wbbb.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -972,6 +1028,7 @@
    "name": "可可追剧[py]",
    "type": 3,
    "api": "https://clun.top/py/kkys.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -981,6 +1038,7 @@
    "name": "布布追剧[py]",
    "type": 3,
    "api": "https://clun.top/py/bubuzhuiju.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -990,106 +1048,19 @@
    "name": "袋鼠影视[py]",
    "type": 3,
    "api": "https://clun.top/py/dsystv.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "see3c95905",
-   "name": "影视天堂[py]",
-   "type": 3,
-   "api": "https://clun.top/py/ysttv.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "sb09b3894d",
-   "name": "雪落影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/xlys.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
+   "filterable": 1
   },
   {
    "key": "s5eb23d024",
    "name": "山楂影视[py]",
    "type": 3,
    "api": "https://clun.top/py/shanzha.py",
+   "ext": "",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "s6facd7c02",
-   "name": "奇优影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/qiyoudy.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s455a32512",
-   "name": "蛋挞影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/dantatv.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s94fdbbf4b",
-   "name": "阳光影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/yangguang.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "sf0fa6462b",
-   "name": "骚火影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/saohuo.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s0b8fe0aed",
-   "name": "多多影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/duoduo.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s4ea72bcbe",
-   "name": "欧乐影院[py]",
-   "type": 3,
-   "api": "https://clun.top/py/oule.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s8f652d511",
-   "name": "剧OK[py]",
-   "type": 3,
-   "api": "https://clun.top/py/juok3.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
    "filterable": 1
   }
  ],
@@ -1108,5 +1079,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "共 80 个点播源 · 更新于 2026-12-16"
+ "notice": "共 80 个点播源 · 更新于 2026-12-17"
 }
