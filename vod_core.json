@@ -280,6 +280,15 @@
    "filterable": 1
   },
   {
+   "key": "s33be6a22a",
+   "name": "最大 | 采集",
+   "type": 1,
+   "api": "https://api.zuidapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
    "key": "s97e15ef44",
    "name": "极速 | 采集",
    "type": 1,
@@ -416,6 +425,18 @@
    "quickSearch": 1,
    "changeable": 1,
    "ext": "https://auete.pro/",
+   "filterable": 1
+  },
+  {
+   "key": "s1773d8a34",
+   "name": "🕵┃忍者┃影视",
+   "type": 3,
+   "playerType": "2",
+   "api": "csp_AppRZ",
+   "ext": "http://rzys.xyz/",
+   "jar": "./libs/jar/Panda.jar",
+   "searchable": 1,
+   "quickSearch": 1,
    "filterable": 1
   },
   {
@@ -639,6 +660,51 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
+  },
+  {
+   "key": "sc396281d8",
+   "name": "❤卧龙资源",
+   "type": 1,
+   "api": "https://collect.wolongzyw.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "playUrl": "",
+   "playerType": 2,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "科幻片",
+    "恐怖片",
+    "爱情片",
+    "剧情片",
+    "战争片",
+    "记录片",
+    "动画电影",
+    "国产剧",
+    "欧美剧",
+    "犯罪片",
+    "香港剧",
+    "韩国剧",
+    "泰剧",
+    "台湾剧",
+    "日剧",
+    "海外剧",
+    "其他片",
+    "悬疑片",
+    "奇幻片",
+    "动画片",
+    "体育赛事",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺"
+   ]
   },
   {
    "key": "s463af04eb",
@@ -996,36 +1062,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
-  },
-  {
-   "key": "s6facd7c02",
-   "name": "奇优影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/qiyoudy.py",
-   "ext": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s94fdbbf4b",
-   "name": "阳光影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/yangguang.py",
-   "ext": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "sf0fa6462b",
-   "name": "骚火影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/saohuo.py",
-   "ext": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
   }
  ],
  "lives": [],
@@ -1043,5 +1079,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "共 80 个点播源 · 更新于 2026-12-18"
+ "notice": "共 80 个点播源 · 更新于 2026-12-19"
 }
