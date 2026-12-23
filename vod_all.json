@@ -450,18 +450,6 @@
    "ext": "https://myd666.tv/lvdou_api.php/v1.vod"
   },
   {
-   "key": "s171e665c9",
-   "name": "💡┃亮亮┃APP",
-   "type": 3,
-   "api": "csp_AppYsV2",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "jar": "./libs/jar/c.jar",
-   "ext": "http://xiutan.shiyifacai.com/zuoan/api.php/app/",
-   "filterable": 1
-  },
-  {
    "key": "s45430e317",
    "name": "🏭厂长",
    "type": 3,
@@ -521,17 +509,6 @@
    "changeable": 0,
    "quickSearch": 1,
    "ext": "https://www.czzy66.com/",
-   "filterable": 1
-  },
-  {
-   "key": "sefe37043f",
-   "name": "🏂奥特┃直连",
-   "type": 3,
-   "api": "csp_Auete",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "ext": "https://haozhansou.com/",
    "filterable": 1
   },
   {
@@ -616,6 +593,17 @@
    "filterable": 1,
    "ext": "http://app.95189371.cn/ciyuancheng.php/v6/",
    "jar": "https://jihulab.com/zhulr7765/tvbox/-/raw/main/jar/spider.jar"
+  },
+  {
+   "key": "sefe37043f",
+   "name": "🏂奥特┃直连",
+   "type": 3,
+   "api": "csp_Auete",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": "https://haozhansou.com/",
+   "filterable": 1
   },
   {
    "key": "s455e496be",
@@ -863,16 +851,6 @@
    "filterable": 1
   },
   {
-   "key": "s7dac8dd2d",
-   "name": "优酷视频",
-   "type": 3,
-   "api": "https://szyyds.cn/js/6F02.js",
-   "ext": "https://szyyds.cn/js/8aae.js",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "s1b2c68b80",
    "name": "腾讯视频",
    "type": 3,
@@ -1086,6 +1064,26 @@
    "name": "山楂影视[py]",
    "type": 3,
    "api": "https://clun.top/py/shanzha.py",
+   "ext": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "s6facd7c02",
+   "name": "奇优影视[py]",
+   "type": 3,
+   "api": "https://clun.top/py/qiyoudy.py",
+   "ext": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "s94fdbbf4b",
+   "name": "阳光影视[py]",
+   "type": 3,
+   "api": "https://clun.top/py/yangguang.py",
    "ext": "",
    "searchable": 1,
    "quickSearch": 1,
@@ -15294,5 +15292,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "主推版 · 点播 80 源 · 直播 2204 台 · 更新于 2026-12-23"
+ "notice": "主推版 · 点播 80 源 · 直播 2204 台 · 更新于 2026-12-24"
 }
