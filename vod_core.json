@@ -199,6 +199,15 @@
    "quickSearch": 1
   },
   {
+   "key": "se1a8c012d",
+   "name": "红牛资源(切)",
+   "type": 1,
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
    "key": "s5d21a32c1",
    "name": "光速资源(切)",
    "type": 1,
@@ -490,16 +499,6 @@
    "filterable": 1
   },
   {
-   "key": "sa5e96301f",
-   "name": "影视工厂(XBiu)",
-   "type": 3,
-   "api": "csp_XBiu",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": "https://www.ysgc.fun/vodtype/{cateId}-{catePg}.html"
-  },
-  {
    "key": "sfa45616f3",
    "name": "🏭️厂长┃直连",
    "type": 3,
@@ -678,6 +677,15 @@
    "filterable": 1
   },
   {
+   "key": "s4d8a14ee8",
+   "name": "艾旦 | 采集",
+   "type": 1,
+   "api": "https://www.lovedan.net/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
    "key": "sc396281d8",
    "name": "❤卧龙资源",
    "type": 1,
@@ -846,6 +854,16 @@
    "type": 3,
    "api": "https://szyyds.cn/js/6F02.js",
    "ext": "https://szyyds.cn/js/3c16.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "s7dac8dd2d",
+   "name": "优酷视频",
+   "type": 3,
+   "api": "https://szyyds.cn/js/6F02.js",
+   "ext": "https://szyyds.cn/js/8aae.js",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -1068,26 +1086,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
-  },
-  {
-   "key": "s6facd7c02",
-   "name": "奇优影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/qiyoudy.py",
-   "ext": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s94fdbbf4b",
-   "name": "阳光影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/yangguang.py",
-   "ext": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
   }
  ],
  "lives": [],
@@ -1105,5 +1103,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "共 80 个点播源 · 更新于 2026-12-24"
+ "notice": "共 80 个点播源 · 更新于 2026-12-25"
 }
