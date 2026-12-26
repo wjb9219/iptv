@@ -490,6 +490,16 @@
    "filterable": 1
   },
   {
+   "key": "sa5e96301f",
+   "name": "影视工厂(XBiu)",
+   "type": 3,
+   "api": "csp_XBiu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "ext": "https://www.ysgc.fun/vodtype/{cateId}-{catePg}.html"
+  },
+  {
    "key": "sfa45616f3",
    "name": "🏭️厂长┃直连",
    "type": 3,
@@ -831,11 +841,11 @@
    "ext": "https://raw.liucn.cc/box/libs/tv/zb.json"
   },
   {
-   "key": "s0835be853",
-   "name": "爱奇艺",
+   "key": "s7dac8dd2d",
+   "name": "优酷视频",
    "type": 3,
    "api": "https://szyyds.cn/js/6F02.js",
-   "ext": "https://szyyds.cn/js/3c16.js",
+   "ext": "https://szyyds.cn/js/8aae.js",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -1078,16 +1088,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
-  },
-  {
-   "key": "sf0fa6462b",
-   "name": "骚火影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/saohuo.py",
-   "ext": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
   }
  ],
  "lives": [],
@@ -1105,5 +1105,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "共 80 个点播源 · 更新于 2026-12-26"
+ "notice": "共 80 个点播源 · 更新于 2026-12-27"
 }
