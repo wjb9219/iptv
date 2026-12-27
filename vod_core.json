@@ -391,18 +391,6 @@
    "hide": 1
   },
   {
-   "key": "s5d33df9ce",
-   "name": "🍊┃在线┃外剧",
-   "type": 3,
-   "api": "csp_Zxzj",
-   "timeout": 15,
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "ext": "https://www.zxzjhd.com/",
-   "filterable": 1
-  },
-  {
    "key": "s0739d682c",
    "name": "📔┃厂长┃不卡",
    "type": 3,
@@ -450,34 +438,14 @@
    "ext": "https://myd666.tv/lvdou_api.php/v1.vod"
   },
   {
-   "key": "s45430e317",
-   "name": "🏭厂长",
+   "key": "s5c88caa53",
+   "name": "厂长 • 影视",
    "type": 3,
    "api": "csp_Czsapp",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 0,
-   "ext": "https://www.czzy55.com/"
-  },
-  {
-   "key": "sde517bd99",
-   "name": "🧲新6V",
-   "type": 3,
-   "api": "csp_SixV",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": "http://www.xb6v.com/"
-  },
-  {
-   "key": "s4c1bd34b3",
-   "name": "🧲新6V·2",
-   "type": 3,
-   "api": "csp_New6v",
-   "searchable": 1,
-   "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://www.xb6v.com"
+   "ext": "https://cz01.vip"
   },
   {
    "key": "sb34793dc6",
@@ -512,6 +480,17 @@
    "filterable": 1
   },
   {
+   "key": "sefe37043f",
+   "name": "🏂奥特┃直连",
+   "type": 3,
+   "api": "csp_Auete",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": "https://haozhansou.com/",
+   "filterable": 1
+  },
+  {
    "key": "sd0ee52b98",
    "name": "🗽┃六九┃美剧",
    "type": 3,
@@ -522,14 +501,14 @@
    "ext": "https://www.69mj.com/xgapp.php/v2/"
   },
   {
-   "key": "s772a35931",
-   "name": "🔷LibVio",
+   "key": "s0ab73248f",
+   "name": "骚火 • 影视",
    "type": 3,
-   "api": "csp_Libvio",
+   "api": "csp_SaoHuo",
+   "ext": "https://shdy5.us",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://www.libvio.pw/"
+   "filterable": 1
   },
   {
    "key": "sa6a95486c",
@@ -562,17 +541,6 @@
    "filterable": 1
   },
   {
-   "key": "s0ab73248f",
-   "name": "🔥┃火火┃影视",
-   "type": 3,
-   "api": "csp_SaoHuo",
-   "playerType": 2,
-   "ext": "https://shdy5.us",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "sf40fce74c",
    "name": "🏭┃厂长┃影视",
    "type": 3,
@@ -593,17 +561,6 @@
    "filterable": 1,
    "ext": "http://app.95189371.cn/ciyuancheng.php/v6/",
    "jar": "https://jihulab.com/zhulr7765/tvbox/-/raw/main/jar/spider.jar"
-  },
-  {
-   "key": "sefe37043f",
-   "name": "🏂奥特┃直连",
-   "type": 3,
-   "api": "csp_Auete",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "ext": "https://haozhansou.com/",
-   "filterable": 1
   },
   {
    "key": "s455e496be",
@@ -839,6 +796,16 @@
    "quickSearch": 1,
    "filterable": 0,
    "ext": "https://raw.liucn.cc/box/libs/tv/zb.json"
+  },
+  {
+   "key": "s0835be853",
+   "name": "爱奇艺",
+   "type": 3,
+   "api": "https://szyyds.cn/js/6F02.js",
+   "ext": "https://szyyds.cn/js/3c16.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
   },
   {
    "key": "s7dac8dd2d",
@@ -1088,6 +1055,36 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
+  },
+  {
+   "key": "sf0fa6462b",
+   "name": "骚火影视[py]",
+   "type": 3,
+   "api": "https://clun.top/py/saohuo.py",
+   "ext": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "s0b8fe0aed",
+   "name": "多多影视[py]",
+   "type": 3,
+   "api": "https://clun.top/py/duoduo.py",
+   "ext": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "s4ea72bcbe",
+   "name": "欧乐影院[py]",
+   "type": 3,
+   "api": "https://clun.top/py/oule.py",
+   "ext": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
   }
  ],
  "lives": [],
@@ -1105,5 +1102,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "共 80 个点播源 · 更新于 2026-12-27"
+ "notice": "共 80 个点播源 · 更新于 2026-12-28"
 }
