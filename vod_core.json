@@ -199,6 +199,15 @@
    "quickSearch": 1
   },
   {
+   "key": "se1a8c012d",
+   "name": "红牛资源(切)",
+   "type": 1,
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
    "key": "s5d21a32c1",
    "name": "光速资源(切)",
    "type": 1,
@@ -355,6 +364,52 @@
    ]
   },
   {
+   "key": "sea9c9491b",
+   "name": "❤闪电资源",
+   "type": 1,
+   "api": "https://sdzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "playUrl": "",
+   "playerType": 2,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "科幻片",
+    "恐怖片",
+    "爱情片",
+    "悬疑片",
+    "剧情片",
+    "战争片",
+    "纪录片",
+    "动画电影",
+    "国产剧",
+    "欧美剧",
+    "犯罪片",
+    "港剧",
+    "韩剧",
+    "泰剧",
+    "台剧",
+    "日剧",
+    "海外剧",
+    "其他片",
+    "悬疑片",
+    "奇幻片",
+    "动画片",
+    "体育赛事",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺"
+   ]
+  },
+  {
    "key": "sc5d9dbc17",
    "name": "🍀┃天堂┃资源",
    "type": 1,
@@ -460,6 +515,16 @@
    "ext": "https://cz01.vip"
   },
   {
+   "key": "s4d7f30e9f",
+   "name": "枫叶 • 影视",
+   "type": 3,
+   "api": "csp_FengYe",
+   "ext": "https://www.vip1949.com/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
    "key": "s4da95411f",
    "name": "🧲美剧天堂",
    "type": 3,
@@ -531,6 +596,16 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
+  },
+  {
+   "key": "sa6a95486c",
+   "name": "👾Ikanbot",
+   "type": 3,
+   "api": "csp_Ikanbot",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://www2.ikanbot.com"
   },
   {
    "key": "s5d3b52e72",
@@ -623,19 +698,6 @@
     "短剧"
    ],
    "quickSearch": 1
-  },
-  {
-   "key": "sa99f7b0bc",
-   "name": "🎶明星┃MV",
-   "type": 1,
-   "api": "https://mv.wogg.link/mv/vod",
-   "style": {
-    "type": "oval"
-   },
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "filterable": 1
   },
   {
    "key": "sa90fe9f91",
@@ -820,11 +882,31 @@
    "filterable": 1
   },
   {
+   "key": "s7dac8dd2d",
+   "name": "优酷视频",
+   "type": 3,
+   "api": "https://szyyds.cn/js/6F02.js",
+   "ext": "https://szyyds.cn/js/8aae.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
    "key": "s1b2c68b80",
    "name": "腾讯视频",
    "type": 3,
    "api": "https://szyyds.cn/js/6F02.js",
    "ext": "https://szyyds.cn/js/7294.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "s7440d3b56",
+   "name": "芒果TV",
+   "type": 3,
+   "api": "https://szyyds.cn/js/6F02.js",
+   "ext": "https://szyyds.cn/js/930ec.js",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -939,6 +1021,16 @@
    "filterable": 1
   },
   {
+   "key": "sca69953b1",
+   "name": "河豚[py]",
+   "type": 3,
+   "api": "https://clun.top/py/pufferfish.py",
+   "ext": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
    "key": "s068d3a0bf",
    "name": "蛋蛋[py]",
    "type": 3,
@@ -1019,68 +1111,11 @@
    "filterable": 1
   },
   {
-   "key": "s94fdbbf4b",
-   "name": "阳光影视[py]",
+   "key": "s6facd7c02",
+   "name": "奇优影视[py]",
    "type": 3,
-   "api": "https://clun.top/py/yangguang.py",
+   "api": "https://clun.top/py/qiyoudy.py",
    "ext": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "sf0fa6462b",
-   "name": "骚火影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/saohuo.py",
-   "ext": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s0b8fe0aed",
-   "name": "多多影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/duoduo.py",
-   "ext": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s4ea72bcbe",
-   "name": "欧乐影院[py]",
-   "type": 3,
-   "api": "https://clun.top/py/oule.py",
-   "ext": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s76e1b0ad7",
-   "name": "荐片[js]",
-   "type": 3,
-   "api": "https://clun.top/js/荐片.js",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s6f318fec5",
-   "name": "金牌[js]",
-   "type": 3,
-   "api": "https://clun.top/js/金牌影视.js",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "sd92663cee",
-   "name": "apple[js]",
-   "type": 3,
-   "api": "https://clun.top/js/apple.js",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -1101,5 +1136,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "共 80 个点播源 · 更新于 2026-12-29"
+ "notice": "共 80 个点播源 · 更新于 2026-12-30"
 }
