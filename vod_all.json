@@ -199,15 +199,6 @@
    "quickSearch": 1
   },
   {
-   "key": "se1a8c012d",
-   "name": "红牛资源(切)",
-   "type": 1,
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "s5d21a32c1",
    "name": "光速资源(切)",
    "type": 1,
@@ -521,17 +512,6 @@
    "filterable": 1
   },
   {
-   "key": "sefe37043f",
-   "name": "🏂奥特┃直连",
-   "type": 3,
-   "api": "csp_Auete",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "ext": "https://haozhansou.com/",
-   "filterable": 1
-  },
-  {
    "key": "sd0ee52b98",
    "name": "🗽┃六九┃美剧",
    "type": 3,
@@ -604,6 +584,17 @@
    "jar": "https://jihulab.com/zhulr7765/tvbox/-/raw/main/jar/spider.jar"
   },
   {
+   "key": "sefe37043f",
+   "name": "🏂奥特┃直连",
+   "type": 3,
+   "api": "csp_Auete",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": "https://haozhansou.com/",
+   "filterable": 1
+  },
+  {
    "key": "s455e496be",
    "name": "💕速看100[V2]",
    "type": 3,
@@ -654,6 +645,19 @@
    "quickSearch": 1
   },
   {
+   "key": "sa99f7b0bc",
+   "name": "🎶明星┃MV",
+   "type": 1,
+   "api": "https://mv.wogg.link/mv/vod",
+   "style": {
+    "type": "oval"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "filterable": 1
+  },
+  {
    "key": "sa90fe9f91",
    "name": "优质 | 采集",
    "type": 1,
@@ -689,6 +693,52 @@
     "韩国剧",
     "泰剧",
     "台湾剧",
+    "日剧",
+    "海外剧",
+    "其他片",
+    "悬疑片",
+    "奇幻片",
+    "动画片",
+    "体育赛事",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺"
+   ]
+  },
+  {
+   "key": "sea9c9491b",
+   "name": "❤闪电资源",
+   "type": 1,
+   "api": "https://sdzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "playUrl": "",
+   "playerType": 2,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "科幻片",
+    "恐怖片",
+    "爱情片",
+    "悬疑片",
+    "剧情片",
+    "战争片",
+    "纪录片",
+    "动画电影",
+    "国产剧",
+    "欧美剧",
+    "犯罪片",
+    "港剧",
+    "韩剧",
+    "泰剧",
+    "台剧",
     "日剧",
     "海外剧",
     "其他片",
@@ -1069,16 +1119,6 @@
    "name": "奇优影视[py]",
    "type": 3,
    "api": "https://clun.top/py/qiyoudy.py",
-   "ext": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "s94fdbbf4b",
-   "name": "阳光影视[py]",
-   "type": 3,
-   "api": "https://clun.top/py/yangguang.py",
    "ext": "",
    "searchable": 1,
    "quickSearch": 1,
@@ -15287,5 +15327,5 @@
  "ads": [],
  "headers": [],
  "logo": "",
- "notice": "主推版 · 点播 80 源 · 直播 2204 台 · 更新于 2027-01-01"
+ "notice": "主推版 · 点播 80 源 · 直播 2204 台 · 更新于 2027-01-02"
 }
